@@ -1199,6 +1199,9 @@
     if (el.mini && miniOn && el.miniBox) {
       placed.push({ x: 0, y: 0, w: el.miniBox.w + 10, h: cam.vh });
     }
+    if (el.miniToggle) {
+      placed.push({ x: 0, y: cam.vh - 8 - 30, w: 8 + 30 + 8, h: 38 });
+    }
     for (var k = 0; k < items.length; k++) {
       var it = items[k];
       var cx = clamp(it.sx, it.w / 2 + 3, cam.vw - it.w / 2 - 3);

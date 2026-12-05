@@ -56,17 +56,17 @@
     {
       "name": "[mobile] ladder 4 pairs",
       "ok": true,
-      "detail": "['민수\\n→\\n패스', '지은\\n→\\n패스', '도윤\\n→\\n한턱 쏘기', '서연\\n→\\n패스']"
+      "detail": "['민수\\n→\\n한턱 쏘기', '지은\\n→\\n패스', '도윤\\n→\\n패스', '서연\\n→\\n패스']"
     },
     {
       "name": "[mobile] ladder is a permutation",
       "ok": true,
-      "detail": "[3, 1, 0, 2]"
+      "detail": "[0, 1, 2, 3]"
     },
     {
       "name": "[mobile] ladder pairs=all players",
       "ok": true,
-      "detail": "['패스', '패스', '한턱 쏘기', '패스']"
+      "detail": "['한턱 쏘기', '패스', '패스', '패스']"
     },
     {
       "name": "[mobile] ladder state count",
@@ -91,7 +91,7 @@
     {
       "name": "[mobile] ladder share link",
       "ok": true,
-      "detail": "http://127.0.0.1:44971/ladder/?d=eyJjb3VudCI6NiwibmFtZXMiOlsi7YWM7Iqk7YSwIiwi7KeA7J2AIiwi64-E7JykIiwi7ISc7JewIiwi7ZWY64q"
+      "detail": "http://127.0.0.1:37089/ladder/?d=eyJjb3VudCI6NiwibmFtZXMiOlsi7YWM7Iqk7YSwIiwi7KeA7J2AIiwi64-E7JykIiwi7ISc7JewIiwi7ZWY64q"
     },
     {
       "name": "[mobile] ladder share restores names",
@@ -141,12 +141,12 @@
     {
       "name": "[mobile] pinball all finished",
       "ok": true,
-      "detail": "{'running': True, 'done': True, 'finished': 4, 't': 42.33, 'mode': 'first', 'nth': 2, 'winner': '지은', 'slow': 1}"
+      "detail": "{'running': True, 'done': True, 'finished': 4, 't': 40.83, 'mode': 'first', 'nth': 2, 'winner': '서연', 'slow': 1}"
     },
     {
       "name": "[mobile] pinball winner known",
       "ok": true,
-      "detail": "{'running': True, 'done': True, 'finished': 4, 't': 42.33, 'mode': 'first', 'nth': 2, 'winner': '지은', 'slow': 1}"
+      "detail": "{'running': True, 'done': True, 'finished': 4, 't': 40.83, 'mode': 'first', 'nth': 2, 'winner': '서연', 'slow': 1}"
     },
     {
       "name": "[mobile] pinball winner banner",
@@ -156,7 +156,7 @@
     {
       "name": "[mobile] pinball winner name shown",
       "ok": true,
-      "detail": "1등 당첨\n지은\n골인!"
+      "detail": "1등 당첨\n서연\n골인!"
     },
     {
       "name": "[mobile] pinball 4 result chips",
@@ -166,12 +166,12 @@
     {
       "name": "[mobile] pinball rank sorted by finish",
       "ok": true,
-      "detail": "['지은', '도윤', '서연', '민수']"
+      "detail": "['서연', '지은', '도윤', '민수']"
     },
     {
       "name": "[mobile] pinball winner stays in status after EN",
       "ok": true,
-      "detail": "Winner: 지은"
+      "detail": "Winner: 서연"
     },
     {
       "name": "[mobile] pinball map switch to wheel",
@@ -206,7 +206,7 @@
     {
       "name": "[mobile] pinball last-place winner",
       "ok": true,
-      "detail": "[{'running': True, 'done': True, 'finished': 4, 't': 33.3, 'mode': 'last', 'nth': 2, 'winner': '지은', 'slow': 1}, '지은']"
+      "detail": "[{'running': True, 'done': True, 'finished': 4, 't': 29.97, 'mode': 'last', 'nth': 2, 'winner': '민수', 'slow': 1}, '민수']"
     },
     {
       "name": "[mobile] pinball last banner text",
@@ -226,17 +226,17 @@
     {
       "name": "[mobile] pinball share link",
       "ok": true,
-      "detail": "http://127.0.0.1:44971/pinball/?d=eyJ0Ijoi66-87IiYLCDsp4DsnYAsIOuPhOycpCwg7ISc7JewIiwibSI6Imxhc3QiLCJwIjoid2hlZWwiLCJ2Ij"
+      "detail": "http://127.0.0.1:37089/pinball/?d=eyJ0Ijoi66-87IiYLCDsp4DsnYAsIOuPhOycpCwg7ISc7JewIiwibSI6Imxhc3QiLCJwIjoid2hlZWwiLCJ2Ij"
     },
     {
       "name": "[mobile] pinball share restores",
       "ok": true,
-      "detail": "{'text': '민수, 지은, 도윤, 서연', 'mode': 'last', 'map': 'wheel', 'speed': 2, 'seed': 469821689, 'nth': 2}"
+      "detail": "{'text': '민수, 지은, 도윤, 서연', 'mode': 'last', 'map': 'wheel', 'speed': 2, 'seed': 708334004, 'nth': 2}"
     },
     {
       "name": "[mobile] pinball autosave restores",
       "ok": true,
-      "detail": "{'text': '민수, 지은, 도윤, 서연', 'mode': 'last', 'map': 'wheel', 'speed': 2, 'seed': 469821689, 'nth': 2}"
+      "detail": "{'text': '민수, 지은, 도윤, 서연', 'mode': 'last', 'map': 'wheel', 'speed': 2, 'seed': 708334004, 'nth': 2}"
     },
     {
       "name": "[mobile] pinball console",
@@ -251,7 +251,7 @@
     {
       "name": "[mobile] roulette spin winner",
       "ok": true,
-      "detail": "당첨! 된장찌개"
+      "detail": "당첨! 김밥"
     },
     {
       "name": "[mobile] draw 6 balls",
@@ -261,7 +261,7 @@
     {
       "name": "[mobile] draw no duplicates",
       "ok": true,
-      "detail": "[['9', '13', '26', '30', '37', '41'], ['2', '5', '12', '25', '29', '43']]"
+      "detail": "[['7', '11', '16', '22', '33', '40'], ['23', '26', '28', '30', '39', '41']]"
     },
     {
       "name": "[mobile] team cards",
@@ -566,17 +566,17 @@
     {
       "name": "[desktop] ladder 4 pairs",
       "ok": true,
-      "detail": "['민수\\n→\\n패스', '지은\\n→\\n패스', '도윤\\n→\\n한턱 쏘기', '서연\\n→\\n패스']"
+      "detail": "['민수\\n→\\n한턱 쏘기', '지은\\n→\\n패스', '도윤\\n→\\n패스', '서연\\n→\\n패스']"
     },
     {
       "name": "[desktop] ladder is a permutation",
       "ok": true,
-      "detail": "[2, 3, 0, 1]"
+      "detail": "[0, 1, 3, 2]"
     },
     {
       "name": "[desktop] ladder pairs=all players",
       "ok": true,
-      "detail": "['패스', '패스', '한턱 쏘기', '패스']"
+      "detail": "['한턱 쏘기', '패스', '패스', '패스']"
     },
     {
       "name": "[desktop] ladder state count",
@@ -601,7 +601,7 @@
     {
       "name": "[desktop] ladder share link",
       "ok": true,
-      "detail": "http://127.0.0.1:44971/ladder/?d=eyJjb3VudCI6NiwibmFtZXMiOlsi7YWM7Iqk7YSwIiwi7KeA7J2AIiwi64-E7JykIiwi7ISc7JewIiwi7ZWY64q"
+      "detail": "http://127.0.0.1:37089/ladder/?d=eyJjb3VudCI6NiwibmFtZXMiOlsi7YWM7Iqk7YSwIiwi7KeA7J2AIiwi64-E7JykIiwi7ISc7JewIiwi7ZWY64q"
     },
     {
       "name": "[desktop] ladder share restores names",
@@ -651,12 +651,12 @@
     {
       "name": "[desktop] pinball all finished",
       "ok": true,
-      "detail": "{'running': True, 'done': True, 'finished': 4, 't': 31.63, 'mode': 'first', 'nth': 2, 'winner': '지은', 'slow': 1}"
+      "detail": "{'running': True, 'done': True, 'finished': 4, 't': 35.66, 'mode': 'first', 'nth': 2, 'winner': '지은', 'slow': 1}"
     },
     {
       "name": "[desktop] pinball winner known",
       "ok": true,
-      "detail": "{'running': True, 'done': True, 'finished': 4, 't': 31.63, 'mode': 'first', 'nth': 2, 'winner': '지은', 'slow': 1}"
+      "detail": "{'running': True, 'done': True, 'finished': 4, 't': 35.66, 'mode': 'first', 'nth': 2, 'winner': '지은', 'slow': 1}"
     },
     {
       "name": "[desktop] pinball winner banner",
@@ -676,7 +676,7 @@
     {
       "name": "[desktop] pinball rank sorted by finish",
       "ok": true,
-      "detail": "['지은', '서연', '도윤', '민수']"
+      "detail": "['지은', '민수', '도윤', '서연']"
     },
     {
       "name": "[desktop] pinball winner stays in status after EN",
@@ -716,7 +716,7 @@
     {
       "name": "[desktop] pinball last-place winner",
       "ok": true,
-      "detail": "[{'running': True, 'done': True, 'finished': 4, 't': 35.13, 'mode': 'last', 'nth': 2, 'winner': '도윤', 'slow': 1}, '도윤']"
+      "detail": "[{'running': True, 'done': True, 'finished': 4, 't': 30.87, 'mode': 'last', 'nth': 2, 'winner': '민수', 'slow': 1}, '민수']"
     },
     {
       "name": "[desktop] pinball last banner text",
@@ -736,17 +736,17 @@
     {
       "name": "[desktop] pinball share link",
       "ok": true,
-      "detail": "http://127.0.0.1:44971/pinball/?d=eyJ0Ijoi66-87IiYLCDsp4DsnYAsIOuPhOycpCwg7ISc7JewIiwibSI6Imxhc3QiLCJwIjoid2hlZWwiLCJ2Ij"
+      "detail": "http://127.0.0.1:37089/pinball/?d=eyJ0Ijoi66-87IiYLCDsp4DsnYAsIOuPhOycpCwg7ISc7JewIiwibSI6Imxhc3QiLCJwIjoid2hlZWwiLCJ2Ij"
     },
     {
       "name": "[desktop] pinball share restores",
       "ok": true,
-      "detail": "{'text': '민수, 지은, 도윤, 서연', 'mode': 'last', 'map': 'wheel', 'speed': 2, 'seed': 252302203, 'nth': 2}"
+      "detail": "{'text': '민수, 지은, 도윤, 서연', 'mode': 'last', 'map': 'wheel', 'speed': 2, 'seed': 663183635, 'nth': 2}"
     },
     {
       "name": "[desktop] pinball autosave restores",
       "ok": true,
-      "detail": "{'text': '민수, 지은, 도윤, 서연', 'mode': 'last', 'map': 'wheel', 'speed': 2, 'seed': 252302203, 'nth': 2}"
+      "detail": "{'text': '민수, 지은, 도윤, 서연', 'mode': 'last', 'map': 'wheel', 'speed': 2, 'seed': 663183635, 'nth': 2}"
     },
     {
       "name": "[desktop] pinball console",
@@ -761,7 +761,7 @@
     {
       "name": "[desktop] roulette spin winner",
       "ok": true,
-      "detail": "당첨! 된장찌개"
+      "detail": "당첨! 짜장면"
     },
     {
       "name": "[desktop] draw 6 balls",
@@ -771,7 +771,7 @@
     {
       "name": "[desktop] draw no duplicates",
       "ok": true,
-      "detail": "[['9', '13', '24', '28', '36', '41'], ['6', '7', '18', '37', '38', '44']]"
+      "detail": "[['1', '7', '9', '12', '34', '38'], ['2', '11', '17', '23', '31', '45']]"
     },
     {
       "name": "[desktop] team cards",
@@ -996,57 +996,57 @@
     {
       "name": "link 200 /assets/favicon.svg",
       "ok": true,
-      "detail": "http://127.0.0.1:35221/assets/favicon.svg"
+      "detail": "http://127.0.0.1:51325/assets/favicon.svg"
     },
     {
       "name": "link 200 /assets/css/style.css",
       "ok": true,
-      "detail": "http://127.0.0.1:35221/assets/css/style.css"
+      "detail": "http://127.0.0.1:51325/assets/css/style.css"
     },
     {
       "name": "link 200 /",
       "ok": true,
-      "detail": "http://127.0.0.1:35221/"
+      "detail": "http://127.0.0.1:51325/"
     },
     {
       "name": "link 200 /about.html",
       "ok": true,
-      "detail": "http://127.0.0.1:35221/about.html"
+      "detail": "http://127.0.0.1:51325/about.html"
     },
     {
       "name": "link 200 /privacy.html",
       "ok": true,
-      "detail": "http://127.0.0.1:35221/privacy.html"
+      "detail": "http://127.0.0.1:51325/privacy.html"
     },
     {
       "name": "link 200 /pinball",
       "ok": true,
-      "detail": "http://127.0.0.1:35221/pinball"
+      "detail": "http://127.0.0.1:51325/pinball"
     },
     {
       "name": "link 200 /ladder",
       "ok": true,
-      "detail": "http://127.0.0.1:35221/ladder"
+      "detail": "http://127.0.0.1:51325/ladder"
     },
     {
       "name": "link 200 /random",
       "ok": true,
-      "detail": "http://127.0.0.1:35221/random"
+      "detail": "http://127.0.0.1:51325/random"
     },
     {
       "name": "link 200 /timer",
       "ok": true,
-      "detail": "http://127.0.0.1:35221/timer"
+      "detail": "http://127.0.0.1:51325/timer"
     },
     {
       "name": "link 200 /calc",
       "ok": true,
-      "detail": "http://127.0.0.1:35221/calc"
+      "detail": "http://127.0.0.1:51325/calc"
     },
     {
       "name": "link 200 /charcount",
       "ok": true,
-      "detail": "http://127.0.0.1:35221/charcount"
+      "detail": "http://127.0.0.1:51325/charcount"
     },
     {
       "name": "[mobile] long world height 3766>=3200",
@@ -1096,27 +1096,27 @@
     {
       "name": "[mobile] long race all finished",
       "ok": true,
-      "detail": "{'running': True, 'done': True, 'finished': 4, 't': 39.7, 'mode': 'first', 'nth': 2, 'winner': '도윤', 'slow': 1}"
+      "detail": "{'running': True, 'done': True, 'finished': 4, 't': 38.23, 'mode': 'first', 'nth': 2, 'winner': '민수', 'slow': 1}"
     },
     {
-      "name": "[mobile] long race 39.7s in 25..55",
+      "name": "[mobile] long race 38.23s in 25..55",
       "ok": true,
-      "detail": "39.7"
+      "detail": "38.23"
     },
     {
       "name": "[mobile] first-place winner is fastest",
       "ok": true,
-      "detail": "{'id': 2, 'name': '도윤', 'x': 878.5, 'y': 3727.5, 'done': True, 'order': 1, 'finishT': 33.37}"
+      "detail": "{'id': 0, 'name': '민수', 'x': 64.2, 'y': 3727.5, 'done': True, 'order': 1, 'finishT': 29.37}"
     },
     {
       "name": "[mobile] HUD counts finished/total",
       "ok": true,
-      "detail": "{'count': '4 / 4', 'rows': ['#3민수', '#4지은', '#1도윤', '#2서연']}"
+      "detail": "{'count': '4 / 4', 'rows': ['#1민수', '#3지은', '#4도윤', '#2서연']}"
     },
     {
       "name": "[mobile] HUD lists ranks",
       "ok": true,
-      "detail": "{'count': '4 / 4', 'rows': ['#3민수', '#4지은', '#1도윤', '#2서연']}"
+      "detail": "{'count': '4 / 4', 'rows': ['#1민수', '#3지은', '#4도윤', '#2서연']}"
     },
     {
       "name": "[mobile] winner banner",
@@ -1136,12 +1136,12 @@
     {
       "name": "[mobile] last-place winner is slowest",
       "ok": true,
-      "detail": "[{'running': True, 'done': True, 'finished': 4, 't': 38.73, 'mode': 'last', 'nth': 2, 'winner': '지은', 'slow': 1}, {'id': 1, 'name': '지은', 'x': 477.9, 'y': 3710.7, 'done': True, 'order': 4, 'finishT': 38.73}]"
+      "detail": "[{'running': True, 'done': True, 'finished': 4, 't': 37.37, 'mode': 'last', 'nth': 2, 'winner': '도윤', 'slow': 1}, {'id': 2, 'name': '도윤', 'x': 472.7, 'y': 3709.6, 'done': True, 'order': 4, 'finishT': 37.37}]"
     },
     {
-      "name": "[mobile] last-place race 38.73s in 25..55",
+      "name": "[mobile] last-place race 37.37s in 25..55",
       "ok": true,
-      "detail": "38.73"
+      "detail": "37.37"
     },
     {
       "name": "[mobile] nth input shown",
@@ -1156,7 +1156,7 @@
     {
       "name": "[mobile] nth winner is 3rd finisher",
       "ok": true,
-      "detail": "[{'running': True, 'done': True, 'finished': 4, 't': 38.73, 'mode': 'nth', 'nth': 3, 'winner': '민수', 'slow': 1}, [{'id': 0, 'name': '민수', 'x': 504.7, 'y': 3727.5, 'done': True, 'order': 3, 'finishT': 37.47}]]"
+      "detail": "[{'running': True, 'done': True, 'finished': 4, 't': 37.37, 'mode': 'nth', 'nth': 3, 'winner': '지은', 'slow': 1}, [{'id': 1, 'name': '지은', 'x': 386.7, 'y': 3727.5, 'done': True, 'order': 3, 'finishT': 36.5}]]"
     },
     {
       "name": "[mobile] nth banner text",
@@ -1216,17 +1216,17 @@
     {
       "name": "[desktop] long race all finished",
       "ok": true,
-      "detail": "{'running': True, 'done': True, 'finished': 4, 't': 37.3, 'mode': 'first', 'nth': 2, 'winner': '민수', 'slow': 1}"
+      "detail": "{'running': True, 'done': True, 'finished': 4, 't': 35.93, 'mode': 'first', 'nth': 2, 'winner': '민수', 'slow': 1}"
     },
     {
-      "name": "[desktop] long race 37.3s in 25..55",
+      "name": "[desktop] long race 35.93s in 25..55",
       "ok": true,
-      "detail": "37.3"
+      "detail": "35.93"
     },
     {
       "name": "[desktop] first-place winner is fastest",
       "ok": true,
-      "detail": "{'id': 0, 'name': '민수', 'x': 263.4, 'y': 3727.5, 'done': True, 'order': 1, 'finishT': 33.47}"
+      "detail": "{'id': 0, 'name': '민수', 'x': 130.8, 'y': 3727.5, 'done': True, 'order': 1, 'finishT': 33.33}"
     },
     {
       "name": "[desktop] HUD counts finished/total",
@@ -1256,12 +1256,12 @@
     {
       "name": "[desktop] last-place winner is slowest",
       "ok": true,
-      "detail": "[{'running': True, 'done': True, 'finished': 4, 't': 36.9, 'mode': 'last', 'nth': 2, 'winner': '지은', 'slow': 1}, {'id': 1, 'name': '지은', 'x': 466.4, 'y': 3723.3, 'done': True, 'order': 4, 'finishT': 36.9}]"
+      "detail": "[{'running': True, 'done': True, 'finished': 4, 't': 37.5, 'mode': 'last', 'nth': 2, 'winner': '지은', 'slow': 1}, {'id': 1, 'name': '지은', 'x': 485.9, 'y': 3709.4, 'done': True, 'order': 4, 'finishT': 37.5}]"
     },
     {
-      "name": "[desktop] last-place race 36.9s in 25..55",
+      "name": "[desktop] last-place race 37.5s in 25..55",
       "ok": true,
-      "detail": "36.9"
+      "detail": "37.5"
     },
     {
       "name": "[desktop] nth input shown",
@@ -1276,7 +1276,7 @@
     {
       "name": "[desktop] nth winner is 3rd finisher",
       "ok": true,
-      "detail": "[{'running': True, 'done': True, 'finished': 4, 't': 36.63, 'mode': 'nth', 'nth': 3, 'winner': '도윤', 'slow': 1}, [{'id': 2, 'name': '도윤', 'x': 363.2, 'y': 3727.5, 'done': True, 'order': 3, 'finishT': 34.53}]]"
+      "detail": "[{'running': True, 'done': True, 'finished': 4, 't': 39.8, 'mode': 'nth', 'nth': 3, 'winner': '도윤', 'slow': 1}, [{'id': 2, 'name': '도윤', 'x': 113.4, 'y': 3727.5, 'done': True, 'order': 3, 'finishT': 34}]]"
     },
     {
       "name": "[desktop] nth banner text",
