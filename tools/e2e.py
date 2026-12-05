@@ -317,6 +317,44 @@ def run_viewport(pw, vp_name, width, height):
     page.click('[data-lang-btn="ko"]') if page.locator('[data-lang-btn="ko"]').count() else None
     page.goto(BASE + "", wait_until="networkidle")
 
+    if vp_name == "mobile":
+        # URL 파라미터로 타이머 시간 불러오기 (?m=10)
+        page.goto(BASE + "timer/?m=10", wait_until="networkidle")
+        page.wait_for_timeout(300)
+        check("[mobile] timer ?m=10 loads", page.locator("#timeDisplay").inner_text() == "10:00",
+              page.locator("#timeDisplay").inner_text())
+        check("[mobile] timer ?m=10 not auto-start",
+              page.locator("#startBtn").inner_text().strip() == "시작",
+              page.locator("#startBtn").inner_text())
+
+        # 사다리 참가자 경계값 (2~12)
+        page.goto(BASE + "ladder/", wait_until="networkidle")
+        for _ in range(20):
+            if page.locator("#minusBtn").is_disabled():
+                break
+            page.click("#minusBtn")
+        page.wait_for_timeout(150)
+        check("[mobile] ladder min 2", page.locator(".editor-row").count() == 2,
+              page.locator(".editor-row").count())
+        check("[mobile] ladder minus disabled at 2", page.locator("#minusBtn").is_disabled())
+        for _ in range(20):
+            if page.locator("#plusBtn").is_disabled():
+                break
+            page.click("#plusBtn")
+        page.wait_for_timeout(150)
+        check("[mobile] ladder max 12", page.locator(".editor-row").count() == 12,
+              page.locator(".editor-row").count())
+
+        # 룰렛 항목이 1개면 안내 후 회전하지 않음
+        page.goto(BASE + "random/", wait_until="networkidle")
+        page.fill("#wheelItems", "하나")
+        page.wait_for_timeout(200)
+        page.click("#spinBtn")
+        page.wait_for_timeout(300)
+        check("[mobile] roulette needs 2 items",
+              page.locator(".toast").count() > 0 and "2" in page.locator(".toast").inner_text(),
+              page.locator(".toast").inner_text() if page.locator(".toast").count() else "no toast")
+
     browser.close()
 
 

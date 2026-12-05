@@ -118,13 +118,16 @@
   function renderLabels() {
     el.labelsTop.innerHTML = '';
     el.labelsBottom.innerHTML = '';
+    var narrow = window.innerWidth < 720;
+    var useIndex = narrow && state.count > 7;
     for (var i = 0; i < state.count; i++) {
       var t = document.createElement('button');
       t.type = 'button';
       t.className = 'lb';
       t.setAttribute('data-col', i);
       t.title = state.names[i] || ('#' + (i + 1));
-      t.textContent = state.names[i] || ('#' + (i + 1));
+      t.textContent = useIndex ? String(i + 1) : (state.names[i] || ('#' + (i + 1)));
+      if (useIndex) t.setAttribute('aria-label', state.names[i] || ('#' + (i + 1)));
       t.addEventListener('click', function (e) {
         var idx = parseInt(e.currentTarget.getAttribute('data-col'), 10);
         playOne(idx);
@@ -137,6 +140,10 @@
       b.title = state.results[i] || '';
       b.textContent = state.results[i] || '';
       el.labelsBottom.appendChild(b);
+    }
+    el.labelsBottom.classList.toggle('wrap', useIndex);
+    if (el.hint) {
+      el.hint.textContent = window.PT.t(useIndex ? 'ladder.hint.tapIndex' : 'ladder.hint.tap');
     }
   }
 
@@ -396,7 +403,8 @@
       reset: document.getElementById('resetBtn'),
       share: document.getElementById('shareBtn'),
       pairList: document.getElementById('pairList'),
-      resultNote: document.getElementById('resultNote')
+      resultNote: document.getElementById('resultNote'),
+      hint: document.getElementById('ladderHint')
     };
     el.pairList.setAttribute('aria-live', 'polite');
 
@@ -433,6 +441,12 @@
       window.PT.clear(KEY);
       el.presetRow.querySelectorAll('.chip').forEach(function (c) { c.classList.remove('active'); });
       applyState(clonePreset('lunch'));
+    });
+
+    var resizeTimer = null;
+    window.addEventListener('resize', function () {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(function () { renderLabels(); }, 250);
     });
 
     // 언어 변경 시 편집기 라벨/플레이스홀더 갱신
