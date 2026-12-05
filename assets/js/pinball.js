@@ -222,8 +222,9 @@
     b.segs.push(seg(404, 402, 168, 434, '#a78bfa', 6, 0.3));
 
     // 통로 아래 페그 + 범퍼
-    for (x = 76; x <= 344; x += 46) { if (Math.abs(x - 300) > 40) b.pegs.push(peg(x, 466, 4)); }
+    for (x = 76; x <= 344; x += 46) { if (Math.abs(x - 300) > 40 && Math.abs(x - 196) > 34) b.pegs.push(peg(x, 466, 4)); }
     b.bumpers.push(bump(300, 458, 14, 195, '#f472b6'));
+    b.bumpers.push(bump(196, 468, 13, 190, '#22d3ee'));
 
     finishGate(b, 500, '#38bdf8');
     return b;
