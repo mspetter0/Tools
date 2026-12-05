@@ -346,6 +346,44 @@ button { font: inherit; color: inherit; }
 }
 .ad-slot p { margin: 0; }
 
+/* PC 넓은 화면 양옆 사이드바 광고 레일 (1360px 이상에서만 노출) */
+.ad-rail { display: none; }
+@media (min-width: 1360px) {
+  .ad-rail {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    position: fixed;
+    top: 84px;
+    width: 160px;
+    min-height: 600px;
+    padding: 14px 10px;
+    border: 1px dashed var(--line-strong);
+    border-radius: var(--radius-sm);
+    background: repeating-linear-gradient(135deg, #fbfbfe, #fbfbfe 10px, #f6f7fc 10px, #f6f7fc 20px);
+    color: #9aa3b6;
+    font-size: 11.5px;
+    line-height: 1.5;
+    text-align: center;
+    z-index: 10;
+  }
+  .ad-rail .ad-label {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .12em;
+    color: #aeb6c7;
+    border: 1px solid var(--line-strong);
+    border-radius: 4px;
+    padding: 1px 5px;
+  }
+  .ad-rail p { margin: 0; }
+  .ad-rail--left { left: max(12px, calc(50% - 500px - 176px)); }
+  .ad-rail--right { right: max(12px, calc(50% - 500px - 176px)); }
+}
+
 /* ---------- 도구 페이지 공통 ---------- */
 .tool-page { padding: 22px 0 10px; }
 .breadcrumb {

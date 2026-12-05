@@ -44,6 +44,7 @@ window.PT_DICT = {
   'toast.savedAuto': ['자동 저장됨', 'Saved automatically'],
 
   'ad.label': ['광고', 'AD'],
+  'ad.rail': ['PC 사이드 광고 영역 (160×600)', 'PC Side Ad Slot (160×600)'],
   'ad.text': ['광고 영역입니다. 애드센스 승인 후 이 자리에 광고가 표시됩니다.',
               'Ad space. Ads appear here once AdSense is approved.'],
 
