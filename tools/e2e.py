@@ -229,6 +229,14 @@ def run_viewport(pw, vp_name, width, height):
         ".map(function (r) { return r.querySelector('.pb-name').textContent; })")
     check(f"[{vp_name}] pinball rank sorted by finish", order and order[0] == race["winner"], order)
     shot(f"pinball-{vp_name}.png", ".pb-stage", 74)
+    page.click('[data-lang-btn="en"]')
+    page.wait_for_timeout(250)
+    check(f"[{vp_name}] pinball winner stays in status after EN",
+          "Winner" in page.locator("#pbStatus").inner_text() and
+          race["winner"] in page.locator("#pbStatus").inner_text(),
+          page.locator("#pbStatus").inner_text())
+    page.click('[data-lang-btn="ko"]')
+    page.wait_for_timeout(200)
 
     # 맵 전환
     page.click('[data-map="wheel"]')

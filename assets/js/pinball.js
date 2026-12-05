@@ -724,8 +724,9 @@
   }
 
   function updateStatus() {
-    if (race.running) el.status.textContent = window.PT.t('pinball.status.running');
+    if (race.winner) el.status.textContent = window.PT.t('pinball.status.winner', { name: race.winner.name });
     else if (race.done) el.status.textContent = window.PT.t('pinball.status.done');
+    else if (race.running) el.status.textContent = window.PT.t('pinball.status.running');
     else el.status.textContent = window.PT.t('pinball.status.ready');
   }
 
