@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>픽툴즈 — 사다리타기·룰렛·타이머·계산기 무료 도구</title>
+<meta name="description" content="설치도 로그인도 없이 바로 쓰는 무료 온라인 도구. 사다리타기, 랜덤 뽑기·룰렛, 타이머·뽀모도로, 연봉 실수령액·주휴수당 계산기, 글자수 세기를 모바일에서 바로 사용하세요.">
+<meta name="theme-color" content="#4f46e5">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./assets/css/style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PickTools">
+<meta property="og:title" content="픽툴즈 — 사다리타기·룰렛·타이머·계산기 무료 도구">
+<meta property="og:description" content="사다리타기, 돌림판 룰렛, 타이머·뽀모도로, 생활 계산기, 글자수 세기. 설치 없이 브라우저에서 바로.">
+<meta property="og:url" content="https://mspetter0.github.io/Tools/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "PickTools",
+  "alternateName": "픽툴즈",
+  "url": "https://mspetter0.github.io/Tools/",
+  "inLanguage": ["ko", "en"],
+  "description": "사다리타기, 랜덤 뽑기·돌림판, 타이머, 생활 계산기, 글자수 세기를 한곳에 모은 무료 도구 사이트."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "회원가입이 필요한가요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 모든 도구는 로그인 없이 무료로 사용할 수 있습니다."}},
+    {"@type": "Question", "name": "입력한 내용이 서버에 저장되나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 각 도구의 설정은 사용 중인 브라우저의 localStorage에만 저장되고 서버로 전송되지 않습니다."}},
+    {"@type": "Question", "name": "휴대폰에서도 쓸 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 390px 폭의 모바일 화면을 기준으로 만들었고 태블릿과 PC에서는 넓은 화면에 맞춰 배치됩니다."}}
+  ]
+}
+</script>
+</head>
+<body data-title-key="home.meta.title" data-desc-key="home.meta.desc">
+<a class="skip" href="#main" data-i18n="skip.link">본문으로 건너뛰기</a>
+
+<header class="site-header">
+  <div class="container inner">
+    <a class="brand" href="./" data-i18n-aria="brand.home" aria-label="픽툴즈 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff"/><rect x="13.4" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="3" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="13.4" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".45"/></svg>
+      </span>
+      <span class="brand-text"><span data-i18n="brand.name">픽툴즈</span></span>
+    </a>
+    <nav class="site-nav" aria-label="메인 메뉴">
+      <a href="./" aria-current="page" data-i18n="nav.tools">도구</a>
+      <a href="./about.html" data-i18n="nav.about">소개</a>
+      <a href="./privacy.html" data-i18n="nav.privacy">개인정보처리방침</a>
+    </nav>
+    <div class="header-right">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang-btn="ko" class="active" aria-pressed="true">KO</button>
+        <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="container">
+      <span class="eyebrow"><span class="dot" aria-hidden="true"></span><span data-i18n="home.eyebrow">설치 없이 · 로그인 없이 · 무료</span></span>
+      <h1 data-i18n-html="home.h1">필요할 때 바로 쓰는<br><span class="grad">무료 도구 5가지</span></h1>
+      <p class="lead" data-i18n="home.lead">사다리타기부터 룰렛·타이머·계산기·글자수 세기까지. 모두 브라우저에서 바로 실행되고, 입력한 내용은 내 기기에만 저장됩니다.</p>
+
+      <div class="search-box">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+        <input id="toolSearch" type="search" autocomplete="off" data-i18n-ph="home.search.ph" data-i18n-aria="home.search.label" placeholder="도구 검색 (예: 사다리, 타이머, 연봉)" aria-label="도구 검색">
+      </div>
+
+      <div class="hero-chips">
+        <button type="button" class="chip" data-jump="ladder" data-i18n="home.chip.ladder">사다리타기</button>
+        <button type="button" class="chip" data-jump="random" data-i18n="home.chip.random">룰렛</button>
+        <button type="button" class="chip" data-jump="timer" data-i18n="home.chip.timer">타이머</button>
+        <button type="button" class="chip" data-jump="calc" data-i18n="home.chip.calc">연봉 계산기</button>
+        <button type="button" class="chip" data-jump="charcount" data-i18n="home.chip.cc">글자수</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <h2 data-i18n="home.section.tools">전체 도구</h2>
+        <p data-i18n="home.section.tools.sub">카드를 누르면 바로 시작됩니다</p>
+      </div>
+    </div>
+
+    <div class="tool-grid" id="toolGrid">
+      <a class="tool-card" href="./ladder/" data-tool="ladder" data-search="사다리 사다리타기 ladder 점심 내기 커피 쏘기 청소 당번 팀 나누기 추첨 모임 내기">
+        <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v18M17 3v18M7 7h10M7 12h10M7 17h10"/></svg></span>
+        <h3 data-i18n="home.card.ladder.name">사다리타기</h3>
+        <p data-i18n="home.card.ladder.desc">참가자 2~12명, 이름과 결과를 넣고 경로를 따라가며 확인</p>
+        <span class="kbd-tag" data-i18n="home.card.ladder.tag">모임·내기</span>
+      </a>
+      <a class="tool-card" href="./random/" data-tool="random" data-search="랜덤 뽑기 룰렛 돌림판 제비뽑기 번호 팀 나누기 random roulette wheel draw 추첨 벌칙">
+        <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v9l6.4 6.4"/><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/></svg></span>
+        <h3 data-i18n="home.card.random.name">랜덤 뽑기 · 룰렛</h3>
+        <p data-i18n="home.card.random.desc">돌림판, 제비뽑기, 팀 나누기를 한 화면에서</p>
+        <span class="kbd-tag" data-i18n="home.card.random.tag">추첨</span>
+      </a>
+      <a class="tool-card" href="./timer/" data-tool="timer" data-search="타이머 뽀모도로 스톱워치 시계 집중 공부 timer pomodoro stopwatch 알람">
+        <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg></span>
+        <h3 data-i18n="home.card.timer.name">타이머 · 뽀모도로</h3>
+        <p data-i18n="home.card.timer.desc">원하는 시간을 골라 바로 시작, 스톱워치까지</p>
+        <span class="kbd-tag" data-i18n="home.card.timer.tag">집중</span>
+      </a>
+      <a class="tool-card" href="./calc/" data-tool="calc" data-search="계산기 연봉 실수령액 주휴수당 부가세 평수 제곱미터 월급 salary vat 알바 시급">
+        <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/></svg></span>
+        <h3 data-i18n="home.card.calc.name">생활 계산기</h3>
+        <p data-i18n="home.card.calc.desc">연봉 실수령액·주휴수당·부가세·평수 변환</p>
+        <span class="kbd-tag" data-i18n="home.card.calc.tag">돈</span>
+      </a>
+      <a class="tool-card" href="./charcount/" data-tool="charcount" data-search="글자수 세기 자소서 바이트 공백 단어 character count text 자기소개서 블로그">
+        <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h10M4 18h7"/><path d="M17 15v5M14.5 17.5h5"/></svg></span>
+        <h3 data-i18n="home.card.cc.name">글자수 세기</h3>
+        <p data-i18n="home.card.cc.desc">공백·바이트·읽는 시간까지 한 번에</p>
+        <span class="kbd-tag" data-i18n="home.card.cc.tag">자소서</span>
+      </a>
+    </div>
+
+    <div class="no-results" id="noResults" hidden data-i18n="home.noResults">검색 결과가 없어요. 다른 단어로 찾아보세요.</div>
+
+    <aside class="ad-slot" aria-label="광고">
+      <span class="ad-label" data-i18n="ad.label">광고</span>
+      <p data-i18n="ad.text">광고 영역입니다. 애드센스 승인 후 이 자리에 광고가 표시됩니다.</p>
+      <!-- 애드센스 게재 코드: 승인 후 아래 주석을 해제하고 data-ad-client / data-ad-slot 값을 채우세요.
+      <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="0000000000" data-ad-format="auto" data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      -->
+    </aside>
+
+    <section aria-labelledby="whyTitle">
+      <div class="section-head">
+        <div>
+          <h2 id="whyTitle" data-i18n="home.features.title">왜 픽툴즈인가요</h2>
+          <p data-i18n="home.features.sub">매일 쓰는 작은 도구를 가볍게</p>
+        </div>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <span class="ficon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.2-3 7.4-7 9-4-1.6-7-4.8-7-9V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <h3 data-i18n="home.feature1.title">입력은 내 기기에만</h3>
+          <p data-i18n="home.feature1.desc">이름·메뉴·금액은 서버로 보내지 않고 브라우저(localStorage)에만 저장합니다.</p>
+        </div>
+        <div class="feature">
+          <span class="ficon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11L10 22l8.5-11.5H12L13 2Z"/></svg></span>
+          <h3 data-i18n="home.feature2.title">로그인 없이 바로</h3>
+          <p data-i18n="home.feature2.desc">회원가입도 팝업도 없이, 첫 화면에서 바로 조작할 수 있습니다.</p>
+        </div>
+        <div class="feature">
+          <span class="ficon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 1 0-5.7-5.7L11.5 7"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 1 0 5.7 5.7L12.5 17"/></svg></span>
+          <h3 data-i18n="home.feature3.title">결과는 링크로 공유</h3>
+          <p data-i18n="home.feature3.desc">설정을 URL에 담아 복사하면 받은 사람도 같은 화면을 봅니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose">
+      <h2 data-i18n="home.content.title">한 화면에서 끝내는 생활 도구</h2>
+      <p data-i18n="home.content.p1"></p>
+      <p data-i18n="home.content.p2"></p>
+      <p data-i18n="home.content.p3"></p>
+    </section>
+
+    <section class="prose">
+      <h2 data-i18n="home.faq.title">자주 묻는 질문</h2>
+      <div class="faq">
+        <details>
+          <summary data-i18n="home.faq.q1">회원가입이 필요한가요?</summary>
+          <div class="faq-body"><p data-i18n="home.faq.a1"></p></div>
+        </details>
+        <details>
+          <summary data-i18n="home.faq.q2">입력한 내용이 서버에 저장되나요?</summary>
+          <div class="faq-body"><p data-i18n="home.faq.a2"></p></div>
+        </details>
+        <details>
+          <summary data-i18n="home.faq.q3">휴대폰에서도 쓸 수 있나요?</summary>
+          <div class="faq-body"><p data-i18n="home.faq.a3"></p></div>
+        </details>
+        <details>
+          <summary data-i18n="home.faq.q4">광고가 많지는 않나요?</summary>
+          <div class="faq-body"><p data-i18n="home.faq.a4"></p></div>
+        </details>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="./" data-i18n-aria="brand.home" aria-label="픽툴즈 홈">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff"/><rect x="13.4" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="3" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="13.4" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".45"/></svg>
+          </span>
+          <span class="brand-text"><span data-i18n="brand.name">픽툴즈</span></span>
+        </a>
+        <p data-i18n="footer.desc"></p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.col.tools">도구</h4>
+        <a href="./ladder/" data-i18n="home.card.ladder.name">사다리타기</a>
+        <a href="./random/" data-i18n="home.card.random.name">랜덤 뽑기 · 룰렛</a>
+        <a href="./timer/" data-i18n="home.card.timer.name">타이머 · 뽀모도로</a>
+        <a href="./calc/" data-i18n="home.card.calc.name">생활 계산기</a>
+        <a href="./charcount/" data-i18n="home.card.cc.name">글자수 세기</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.col.site">사이트</h4>
+        <a href="./about.html" data-i18n="footer.about">사이트 소개</a>
+        <a href="./privacy.html" data-i18n="footer.privacy">개인정보처리방침</a>
+        <a href="mailto:dla208563@gmail.com" data-i18n="footer.contact">문의하기</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="footer.copyright"></span>
+      <span data-i18n="footer.note"></span>
+    </div>
+  </div>
+</footer>
+
+<script src="./assets/js/i18n.js"></script>
+<script src="./assets/js/common.js"></script>
+<script>
+(function () {
+  'use strict';
+  var input = document.getElementById('toolSearch');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.tool-card'));
+  var noResults = document.getElementById('noResults');
+
+  function filter(q) {
+    var s = (q || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function (c) {
+      var hay = (c.getAttribute('data-search') + ' ' + c.textContent).toLowerCase();
+      var ok = !s || hay.indexOf(s) !== -1;
+      c.hidden = !ok;
+      if (ok) shown++;
+    });
+    noResults.hidden = shown !== 0;
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    if (input) {
+      input.addEventListener('input', function () { filter(input.value); });
+      input.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter') {
+          var first = cards.filter(function (c) { return !c.hidden; })[0];
+          if (first) location.href = first.getAttribute('href');
+        }
+      });
+    }
+    document.querySelectorAll('[data-jump]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var card = document.querySelector('.tool-card[data-tool="' + btn.getAttribute('data-jump') + '"]');
+        if (card) card.click();
+      });
+    });
+  });
+
+  document.addEventListener('pt:lang', function () { if (input) filter(input.value); });
+})();
+</script>
+</body>
+</html>

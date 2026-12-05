@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>랜덤 뽑기·돌림판 룰렛 — 제비뽑기·팀 나누기 무료 | 픽툴즈</title>
+<meta name="description" content="돌림판 룰렛으로 점심 메뉴·벌칙을 정하고, 범위를 지정한 제비뽑기와 랜덤 팀 나누기를 무료로 사용하세요. 중복 제외, 결과 복사와 링크 공유 지원.">
+<meta name="theme-color" content="#c2410c">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PickTools">
+<meta property="og:title" content="랜덤 뽑기·돌림판 룰렛 — 제비뽑기·팀 나누기 무료">
+<meta property="og:description" content="점심 메뉴, 벌칙, 발표자를 돌림판으로. 중복 없는 번호 뽑기와 팀 나누기까지 한 화면에서.">
+<meta property="og:url" content="https://mspetter0.github.io/Tools/random/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "랜덤 뽑기·돌림판 룰렛 (Random Picker & Wheel)",
+  "url": "https://mspetter0.github.io/Tools/random/",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript",
+  "inLanguage": ["ko", "en"],
+  "isAccessibleForFree": true,
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"},
+  "description": "돌림판 룰렛, 중복 없는 번호 뽑기, 랜덤 팀 나누기를 제공하는 무료 온라인 도구."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "픽툴즈", "item": "https://mspetter0.github.io/Tools/"},
+    {"@type": "ListItem", "position": 2, "name": "랜덤 뽑기", "item": "https://mspetter0.github.io/Tools/random/"}
+  ]
+}
+</script>
+</head>
+<body data-title-key="random.meta.title" data-desc-key="random.meta.desc">
+<a class="skip" href="#main" data-i18n="skip.link">본문으로 건너뛰기</a>
+
+<header class="site-header">
+  <div class="container inner">
+    <a class="brand" href="../" data-i18n-aria="brand.home" aria-label="픽툴즈 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff"/><rect x="13.4" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="3" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="13.4" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".45"/></svg>
+      </span>
+      <span class="brand-text"><span data-i18n="brand.name">픽툴즈</span></span>
+    </a>
+    <nav class="site-nav" aria-label="메인 메뉴">
+      <a href="../" data-i18n="nav.tools">도구</a>
+      <a href="../about.html" data-i18n="nav.about">소개</a>
+      <a href="../privacy.html" data-i18n="nav.privacy">개인정보처리방침</a>
+    </nav>
+    <div class="header-right">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang-btn="ko" class="active" aria-pressed="true">KO</button>
+        <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="tool-page">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="breadcrumb">
+      <a href="../" data-i18n="nav.home">홈</a><span class="sep">/</span>
+      <span data-i18n="random.h1">랜덤 뽑기 · 돌림판 룰렛</span>
+    </nav>
+
+    <div class="tool-head">
+      <h1>
+        <span class="t-icon" style="background:#fff2e0;color:#c2410c" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v9l6.4 6.4"/><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/></svg>
+        </span>
+        <span data-i18n="random.h1">랜덤 뽑기 · 돌림판 룰렛</span>
+      </h1>
+      <p class="lead" data-i18n="random.lead"></p>
+      <div class="badges">
+        <span class="badge ok" data-i18n="random.badge1">중복 제외</span>
+        <span class="badge" data-i18n="random.badge2">감속 회전</span>
+        <span class="badge" data-i18n="random.badge3">자동 저장</span>
+      </div>
+    </div>
+
+    <section class="app-card" aria-label="랜덤 뽑기 도구">
+      <div class="tabs" role="tablist" aria-label="뽑기 종류">
+        <button type="button" class="tab active" role="tab" id="tab-wheel" data-tab="wheel" aria-selected="true" aria-controls="panel-wheel" data-i18n="random.tab.wheel">돌림판 룰렛</button>
+        <button type="button" class="tab" role="tab" id="tab-draw" data-tab="draw" aria-selected="false" aria-controls="panel-draw" data-i18n="random.tab.draw">제비뽑기</button>
+        <button type="button" class="tab" role="tab" id="tab-team" data-tab="team" aria-selected="false" aria-controls="panel-team" data-i18n="random.tab.team">팀 나누기</button>
+      </div>
+
+      <div id="panel-wheel" role="tabpanel" aria-labelledby="tab-wheel">
+        <div class="roulette-layout">
+          <div>
+            <div class="wheel-box">
+              <span class="wheel-pointer" aria-hidden="true"></span>
+              <canvas id="wheelCanvas" width="640" height="640" data-i18n-aria="random.wheel.label" aria-label="돌림판"></canvas>
+            </div>
+            <div class="spin-result" id="spinResult" data-i18n="random.wheel.resultIdle">버튼을 누르면 돌림판이 돌아갑니다</div>
+            <button type="button" class="btn btn-primary btn-block" id="spinBtn" data-i18n="random.wheel.spin">돌리기</button>
+            <div style="display:flex;justify-content:center;margin-top:8px">
+              <button type="button" class="btn btn-sm btn-ghost" id="wheelCopyBtn" data-i18n="random.wheel.copy">결과 복사</button>
+            </div>
+          </div>
+          <div>
+            <div class="field">
+              <span class="field-label"><span data-i18n="random.wheel.label">돌림판 항목</span> <span class="hint" id="itemCount"></span></span>
+              <textarea id="wheelItems" class="input" rows="8" data-i18n-ph="random.wheel.ph" placeholder="한 줄에 하나씩 입력하세요"></textarea>
+            </div>
+            <p class="hint" style="margin:8px 0 10px" data-i18n="random.wheel.hint">한 줄에 하나씩, 2~20개까지 넣을 수 있어요.</p>
+            <div class="preset-row" id="wheelPresets">
+              <span class="field-label" data-i18n="random.preset.label">프리셋</span>
+              <button type="button" class="chip" data-wpreset="lunch" data-i18n="random.preset.lunch">점심 메뉴</button>
+              <button type="button" class="chip" data-wpreset="penalty" data-i18n="random.preset.penalty">벌칙</button>
+              <button type="button" class="chip" data-wpreset="speaker" data-i18n="random.preset.speaker">발표자 뽑기</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="panel-draw" role="tabpanel" aria-labelledby="tab-draw" hidden>
+        <div class="draw-grid">
+          <div class="field">
+            <label for="drawMin" data-i18n="random.draw.min">최솟값</label>
+            <input id="drawMin" class="input num" type="text" inputmode="numeric" value="1">
+          </div>
+          <div class="field">
+            <label for="drawMax" data-i18n="random.draw.max">최댓값</label>
+            <input id="drawMax" class="input num" type="text" inputmode="numeric" value="45">
+          </div>
+          <div class="field">
+            <label for="drawCount" data-i18n="random.draw.count">뽑을 개수</label>
+            <input id="drawCount" class="input num" type="text" inputmode="numeric" value="6">
+          </div>
+          <div class="field">
+            <span class="field-label" data-i18n="random.draw.unique">중복 제외</span>
+            <label class="chip" style="justify-content:center;min-height:44px" for="drawUnique">
+              <input id="drawUnique" type="checkbox" checked style="width:16px;height:16px;accent-color:#4f46e5">
+              <span data-i18n="random.draw.unique">중복 제외</span>
+            </label>
+          </div>
+        </div>
+        <p class="hint" style="margin:8px 0 12px" data-i18n="random.draw.uniqueHint">이미 뽑은 번호는 다시 나오지 않습니다.</p>
+        <div class="app-bar" style="margin-bottom:4px">
+          <button type="button" class="btn btn-primary" id="drawBtn" data-i18n="random.draw.run">뽑기</button>
+          <button type="button" class="btn btn-ghost" id="drawClearBtn" data-i18n="random.draw.clear">기록 지우기</button>
+        </div>
+        <h3 class="field-label" style="margin-top:14px" data-i18n="random.draw.history">뽑은 번호</h3>
+        <div class="draw-history" id="drawHistory" aria-live="polite"></div>
+        <p class="note" id="drawEmpty" data-i18n="random.draw.empty">아직 뽑은 번호가 없어요.</p>
+      </div>
+
+      <div id="panel-team" role="tabpanel" aria-labelledby="tab-team" hidden>
+        <div class="field">
+          <label for="teamNames" data-i18n="random.team.namesLabel">참가자 이름</label>
+          <textarea id="teamNames" class="input" rows="5" data-i18n-ph="random.team.ph" placeholder="한 줄에 한 명씩"></textarea>
+        </div>
+        <p class="hint" style="margin:8px 0 12px" data-i18n="random.team.namesHint">한 줄에 한 명씩 입력하세요.</p>
+        <div class="app-bar">
+          <div class="field" style="max-width:150px">
+            <label for="teamCountSelect" data-i18n="random.team.count">팀 수</label>
+            <select id="teamCountSelect" class="select"></select>
+          </div>
+          <button type="button" class="btn btn-primary" id="teamSplitBtn" data-i18n="random.team.split">팀 나누기</button>
+          <button type="button" class="btn btn-ghost" id="teamCopyBtn" data-i18n="random.team.copy">결과 복사</button>
+        </div>
+        <div class="team-grid" id="teamGrid"></div>
+        <p class="note" id="teamEmpty" data-i18n="random.team.empty">팀을 나누면 여기에 표시됩니다.</p>
+      </div>
+    </section>
+
+    <aside class="ad-slot" aria-label="광고">
+      <span class="ad-label" data-i18n="ad.label">광고</span>
+      <p data-i18n="ad.text"></p>
+    </aside>
+
+    <section class="prose">
+      <h2 data-i18n="random.use.title">이런 때 써요</h2>
+      <div class="use-cases">
+        <div class="use-case">
+          <span class="uc-emoji" aria-hidden="true">🍜</span>
+          <h3 data-i18n="random.use1.title">점심 메뉴 정하기</h3>
+          <p data-i18n="random.use1.desc"></p>
+        </div>
+        <div class="use-case">
+          <span class="uc-emoji" aria-hidden="true">🎤</span>
+          <h3 data-i18n="random.use2.title">벌칙·발표자 추첨</h3>
+          <p data-i18n="random.use2.desc"></p>
+        </div>
+        <div class="use-case">
+          <span class="uc-emoji" aria-hidden="true">🤝</span>
+          <h3 data-i18n="random.use3.title">팀 편성</h3>
+          <p data-i18n="random.use3.desc"></p>
+        </div>
+      </div>
+
+      <h2 data-i18n="random.how.title">사용 방법</h2>
+      <ol>
+        <li data-i18n="random.how.li1"></li>
+        <li data-i18n="random.how.li2"></li>
+        <li data-i18n="random.how.li3"></li>
+      </ol>
+
+      <h2 data-i18n="random.faq.title">자주 묻는 질문</h2>
+      <div class="faq">
+        <details>
+          <summary data-i18n="random.faq.q1"></summary>
+          <div class="faq-body"><p data-i18n="random.faq.a1"></p></div>
+        </details>
+        <details>
+          <summary data-i18n="random.faq.q2"></summary>
+          <div class="faq-body"><p data-i18n="random.faq.a2"></p></div>
+        </details>
+        <details>
+          <summary data-i18n="random.faq.q3"></summary>
+          <div class="faq-body"><p data-i18n="random.faq.a3"></p></div>
+        </details>
+        <details>
+          <summary data-i18n="random.faq.q4"></summary>
+          <div class="faq-body"><p data-i18n="random.faq.a4"></p></div>
+        </details>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../" data-i18n-aria="brand.home" aria-label="픽툴즈 홈">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff"/><rect x="13.4" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="3" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="13.4" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".45"/></svg>
+          </span>
+          <span class="brand-text"><span data-i18n="brand.name">픽툴즈</span></span>
+        </a>
+        <p data-i18n="footer.desc"></p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.col.tools">도구</h4>
+        <a href="../ladder/" data-i18n="home.card.ladder.name">사다리타기</a>
+        <a href="../random/" data-i18n="home.card.random.name">랜덤 뽑기 · 룰렛</a>
+        <a href="../timer/" data-i18n="home.card.timer.name">타이머 · 뽀모도로</a>
+        <a href="../calc/" data-i18n="home.card.calc.name">생활 계산기</a>
+        <a href="../charcount/" data-i18n="home.card.cc.name">글자수 세기</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.col.site">사이트</h4>
+        <a href="../about.html" data-i18n="footer.about">사이트 소개</a>
+        <a href="../privacy.html" data-i18n="footer.privacy">개인정보처리방침</a>
+        <a href="mailto:dla208563@gmail.com" data-i18n="footer.contact">문의하기</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="footer.copyright"></span>
+      <span data-i18n="footer.note"></span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/i18n.js"></script>
+<script src="../assets/js/common.js"></script>
+<script src="../assets/js/random.js"></script>
+</body>
+</html>

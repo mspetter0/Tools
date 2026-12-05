@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# 애드센스 크롤러
+User-agent: Mediapartners-Google
+Allow: /
+
+Sitemap: https://mspetter0.github.io/Tools/sitemap.xml

@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>온라인 타이머·뽀모도로·스톱워치 — 설치 없이 무료 | 픽툴즈</title>
+<meta name="description" content="로그인 없이 3초 만에 시작하는 온라인 타이머. 1·3·5·10·20·30·60분 프리셋, 직접 설정, 뽀모도로 25분 집중/5분 휴식, 스톱워치, 탭 제목 표시와 알림음까지.">
+<meta name="theme-color" content="#0369a1">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PickTools">
+<meta property="og:title" content="온라인 타이머·뽀모도로·스톱워치 — 설치 없이 무료">
+<meta property="og:description" content="1분부터 60분까지 프리셋, 직접 설정, 뽀모도로, 스톱워치. 탭 제목에 남은 시간이 표시됩니다.">
+<meta property="og:url" content="https://mspetter0.github.io/Tools/timer/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "온라인 타이머·뽀모도로·스톱워치 (Online Timer)",
+  "url": "https://mspetter0.github.io/Tools/timer/",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript",
+  "inLanguage": ["ko", "en"],
+  "isAccessibleForFree": true,
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"},
+  "description": "프리셋과 직접 설정을 지원하는 온라인 타이머, 뽀모도로, 스톱워치. 탭 제목에 남은 시간을 표시합니다."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "픽툴즈", "item": "https://mspetter0.github.io/Tools/"},
+    {"@type": "ListItem", "position": 2, "name": "타이머", "item": "https://mspetter0.github.io/Tools/timer/"}
+  ]
+}
+</script>
+</head>
+<body data-title-key="timer.meta.title" data-desc-key="timer.meta.desc">
+<a class="skip" href="#main" data-i18n="skip.link">본문으로 건너뛰기</a>
+
+<header class="site-header">
+  <div class="container inner">
+    <a class="brand" href="../" data-i18n-aria="brand.home" aria-label="픽툴즈 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff"/><rect x="13.4" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="3" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="13.4" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".45"/></svg>
+      </span>
+      <span class="brand-text"><span data-i18n="brand.name">픽툴즈</span></span>
+    </a>
+    <nav class="site-nav" aria-label="메인 메뉴">
+      <a href="../" data-i18n="nav.tools">도구</a>
+      <a href="../about.html" data-i18n="nav.about">소개</a>
+      <a href="../privacy.html" data-i18n="nav.privacy">개인정보처리방침</a>
+    </nav>
+    <div class="header-right">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang-btn="ko" class="active" aria-pressed="true">KO</button>
+        <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="tool-page">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="breadcrumb">
+      <a href="../" data-i18n="nav.home">홈</a><span class="sep">/</span>
+      <span data-i18n="timer.h1">타이머 · 뽀모도로 · 스톱워치</span>
+    </nav>
+
+    <div class="tool-head">
+      <h1>
+        <span class="t-icon" style="background:#e3f5ff;color:#0369a1" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg>
+        </span>
+        <span data-i18n="timer.h1">타이머 · 뽀모도로 · 스톱워치</span>
+      </h1>
+      <p class="lead" data-i18n="timer.lead"></p>
+      <div class="badges">
+        <span class="badge ok" data-i18n="timer.badge1">3초 만에 시작</span>
+        <span class="badge" data-i18n="timer.badge2">탭 제목 표시</span>
+        <span class="badge" data-i18n="timer.badge3">알림음 3종</span>
+        <span class="badge" data-i18n="timer.badge4">링크 공유</span>
+      </div>
+    </div>
+
+    <section class="app-card" aria-label="타이머 도구">
+      <div class="tabs" role="tablist" aria-label="타이머 종류">
+        <button type="button" class="tab active" role="tab" id="tab-timer" data-tab="timer" aria-selected="true" aria-controls="panel-timer" data-i18n="timer.tab.timer">타이머</button>
+        <button type="button" class="tab" role="tab" id="tab-pomo" data-tab="pomo" aria-selected="false" aria-controls="panel-pomo" data-i18n="timer.tab.pomo">뽀모도로</button>
+        <button type="button" class="tab" role="tab" id="tab-stopwatch" data-tab="stopwatch" aria-selected="false" aria-controls="panel-stopwatch" data-i18n="timer.tab.stopwatch">스톱워치</button>
+      </div>
+
+      <div class="timer-layout">
+      <div class="timer-stage">
+        <div class="timer-dial" id="dial">
+          <svg viewBox="0 0 220 220" aria-hidden="true">
+            <circle class="ring-bg" cx="110" cy="110" r="96"></circle>
+            <circle class="ring-fg" id="ring" cx="110" cy="110" r="96"></circle>
+          </svg>
+          <div class="timer-face">
+            <div class="timer-time" id="timeDisplay" role="timer" aria-live="off">10:00</div>
+            <div class="timer-sub" id="phaseLabel">준비</div>
+          </div>
+        </div>
+      </div>
+        <div class="timer-controls">
+
+        <div class="timer-actions">
+          <button type="button" class="btn btn-primary" id="startBtn" data-i18n="timer.start">시작</button>
+          <button type="button" class="btn" id="lapBtn" hidden data-i18n="timer.lap">랩</button>
+          <button type="button" class="btn" id="resetBtn" data-i18n="timer.reset">리셋</button>
+        </div>
+
+        <div class="sound-row">
+          <label for="soundSelect" data-i18n="timer.sound.label">알림음</label>
+          <select id="soundSelect" class="select">
+            <option value="bell" data-i18n="timer.sound.bell">기본 벨</option>
+            <option value="chime" data-i18n="timer.sound.chime">부드러운 차임</option>
+            <option value="silent" data-i18n="timer.sound.silent">무음</option>
+          </select>
+        </div>
+
+        <div id="panel-timer" role="tabpanel" aria-labelledby="tab-timer" style="margin-top:18px">
+          <div class="timer-presets" id="presetRow">
+            <button type="button" class="chip" data-min="1">1분</button>
+            <button type="button" class="chip" data-min="3">3분</button>
+            <button type="button" class="chip" data-min="5">5분</button>
+            <button type="button" class="chip active" data-min="10">10분</button>
+            <button type="button" class="chip" data-min="20">20분</button>
+            <button type="button" class="chip" data-min="30">30분</button>
+            <button type="button" class="chip" data-min="60">60분</button>
+          </div>
+          <div class="custom-time">
+            <div class="field">
+              <label for="customH" data-i18n="timer.custom.h">시</label>
+              <input id="customH" class="input num" type="text" inputmode="numeric" value="0">
+            </div>
+            <div class="field">
+              <label for="customM" data-i18n="timer.custom.m">분</label>
+              <input id="customM" class="input num" type="text" inputmode="numeric" value="10">
+            </div>
+            <div class="field">
+              <label for="customS" data-i18n="timer.custom.s">초</label>
+              <input id="customS" class="input num" type="text" inputmode="numeric" value="0">
+            </div>
+            <button type="button" class="btn" id="applyCustom" style="margin-bottom:0" data-i18n="timer.custom.apply">적용</button>
+          </div>
+          <p class="hint" style="text-align:center;margin:10px 0 0">
+            <button type="button" class="btn btn-sm btn-ghost" id="shareTimer" data-i18n="timer.shareBtn">이 시간으로 공유 링크 복사</button>
+          </p>
+        </div>
+
+        <div id="panel-pomo" role="tabpanel" aria-labelledby="tab-pomo" hidden style="margin-top:18px">
+          <div class="pomo-track" id="pomoTrack"></div>
+          <p class="hint" style="text-align:center;margin:10px 0 0" data-i18n="timer.pomo.hint">25분 집중 후 5분 휴식, 4회마다 15분 긴 휴식</p>
+          <div style="display:flex;gap:8px;justify-content:center;margin-top:12px;flex-wrap:wrap">
+            <button type="button" class="btn btn-sm" id="nextPhaseBtn" data-i18n="timer.pomo.next">다음 단계</button>
+            <span class="badge" id="pomoCount">0</span>
+          </div>
+        </div>
+
+        <div id="panel-stopwatch" role="tabpanel" aria-labelledby="tab-stopwatch" hidden style="margin-top:18px">
+          <div id="lapWrap" hidden>
+            <table class="lap-table">
+              <thead>
+                <tr>
+                  <th data-i18n="timer.lapNo">구간</th>
+                  <th class="num" data-i18n="timer.lapTime">기록</th>
+                  <th class="num" data-i18n="timer.lapTotal">누적</th>
+                </tr>
+              </thead>
+              <tbody id="lapBody"></tbody>
+            </table>
+          </div>
+          <p class="note" id="lapEmpty" data-i18n="timer.stopwatch.lapEmpty">랩 버튼을 누르면 기록이 쌓입니다.</p>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <aside class="ad-slot" aria-label="광고">
+      <span class="ad-label" data-i18n="ad.label">광고</span>
+      <p data-i18n="ad.text"></p>
+    </aside>
+
+    <section class="prose">
+      <h2 data-i18n="timer.use.title">이런 때 써요</h2>
+      <div class="use-cases">
+        <div class="use-case">
+          <span class="uc-emoji" aria-hidden="true">📚</span>
+          <h3 data-i18n="timer.use1.title">집중 작업</h3>
+          <p data-i18n="timer.use1.desc"></p>
+        </div>
+        <div class="use-case">
+          <span class="uc-emoji" aria-hidden="true">🍳</span>
+          <h3 data-i18n="timer.use2.title">요리·운동</h3>
+          <p data-i18n="timer.use2.desc"></p>
+        </div>
+        <div class="use-case">
+          <span class="uc-emoji" aria-hidden="true">⏱️</span>
+          <h3 data-i18n="timer.use3.title">모임 진행</h3>
+          <p data-i18n="timer.use3.desc"></p>
+        </div>
+      </div>
+
+      <h2 data-i18n="timer.how.title">사용 방법</h2>
+      <ol>
+        <li data-i18n="timer.how.li1"></li>
+        <li data-i18n="timer.how.li2"></li>
+        <li data-i18n="timer.how.li3"></li>
+        <li data-i18n="timer.how.li4"></li>
+      </ol>
+
+      <h2 data-i18n="timer.faq.title">자주 묻는 질문</h2>
+      <div class="faq">
+        <details>
+          <summary data-i18n="timer.faq.q1"></summary>
+          <div class="faq-body"><p data-i18n="timer.faq.a1"></p></div>
+        </details>
+        <details>
+          <summary data-i18n="timer.faq.q2"></summary>
+          <div class="faq-body"><p data-i18n="timer.faq.a2"></p></div>
+        </details>
+        <details>
+          <summary data-i18n="timer.faq.q3"></summary>
+          <div class="faq-body"><p data-i18n="timer.faq.a3"></p></div>
+        </details>
+        <details>
+          <summary data-i18n="timer.faq.q4"></summary>
+          <div class="faq-body"><p data-i18n="timer.faq.a4"></p></div>
+        </details>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../" data-i18n-aria="brand.home" aria-label="픽툴즈 홈">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff"/><rect x="13.4" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="3" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="13.4" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".45"/></svg>
+          </span>
+          <span class="brand-text"><span data-i18n="brand.name">픽툴즈</span></span>
+        </a>
+        <p data-i18n="footer.desc"></p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.col.tools">도구</h4>
+        <a href="../ladder/" data-i18n="home.card.ladder.name">사다리타기</a>
+        <a href="../random/" data-i18n="home.card.random.name">랜덤 뽑기 · 룰렛</a>
+        <a href="../timer/" data-i18n="home.card.timer.name">타이머 · 뽀모도로</a>
+        <a href="../calc/" data-i18n="home.card.calc.name">생활 계산기</a>
+        <a href="../charcount/" data-i18n="home.card.cc.name">글자수 세기</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.col.site">사이트</h4>
+        <a href="../about.html" data-i18n="footer.about">사이트 소개</a>
+        <a href="../privacy.html" data-i18n="footer.privacy">개인정보처리방침</a>
+        <a href="mailto:dla208563@gmail.com" data-i18n="footer.contact">문의하기</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="footer.copyright"></span>
+      <span data-i18n="footer.note"></span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/i18n.js"></script>
+<script src="../assets/js/common.js"></script>
+<script src="../assets/js/timer.js"></script>
+</body>
+</html>

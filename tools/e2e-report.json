@@ -1,0 +1,657 @@
+{
+  "total": 130,
+  "passed": 130,
+  "failed": 0,
+  "results": [
+    {
+      "name": "link 200 /assets/favicon.svg",
+      "ok": true,
+      "detail": "http://127.0.0.1:35063/assets/favicon.svg"
+    },
+    {
+      "name": "link 200 /assets/css/style.css",
+      "ok": true,
+      "detail": "http://127.0.0.1:35063/assets/css/style.css"
+    },
+    {
+      "name": "link 200 /",
+      "ok": true,
+      "detail": "http://127.0.0.1:35063/"
+    },
+    {
+      "name": "link 200 /about.html",
+      "ok": true,
+      "detail": "http://127.0.0.1:35063/about.html"
+    },
+    {
+      "name": "link 200 /privacy.html",
+      "ok": true,
+      "detail": "http://127.0.0.1:35063/privacy.html"
+    },
+    {
+      "name": "link 200 /ladder",
+      "ok": true,
+      "detail": "http://127.0.0.1:35063/ladder"
+    },
+    {
+      "name": "link 200 /random",
+      "ok": true,
+      "detail": "http://127.0.0.1:35063/random"
+    },
+    {
+      "name": "link 200 /timer",
+      "ok": true,
+      "detail": "http://127.0.0.1:35063/timer"
+    },
+    {
+      "name": "link 200 /calc",
+      "ok": true,
+      "detail": "http://127.0.0.1:35063/calc"
+    },
+    {
+      "name": "link 200 /charcount",
+      "ok": true,
+      "detail": "http://127.0.0.1:35063/charcount"
+    },
+    {
+      "name": "[mobile] home title",
+      "ok": true,
+      "detail": "픽툴즈 — 사다리타기·룰렛·타이머·계산기 무료 도구"
+    },
+    {
+      "name": "[mobile] home 5 tool cards",
+      "ok": true,
+      "detail": "5"
+    },
+    {
+      "name": "[mobile] home search filter",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "name": "[mobile] home search reset",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] home no overflow",
+      "ok": true,
+      "detail": "[390, 390]"
+    },
+    {
+      "name": "[mobile] home console",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] ladder title",
+      "ok": true,
+      "detail": "사다리타기 무료 — 참가자 12명까지, 결과 바로 보기 | 픽툴즈"
+    },
+    {
+      "name": "[mobile] ladder rows=4",
+      "ok": true,
+      "detail": "4"
+    },
+    {
+      "name": "[mobile] ladder svg lines",
+      "ok": true,
+      "detail": "4"
+    },
+    {
+      "name": "[mobile] ladder 4 pairs",
+      "ok": true,
+      "detail": "['민수\\n→\\n한턱 쏘기', '지은\\n→\\n패스', '도윤\\n→\\n패스', '서연\\n→\\n패스']"
+    },
+    {
+      "name": "[mobile] ladder is a permutation",
+      "ok": true,
+      "detail": "[0, 3, 1, 2]"
+    },
+    {
+      "name": "[mobile] ladder pairs=all players",
+      "ok": true,
+      "detail": "['한턱 쏘기', '패스', '패스', '패스']"
+    },
+    {
+      "name": "[mobile] ladder state count",
+      "ok": true,
+      "detail": "4"
+    },
+    {
+      "name": "[mobile] ladder plus -> 5 rows",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] ladder team preset 6",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] ladder localStorage restore",
+      "ok": true,
+      "detail": "테스터"
+    },
+    {
+      "name": "[mobile] ladder share link",
+      "ok": true,
+      "detail": "http://127.0.0.1:35063/ladder/?d=eyJjb3VudCI6NiwibmFtZXMiOlsi7YWM7Iqk7YSwIiwi7KeA7J2AIiwi64-E7JykIiwi7ISc7JewIiwi7ZWY64q"
+    },
+    {
+      "name": "[mobile] ladder share restores names",
+      "ok": true,
+      "detail": "['테스터', '지은', '도윤', '서연', '하늘', '준호']"
+    },
+    {
+      "name": "[mobile] ladder console",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] random title",
+      "ok": true,
+      "detail": "랜덤 뽑기·돌림판 룰렛 — 제비뽑기·팀 나누기 무료 | 픽툴즈"
+    },
+    {
+      "name": "[mobile] roulette spin winner",
+      "ok": true,
+      "detail": "당첨! 짬뽕"
+    },
+    {
+      "name": "[mobile] draw 6 balls",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "name": "[mobile] draw no duplicates",
+      "ok": true,
+      "detail": "[['14', '30', '32', '33', '35', '37'], ['3', '15', '18', '19', '40', '42']]"
+    },
+    {
+      "name": "[mobile] team cards",
+      "ok": true,
+      "detail": "2"
+    },
+    {
+      "name": "[mobile] team members",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] random console",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] timer title",
+      "ok": true,
+      "detail": "온라인 타이머·뽀모도로·스톱워치 — 설치 없이 무료 | 픽툴즈"
+    },
+    {
+      "name": "[mobile] timer counts down",
+      "ok": true,
+      "detail": "00:59"
+    },
+    {
+      "name": "[mobile] timer tab title",
+      "ok": true,
+      "detail": "00:59 · 픽툴즈 타이머"
+    },
+    {
+      "name": "[mobile] timer paused title restored",
+      "ok": true,
+      "detail": "온라인 타이머·뽀모도로·스톱워치 — 설치 없이 무료 | 픽툴즈"
+    },
+    {
+      "name": "[mobile] stopwatch runs",
+      "ok": true,
+      "detail": "00:01.00"
+    },
+    {
+      "name": "[mobile] stopwatch lap",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] pomodoro label",
+      "ok": true,
+      "detail": "집중 · 0"
+    },
+    {
+      "name": "[mobile] timer console",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] calc title",
+      "ok": true,
+      "detail": "연봉 실수령액·주휴수당·부가세·평수 계산기 (2026) | 픽툴즈"
+    },
+    {
+      "name": "[mobile] salary net computed",
+      "ok": true,
+      "detail": "2,866,659원"
+    },
+    {
+      "name": "[mobile] salary breakdown rows",
+      "ok": true,
+      "detail": "9"
+    },
+    {
+      "name": "[mobile] salary updates on input",
+      "ok": true,
+      "detail": "[2866659, 4130046]"
+    },
+    {
+      "name": "[mobile] salary comma format",
+      "ok": true,
+      "detail": "6,000"
+    },
+    {
+      "name": "[mobile] weekly allowance computed",
+      "ok": true,
+      "detail": "41,280원"
+    },
+    {
+      "name": "[mobile] vat reverse",
+      "ok": true,
+      "detail": "1,000,000원"
+    },
+    {
+      "name": "[mobile] pyeong convert",
+      "ok": true,
+      "detail": "79.34㎡"
+    },
+    {
+      "name": "[mobile] calc console",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] charcount total",
+      "ok": true,
+      "detail": "[41, 41]"
+    },
+    {
+      "name": "[mobile] charcount no-space",
+      "ok": true,
+      "detail": "[33, 33]"
+    },
+    {
+      "name": "[mobile] charcount lines=2",
+      "ok": true,
+      "detail": "2"
+    },
+    {
+      "name": "[mobile] charcount utf8",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] charcount goal bar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] charcount console",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] EN hero",
+      "ok": true,
+      "detail": "Five free tools\nthat open in one tap"
+    },
+    {
+      "name": "[mobile] EN html lang",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] EN title",
+      "ok": true,
+      "detail": "PickTools — Free Ladder, Roulette, Timer & Calculator Tools"
+    },
+    {
+      "name": "[mobile] EN card label",
+      "ok": true,
+      "detail": "Ladder game"
+    },
+    {
+      "name": "[mobile] EN no raw keys on ladder",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[mobile] EN no raw keys on random",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[mobile] EN no raw keys on timer",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[mobile] EN no raw keys on calc",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[mobile] EN no raw keys on charcount",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[mobile] EN no raw keys on about",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[mobile] EN no raw keys on privacy",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[desktop] home title",
+      "ok": true,
+      "detail": "픽툴즈 — 사다리타기·룰렛·타이머·계산기 무료 도구"
+    },
+    {
+      "name": "[desktop] home 5 tool cards",
+      "ok": true,
+      "detail": "5"
+    },
+    {
+      "name": "[desktop] home search filter",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "name": "[desktop] home search reset",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] home no overflow",
+      "ok": true,
+      "detail": "[1280, 1280]"
+    },
+    {
+      "name": "[desktop] home console",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] ladder title",
+      "ok": true,
+      "detail": "사다리타기 무료 — 참가자 12명까지, 결과 바로 보기 | 픽툴즈"
+    },
+    {
+      "name": "[desktop] ladder rows=4",
+      "ok": true,
+      "detail": "4"
+    },
+    {
+      "name": "[desktop] ladder svg lines",
+      "ok": true,
+      "detail": "4"
+    },
+    {
+      "name": "[desktop] ladder 4 pairs",
+      "ok": true,
+      "detail": "['민수\\n→\\n패스', '지은\\n→\\n한턱 쏘기', '도윤\\n→\\n패스', '서연\\n→\\n패스']"
+    },
+    {
+      "name": "[desktop] ladder is a permutation",
+      "ok": true,
+      "detail": "[2, 0, 1, 3]"
+    },
+    {
+      "name": "[desktop] ladder pairs=all players",
+      "ok": true,
+      "detail": "['패스', '한턱 쏘기', '패스', '패스']"
+    },
+    {
+      "name": "[desktop] ladder state count",
+      "ok": true,
+      "detail": "4"
+    },
+    {
+      "name": "[desktop] ladder plus -> 5 rows",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] ladder team preset 6",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] ladder localStorage restore",
+      "ok": true,
+      "detail": "테스터"
+    },
+    {
+      "name": "[desktop] ladder share link",
+      "ok": true,
+      "detail": "http://127.0.0.1:35063/ladder/?d=eyJjb3VudCI6NiwibmFtZXMiOlsi7YWM7Iqk7YSwIiwi7KeA7J2AIiwi64-E7JykIiwi7ISc7JewIiwi7ZWY64q"
+    },
+    {
+      "name": "[desktop] ladder share restores names",
+      "ok": true,
+      "detail": "['테스터', '지은', '도윤', '서연', '하늘', '준호']"
+    },
+    {
+      "name": "[desktop] ladder console",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] random title",
+      "ok": true,
+      "detail": "랜덤 뽑기·돌림판 룰렛 — 제비뽑기·팀 나누기 무료 | 픽툴즈"
+    },
+    {
+      "name": "[desktop] roulette spin winner",
+      "ok": true,
+      "detail": "당첨! 돈까스"
+    },
+    {
+      "name": "[desktop] draw 6 balls",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "name": "[desktop] draw no duplicates",
+      "ok": true,
+      "detail": "[['1', '4', '9', '28', '38', '39'], ['14', '31', '33', '34', '43', '45']]"
+    },
+    {
+      "name": "[desktop] team cards",
+      "ok": true,
+      "detail": "2"
+    },
+    {
+      "name": "[desktop] team members",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] random console",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] timer title",
+      "ok": true,
+      "detail": "온라인 타이머·뽀모도로·스톱워치 — 설치 없이 무료 | 픽툴즈"
+    },
+    {
+      "name": "[desktop] timer counts down",
+      "ok": true,
+      "detail": "00:59"
+    },
+    {
+      "name": "[desktop] timer tab title",
+      "ok": true,
+      "detail": "00:59 · 픽툴즈 타이머"
+    },
+    {
+      "name": "[desktop] timer paused title restored",
+      "ok": true,
+      "detail": "온라인 타이머·뽀모도로·스톱워치 — 설치 없이 무료 | 픽툴즈"
+    },
+    {
+      "name": "[desktop] stopwatch runs",
+      "ok": true,
+      "detail": "00:01.00"
+    },
+    {
+      "name": "[desktop] stopwatch lap",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] pomodoro label",
+      "ok": true,
+      "detail": "집중 · 0"
+    },
+    {
+      "name": "[desktop] timer console",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] calc title",
+      "ok": true,
+      "detail": "연봉 실수령액·주휴수당·부가세·평수 계산기 (2026) | 픽툴즈"
+    },
+    {
+      "name": "[desktop] salary net computed",
+      "ok": true,
+      "detail": "2,866,659원"
+    },
+    {
+      "name": "[desktop] salary breakdown rows",
+      "ok": true,
+      "detail": "9"
+    },
+    {
+      "name": "[desktop] salary updates on input",
+      "ok": true,
+      "detail": "[2866659, 4130046]"
+    },
+    {
+      "name": "[desktop] salary comma format",
+      "ok": true,
+      "detail": "6,000"
+    },
+    {
+      "name": "[desktop] weekly allowance computed",
+      "ok": true,
+      "detail": "41,280원"
+    },
+    {
+      "name": "[desktop] vat reverse",
+      "ok": true,
+      "detail": "1,000,000원"
+    },
+    {
+      "name": "[desktop] pyeong convert",
+      "ok": true,
+      "detail": "79.34㎡"
+    },
+    {
+      "name": "[desktop] calc console",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] charcount total",
+      "ok": true,
+      "detail": "[41, 41]"
+    },
+    {
+      "name": "[desktop] charcount no-space",
+      "ok": true,
+      "detail": "[33, 33]"
+    },
+    {
+      "name": "[desktop] charcount lines=2",
+      "ok": true,
+      "detail": "2"
+    },
+    {
+      "name": "[desktop] charcount utf8",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] charcount goal bar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] charcount console",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] EN hero",
+      "ok": true,
+      "detail": "Five free tools\nthat open in one tap"
+    },
+    {
+      "name": "[desktop] EN html lang",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] EN title",
+      "ok": true,
+      "detail": "PickTools — Free Ladder, Roulette, Timer & Calculator Tools"
+    },
+    {
+      "name": "[desktop] EN card label",
+      "ok": true,
+      "detail": "Ladder game"
+    },
+    {
+      "name": "[desktop] EN no raw keys on ladder",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[desktop] EN no raw keys on random",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[desktop] EN no raw keys on timer",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[desktop] EN no raw keys on calc",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[desktop] EN no raw keys on charcount",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[desktop] EN no raw keys on about",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[desktop] EN no raw keys on privacy",
+      "ok": true,
+      "detail": "[]"
+    }
+  ]
+}

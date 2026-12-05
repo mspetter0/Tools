@@ -1,0 +1,119 @@
+# 픽툴즈 (PickTools)
+
+검색 유입과 Google AdSense 수익화를 목표로 만든 **무료 도구 허브**입니다.
+빌드 도구 없이 정적 HTML/CSS/JS만으로 동작하며, GitHub Pages(`mspetter0/Tools`)에 그대로 올려 사용합니다.
+
+- 라이브: <https://mspetter0.github.io/Tools/>
+- 저장소: <https://github.com/mspetter0/Tools>
+
+## 도구
+
+| 경로 | 도구 | 핵심 기능 |
+| --- | --- | --- |
+| `/` | 홈 | 도구 카드 5개, 즉시 검색, KO/EN 전환 |
+| `/ladder/` | 사다리타기 | 참가자 2~12명, 이름·결과 편집, 프리셋, 경로 애니메이션, 링크 공유 |
+| `/random/` | 랜덤 뽑기 | 돌림판(감속 회전), 중복 없는 제비뽑기, 팀 나누기 |
+| `/timer/` | 타이머 | 1~60분 프리셋·직접 설정, 뽀모도로(25/5), 스톱워치, 탭 제목 표시, 알림음 3종 |
+| `/calc/` | 생활 계산기 | 2026년 연봉 실수령액, 주휴수당, 부가세 정산·역산, 평수↔㎡ |
+| `/charcount/` | 글자수 세기 | 공백 포함·제외, UTF-8/EUC-KR 바이트, 단어·줄, 읽기·발표 시간, 목표 진행 바 |
+| `/about.html` | 소개 | 사이트 소개·운영 원칙 (AdSense 심사용) |
+| `/privacy.html` | 개인정보처리방침 | 쿠키·Google AdSense 제3자 광고 안내 (AdSense 심사용) |
+
+## 폴더 구조
+
+```
+.
+├─ index.html              홈
+├─ about.html              사이트 소개
+├─ privacy.html            개인정보처리방침
+├─ ladder/index.html       사다리타기
+├─ random/index.html       랜덤 뽑기·룰렛
+├─ timer/index.html        타이머·뽀모도로·스톱워치
+├─ calc/index.html         생활 계산기
+├─ charcount/index.html    글자수 세기
+├─ assets/
+│  ├─ css/style.css        공통 디자인 시스템·도구별 스타일
+│  ├─ js/i18n.js           한/영 문구 사전 (약 450개 키)
+│  ├─ js/common.js         언어 전환·저장·복사·토스트·탭
+│  ├─ js/ladder.js         사다리 생성(시드)·경로 애니메이션
+│  ├─ js/random.js         룰렛 캔버스·제비뽑기·팀 나누기
+│  ├─ js/timer.js          카운트다운·뽀모도로·스톱워치·Web Audio
+│  ├─ js/calc.js           2026년 요율 계산식
+│  ├─ js/charcount.js      글자·바이트·시간 계산
+│  └─ favicon.svg
+├─ sitemap.xml · robots.txt · ads.txt
+├─ screenshots/            모바일/데스크톱 검증 스크린샷
+└─ tools/
+   ├─ e2e.py               Playwright E2E (모바일 390×844 / 데스크톱 1280×800)
+   ├─ check_i18n.py        문구 키 누락 검사
+   └─ e2e-report.json      마지막 검증 결과
+```
+
+## 기술 원칙
+
+- **빌드 없음**: HTML/CSS/JS 파일을 그대로 올리면 동작합니다.
+- **상대 경로**: 모든 내부 링크·CSS·JS는 `./`, `../`만 사용합니다. 하위 폴더(`/Tools/`)에 배포해도, 저장소 루트에 배포해도 그대로 열립니다.
+- **데이터는 브라우저에만**: 입력값은 `localStorage`에만 저장되고 서버로 전송하지 않습니다.
+
+저장 키:
+
+| 키 | 내용 |
+| --- | --- |
+| `pt.lang` | 선택한 언어(`ko`/`en`) |
+| `pt.ladder.v1` | 참가자 이름·결과·사다리 시드 |
+| `pt.random.wheel.v1` | 돌림판 항목 |
+| `pt.random.draw.v1` | 제비뽑기 범위·개수·기록 |
+| `pt.random.team.v1` | 팀 나누기 이름·팀 수 |
+| `pt.timer.sound` | 알림음 선택 |
+| `pt.calc.v1` | 계산기 입력값 |
+| `pt.cc.v1` | 글자수 세기 내용·목표 |
+
+## 로컬 실행
+
+```bash
+cd Tools
+python3 -m http.server 8000
+# http://localhost:8000/
+```
+
+## 검증
+
+```bash
+# Playwright 설치 필요 (pip install playwright && playwright install chromium)
+LD_LIBRARY_PATH=/workspace/.chromedeps/root/usr/lib/x86_64-linux-gnu \
+  python3 tools/e2e.py
+
+python3 tools/check_i18n.py     # 문구 키 누락 확인
+```
+
+E2E는 홈·도구 5개·소개·방침을 모바일/데스크톱 두 화면에서 열어
+검색 필터, 사다리 실행, 룰렛 회전, 타이머 카운트다운, 계산기 입력, 글자수 집계,
+언어 전환, 내부 링크 200 응답, 콘솔 에러 0건을 확인하고
+`screenshots/`에 스크린샷을 저장합니다.
+
+## 배포 (GitHub Pages)
+
+```bash
+git clone https://github.com/mspetter0/Tools.git
+cd Tools
+# 이 폴더의 파일을 복사한 뒤
+git add -A && git commit -m "PickTools: 도구 5종 + SEO/AdSense 페이지"
+git push origin main
+```
+
+저장소 → Settings → Pages → Source: **Deploy from a branch**, Branch: `main` / `/ (root)`.
+
+## 애드센스 승인 후 할 일
+
+1. **`ads.txt`**: 주석 처리된 줄을 풀고 `pub-XXXXXXXXXXXXXXXX`을 실제 게시자 ID로 교체.
+   ```
+   google.com, pub-1234567890123456, DIRECT, f08c47fec0942fa0
+   ```
+2. **광고 코드 삽입**: 각 페이지의 `<aside class="ad-slot">` 안에 있는 주석을 해제하고
+   `data-ad-client`, `data-ad-slot` 값을 채웁니다. (페이지당 광고 1개, 본문을 가리지 않는 위치)
+3. **사이트 추가**: 애드센스 → 사이트 → `mspetter0.github.io/Tools/` 등록 후 소유 확인.
+4. 승인 전에는 광고 영역이 점선 안내 박스로 표시되며, 정책상 문제가 없습니다.
+
+## 문의
+
+dla208563@gmail.com

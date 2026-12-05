@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>사다리타기 무료 — 참가자 12명까지, 결과 바로 보기 | 픽툴즈</title>
+<meta name="description" content="온라인 사다리타기로 점심 내기, 커피 쏘기, 청소 당번을 정하세요. 참가자 2~12명, 이름·결과 직접 입력, 경로 애니메이션, 자동 저장과 링크 공유를 지원합니다.">
+<meta name="theme-color" content="#6d28d9">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PickTools">
+<meta property="og:title" content="사다리타기 무료 — 참가자 12명까지, 결과 바로 보기">
+<meta property="og:description" content="점심 내기, 커피 쏘기, 청소 당번을 사다리로 정하세요. 이름과 결과를 넣고 경로를 따라가며 확인합니다.">
+<meta property="og:url" content="https://mspetter0.github.io/Tools/ladder/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "사다리타기 (Ladder Game)",
+  "url": "https://mspetter0.github.io/Tools/ladder/",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript",
+  "inLanguage": ["ko", "en"],
+  "isAccessibleForFree": true,
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"},
+  "description": "참가자 2~12명의 이름과 결과를 넣고 경로 애니메이션으로 결과를 확인하는 무료 온라인 사다리타기."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "픽툴즈", "item": "https://mspetter0.github.io/Tools/"},
+    {"@type": "ListItem", "position": 2, "name": "사다리타기", "item": "https://mspetter0.github.io/Tools/ladder/"}
+  ]
+}
+</script>
+</head>
+<body data-title-key="ladder.meta.title" data-desc-key="ladder.meta.desc">
+<a class="skip" href="#main" data-i18n="skip.link">본문으로 건너뛰기</a>
+
+<header class="site-header">
+  <div class="container inner">
+    <a class="brand" href="../" data-i18n-aria="brand.home" aria-label="픽툴즈 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff"/><rect x="13.4" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="3" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="13.4" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".45"/></svg>
+      </span>
+      <span class="brand-text"><span data-i18n="brand.name">픽툴즈</span></span>
+    </a>
+    <nav class="site-nav" aria-label="메인 메뉴">
+      <a href="../" data-i18n="nav.tools">도구</a>
+      <a href="../about.html" data-i18n="nav.about">소개</a>
+      <a href="../privacy.html" data-i18n="nav.privacy">개인정보처리방침</a>
+    </nav>
+    <div class="header-right">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang-btn="ko" class="active" aria-pressed="true">KO</button>
+        <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="tool-page">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="breadcrumb">
+      <a href="../" data-i18n="nav.home">홈</a><span class="sep">/</span>
+      <span data-i18n="ladder.h1">사다리타기</span>
+    </nav>
+
+    <div class="tool-head">
+      <h1>
+        <span class="t-icon" style="background:#f1ecff;color:#6d28d9" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v18M17 3v18M7 7h10M7 12h10M7 17h10"/></svg>
+        </span>
+        <span data-i18n="ladder.h1">사다리타기</span>
+      </h1>
+      <p class="lead" data-i18n="ladder.lead"></p>
+      <div class="badges">
+        <span class="badge ok" data-i18n="ladder.badge1">2~12명</span>
+        <span class="badge" data-i18n="ladder.badge2">경로 애니메이션</span>
+        <span class="badge" data-i18n="ladder.badge3">자동 저장</span>
+        <span class="badge" data-i18n="ladder.badge4">링크 공유</span>
+      </div>
+    </div>
+
+    <section class="app-card" aria-label="사다리타기 도구">
+      <div class="app-bar">
+        <div class="block">
+          <span class="field-label" data-i18n="ladder.count.label">참가자 수</span>
+          <div class="stepper">
+            <button type="button" id="minusBtn" aria-label="참가자 줄이기">−</button>
+            <span class="val" id="countVal" aria-live="polite">4</span>
+            <button type="button" id="plusBtn" aria-label="참가자 늘리기">+</button>
+          </div>
+        </div>
+        <div class="block grow">
+          <span class="field-label" data-i18n="ladder.preset.label">빠른 프리셋</span>
+          <div class="preset-row" id="presetRow">
+            <button type="button" class="chip" data-preset="lunch" data-i18n="ladder.preset.lunch">점심 내기</button>
+            <button type="button" class="chip" data-preset="coffee" data-i18n="ladder.preset.coffee">커피 쏘기</button>
+            <button type="button" class="chip" data-preset="chore" data-i18n="ladder.preset.chore">청소 당번</button>
+            <button type="button" class="chip" data-preset="team" data-i18n="ladder.preset.team">팀 나누기</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="editor-head" aria-hidden="true">
+        <span></span>
+        <span data-i18n="ladder.editor.name">참가자 이름</span>
+        <span data-i18n="ladder.editor.result">결과</span>
+      </div>
+      <div class="editor" id="editor"></div>
+
+      <div class="ladder-stage">
+        <div class="ladder-wrap">
+          <div class="ladder-labels top" id="labelsTop"></div>
+          <div class="svg-holder">
+            <svg class="ladder-svg" id="ladderSvg" viewBox="0 0 1000 560" preserveAspectRatio="none" role="img" aria-label="사다리"></svg>
+            <div class="ladder-runner" id="runner" aria-hidden="true"></div>
+          </div>
+          <div class="ladder-labels bottom" id="labelsBottom"></div>
+        </div>
+      </div>
+      <p class="note" style="margin-top:10px" data-i18n="ladder.hint.tap">이름을 누르면 한 명씩 결과를 볼 수 있어요</p>
+
+      <div class="app-actions" role="group" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px">
+        <button type="button" class="btn btn-primary" id="playAllBtn" data-i18n="ladder.actions.all">전체 결과 보기</button>
+        <button type="button" class="btn" id="shuffleBtn" data-i18n="ladder.actions.generate">사다리 다시 만들기</button>
+        <button type="button" class="btn" id="shareBtn" data-i18n="ladder.actions.share">공유 링크</button>
+        <button type="button" class="btn btn-ghost" id="resetBtn" data-i18n="ladder.actions.reset">초기화</button>
+      </div>
+
+      <div style="margin-top:18px">
+        <h2 class="field-label" data-i18n="ladder.result.title">결과</h2>
+        <div class="pair-list" id="pairList"></div>
+        <p class="note" id="resultNote" data-i18n="ladder.result.empty" style="margin-top:10px"></p>
+      </div>
+    </section>
+
+    <aside class="ad-slot" aria-label="광고">
+      <span class="ad-label" data-i18n="ad.label">광고</span>
+      <p data-i18n="ad.text"></p>
+    </aside>
+
+    <section class="prose">
+      <h2 data-i18n="ladder.use.title">이런 때 써요</h2>
+      <div class="use-cases">
+        <div class="use-case">
+          <span class="uc-emoji" aria-hidden="true">🍚</span>
+          <h3 data-i18n="ladder.use1.title">점심값 내기</h3>
+          <p data-i18n="ladder.use1.desc"></p>
+        </div>
+        <div class="use-case">
+          <span class="uc-emoji" aria-hidden="true">🧹</span>
+          <h3 data-i18n="ladder.use2.title">청소·당직 정하기</h3>
+          <p data-i18n="ladder.use2.desc"></p>
+        </div>
+        <div class="use-case">
+          <span class="uc-emoji" aria-hidden="true">👥</span>
+          <h3 data-i18n="ladder.use3.title">팀·자리 편성</h3>
+          <p data-i18n="ladder.use3.desc"></p>
+        </div>
+      </div>
+
+      <h2 data-i18n="ladder.how.title">사용 방법</h2>
+      <ol>
+        <li data-i18n="ladder.how.li1"></li>
+        <li data-i18n="ladder.how.li2"></li>
+        <li data-i18n="ladder.how.li3"></li>
+        <li data-i18n="ladder.how.li4"></li>
+      </ol>
+
+      <h2 data-i18n="ladder.faq.title">자주 묻는 질문</h2>
+      <div class="faq">
+        <details>
+          <summary data-i18n="ladder.faq.q1"></summary>
+          <div class="faq-body"><p data-i18n="ladder.faq.a1"></p></div>
+        </details>
+        <details>
+          <summary data-i18n="ladder.faq.q2"></summary>
+          <div class="faq-body"><p data-i18n="ladder.faq.a2"></p></div>
+        </details>
+        <details>
+          <summary data-i18n="ladder.faq.q3"></summary>
+          <div class="faq-body"><p data-i18n="ladder.faq.a3"></p></div>
+        </details>
+        <details>
+          <summary data-i18n="ladder.faq.q4"></summary>
+          <div class="faq-body"><p data-i18n="ladder.faq.a4"></p></div>
+        </details>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../" data-i18n-aria="brand.home" aria-label="픽툴즈 홈">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff"/><rect x="13.4" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="3" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="13.4" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".45"/></svg>
+          </span>
+          <span class="brand-text"><span data-i18n="brand.name">픽툴즈</span></span>
+        </a>
+        <p data-i18n="footer.desc"></p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.col.tools">도구</h4>
+        <a href="../ladder/" data-i18n="home.card.ladder.name">사다리타기</a>
+        <a href="../random/" data-i18n="home.card.random.name">랜덤 뽑기 · 룰렛</a>
+        <a href="../timer/" data-i18n="home.card.timer.name">타이머 · 뽀모도로</a>
+        <a href="../calc/" data-i18n="home.card.calc.name">생활 계산기</a>
+        <a href="../charcount/" data-i18n="home.card.cc.name">글자수 세기</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.col.site">사이트</h4>
+        <a href="../about.html" data-i18n="footer.about">사이트 소개</a>
+        <a href="../privacy.html" data-i18n="footer.privacy">개인정보처리방침</a>
+        <a href="mailto:dla208563@gmail.com" data-i18n="footer.contact">문의하기</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="footer.copyright"></span>
+      <span data-i18n="footer.note"></span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/i18n.js"></script>
+<script src="../assets/js/common.js"></script>
+<script src="../assets/js/ladder.js"></script>
+</body>
+</html>
