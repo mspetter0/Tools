@@ -133,9 +133,16 @@
             <div class="segmented" role="group" id="pbMode" aria-labelledby="pbModeLabel">
               <button type="button" data-mode="first" class="active" aria-pressed="true" data-i18n="pinball.mode.first">1등 당첨</button>
               <button type="button" data-mode="last" aria-pressed="false" data-i18n="pinball.mode.last">꼴등 당첨</button>
+              <button type="button" data-mode="nth" aria-pressed="false" data-i18n="pinball.mode.nth">N등 당첨</button>
             </div>
             <p class="pb-hint" id="pbModeHintFirst" data-i18n="pinball.mode.first.hint">가장 먼저 골인한 구슬이 당첨</p>
             <p class="pb-hint" id="pbModeHintLast" data-i18n="pinball.mode.last.hint" hidden>가장 마지막에 골인한 구슬이 당첨 — 내기용</p>
+            <div class="pb-nth" id="pbNth" hidden>
+              <label for="pbNthInput" data-i18n="pinball.nth.label">등수</label>
+              <input type="number" id="pbNthInput" min="2" max="12" step="1" value="2" inputmode="numeric" aria-label="N">
+              <span data-i18n="pinball.nth.suffix">번째 골인</span>
+            </div>
+            <p class="pb-hint" id="pbNthHint" data-i18n="pinball.mode.nth.hint" hidden>N번째로 골인한 구슬이 당첨</p>
           </div>
 
           <div class="pb-opt">
@@ -159,7 +166,18 @@
 
       <div class="pb-stage">
         <div class="pb-board" id="pbBoard">
-          <canvas id="pbCanvas" width="840" height="1280" role="img" data-i18n-aria="pinball.board.aria" aria-label="핀볼 보드"></canvas>
+          <div class="pb-view" id="pbView">
+            <canvas id="pbCanvas" width="840" height="1280" role="img" data-i18n-aria="pinball.board.aria" aria-label="핀볼 보드"></canvas>
+          </div>
+          <canvas class="pb-mini" id="pbMini" width="50" height="464" aria-hidden="true"></canvas>
+          <div class="pb-hud" id="pbHud" aria-hidden="true">
+            <div class="pb-hud-count" id="pbHudCount">0 / 0</div>
+            <ol class="pb-hud-list" id="pbHudList"></ol>
+            <div class="pb-hud-more" id="pbHudMore"></div>
+          </div>
+          <button type="button" class="pb-mini-toggle" id="pbMiniToggle" aria-pressed="true" aria-label="미니맵" data-i18n-aria="pinball.minimap.toggle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M4 9h16M4 15h16"/></svg>
+          </button>
           <div class="pb-winner" id="pbWinner" hidden>
             <span class="pb-winner-kicker" id="pbWinnerMode"></span>
             <strong class="pb-winner-name" id="pbWinnerName"></strong>

@@ -8,6 +8,7 @@
 import functools
 import http.server
 import json
+import os
 import pathlib
 import re
 import socketserver
@@ -492,24 +493,156 @@ def new_title(page):
     return page.title()
 
 
+def run_pinball_long(pw):
+    """초대형 롱코스 검증: 30초+ 완주·카메라 추적·미니맵·HUD·1등/꼴찌/N등 모드."""
+    for vp_name, width, height in (("mobile", 390, 844), ("desktop", 1440, 900)):
+        print(f"\n=== pinball long-course {vp_name} {width}x{height} ===")
+        browser = pw.chromium.launch()
+        ctx = browser.new_context(
+            viewport={"width": width, "height": height},
+            device_scale_factor=2,
+            permissions=["clipboard-read", "clipboard-write"],
+            locale="ko-KR",
+            timezone_id="Asia/Seoul",
+        )
+        page = ctx.new_page()
+        errs = []
+        page.on("console", lambda m: errs.append(m.text) if m.type == "error" else None)
+        page.on("pageerror", lambda e: errs.append("pageerror: " + str(e)))
+        page.goto(BASE + "pinball/", wait_until="networkidle")
+        page.wait_for_timeout(500)
+        page.evaluate(
+            "() => { const el = document.querySelector('.pb-stage'); window.scrollTo(0, el.getBoundingClientRect().top + window.scrollY - 70); }"
+        )
+        page.wait_for_timeout(300)
+
+        world = page.evaluate("window.__PT_PINBALL__.world")
+        check(f"[{vp_name}] long world height {world['h']}>=3200", world["h"] >= 3200, world)
+        check(f"[{vp_name}] long world width ~900+", world["w"] >= 900, world)
+        board = page.evaluate("window.__PT_PINBALL__.getBoard()")
+        check(f"[{vp_name}] long stages {board['stages']} in 6..8", 6 <= board["stages"] <= 8, board)
+        check(f"[{vp_name}] long obstacle mix",
+              board["pegs"] >= 30 and board["spinners"] >= 4 and board["bumpers"] >= 4
+              and board["zones"] >= 2, board)
+
+        mini = page.evaluate("window.__PT_PINBALL__.getMini()")
+        check(f"[{vp_name}] minimap present", mini and mini["visible"] and mini["w"] >= 40 and mini["h"] >= 200, mini)
+        check(f"[{vp_name}] minimap slim (<=64px)", mini["w"] <= 64, mini)
+        cam0 = page.evaluate("window.__PT_PINBALL__.getCamera()")
+        check(f"[{vp_name}] camera zoomed (visW<world)", cam0["visW"] < world["w"], cam0)
+
+        # ---- 1등 모드: 카메라 추적 + 30초+ 완주 ----
+        page.click('[data-speed="2"]')
+        page.click("#pbStart")
+        page.wait_for_timeout(4000)
+        trace_ok = True
+        detail = []
+        shot_done = False
+        for _ in range(40):
+            st = page.evaluate(
+                "() => { const P = window.__PT_PINBALL__; return {cam: P.getCamera(), balls: P.getBalls(), race: P.getRace()}; }"
+            )
+            live = [b for b in st["balls"] if not b["done"]]
+            if live:
+                lead = max(live, key=lambda b: b["y"])
+                cam = st["cam"]
+                inside = (cam["y"] - 30) <= lead["y"] <= (cam["y"] + cam["visH"] + 30)
+                if not inside:
+                    trace_ok = False
+                    detail.append([lead["y"], cam["y"], cam["visH"]])
+            if not shot_done and st["race"]["t"] >= 11:
+                page.screenshot(path=str(SHOTS / f"pinball-long-{vp_name}.png"))
+                shot_done = True
+            if st["race"]["done"]:
+                break
+            page.wait_for_timeout(700)
+        check(f"[{vp_name}] camera follows leading marble", trace_ok, detail[:3])
+        check(f"[{vp_name}] mid-race screenshot taken", shot_done)
+
+        page.wait_for_function("window.__PT_PINBALL__.getRace().done", timeout=90000)
+        race = page.evaluate("window.__PT_PINBALL__.getRace()")
+        balls = page.evaluate("window.__PT_PINBALL__.getBalls()")
+        check(f"[{vp_name}] long race all finished", race["finished"] == len(balls) and race["done"], race)
+        check(f"[{vp_name}] long race {race['t']}s in 25..55", 25 <= race["t"] <= 55, race["t"])
+        first = min(balls, key=lambda b: b["order"])
+        check(f"[{vp_name}] first-place winner is fastest", race["winner"] == first["name"], first)
+        hud = page.evaluate("window.__PT_PINBALL__.getHud()")
+        check(f"[{vp_name}] HUD counts finished/total",
+              hud["count"].replace(" ", "") == f"{len(balls)}/{len(balls)}", hud)
+        check(f"[{vp_name}] HUD lists ranks", len(hud["rows"]) >= min(4, len(balls)), hud)
+        check(f"[{vp_name}] winner banner", page.locator("#pbWinner").is_visible())
+        check(f"[{vp_name}] results chips", page.locator("#pbResult .pb-chip").count() == len(balls),
+              page.locator("#pbResult .pb-chip").count())
+
+        # ---- 꼴찌 모드 ----
+        page.click('[data-mode="last"]')
+        page.wait_for_timeout(200)
+        check(f"[{vp_name}] nth input hidden in last mode", not page.locator("#pbNth").is_visible())
+        page.click("#pbStart")
+        page.wait_for_function("window.__PT_PINBALL__.getRace().done", timeout=90000)
+        race2 = page.evaluate("window.__PT_PINBALL__.getRace()")
+        balls2 = page.evaluate("window.__PT_PINBALL__.getBalls()")
+        slowest = max(balls2, key=lambda b: b["order"])
+        check(f"[{vp_name}] last-place winner is slowest",
+              race2["mode"] == "last" and race2["winner"] == slowest["name"], [race2, slowest])
+        check(f"[{vp_name}] last-place race {race2['t']}s in 25..55", 25 <= race2["t"] <= 55, race2["t"])
+
+        # ---- N등 모드 ----
+        page.click('[data-mode="nth"]')
+        page.wait_for_timeout(200)
+        check(f"[{vp_name}] nth input shown", page.locator("#pbNth").is_visible())
+        page.fill("#pbNthInput", "3")
+        page.wait_for_timeout(200)
+        check(f"[{vp_name}] nth state = 3", page.evaluate("window.__PT_PINBALL__.getState().nth") == 3)
+        page.click("#pbStart")
+        page.wait_for_function("window.__PT_PINBALL__.getRace().done", timeout=90000)
+        race3 = page.evaluate("window.__PT_PINBALL__.getRace()")
+        balls3 = page.evaluate("window.__PT_PINBALL__.getBalls()")
+        third = [b for b in balls3 if b["order"] == 3]
+        check(f"[{vp_name}] nth winner is 3rd finisher",
+              race3["mode"] == "nth" and third and race3["winner"] == third[0]["name"],
+              [race3, third])
+        check(f"[{vp_name}] nth banner text", "3" in page.locator("#pbWinnerMode").inner_text(),
+              page.locator("#pbWinnerMode").inner_text())
+        check(f"[{vp_name}] long console clean", not errs, errs[:3])
+        browser.close()
+
+    # ---- 맵 3종 시뮬레이션 완주 확인 ----
+    browser = pw.chromium.launch()
+    page = browser.new_page()
+    page.goto(BASE + "pinball/", wait_until="networkidle")
+    page.wait_for_timeout(400)
+    for mp in ("classic", "wheel", "zigzag"):
+        r = page.evaluate(
+            "m => window.__PT_PINBALL__.simulate({map: m, seed: 7, n: 8, maxT: 80})", mp)
+        check(f"sim {mp}: all marbles finish ({r['t']}s)", r["done"] and r["t"] <= 55, r["t"])
+        check(f"sim {mp}: 30s+ long course", r["t"] >= 25, r["t"])
+    browser.close()
+
+
 def main():
     global BASE
     SHOTS.mkdir(parents=True, exist_ok=True)
     httpd, BASE = start_server()
     print(f"serving {ROOT} at {BASE}")
     link_check()
+    phase = os.environ.get("E2E_PHASE", "all")
     try:
         with sync_playwright() as pw:
-            for name, w, h in VIEWPORTS:
-                run_viewport(pw, name, w, h)
+            if phase in ("all", "base"):
+                for name, w, h in VIEWPORTS:
+                    run_viewport(pw, name, w, h)
+            if phase in ("all", "long"):
+                run_pinball_long(pw)
     finally:
         httpd.shutdown()
 
     passed = sum(1 for r in results if r["ok"])
     failed = [r for r in results if not r["ok"]]
     report = {"total": len(results), "passed": passed, "failed": len(failed), "results": results}
-    (ROOT / "tools" / "e2e-report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"\n==== {passed}/{len(results)} passed, {len(failed)} failed ====")
+    out = ROOT / "tools" / ("e2e-report.json" if phase == "all" else f"e2e-report-{phase}.json")
+    out.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"\n==== [{phase}] {passed}/{len(results)} passed, {len(failed)} failed ====")
     for f in failed:
         print("  FAILED:", f["name"], "|", f["detail"])
     sys.exit(1 if failed else 0)
