@@ -93,15 +93,30 @@ E2E는 홈·도구 5개·소개·방침을 모바일/데스크톱 두 화면에�
 
 ## 배포 (GitHub Pages)
 
+사이트 파일은 `mspetter0/Tools` 저장소 **main 브랜치 루트**에 올라가 있습니다.
+(커밋 `9e92fac`)
+
+### Pages 켜기 (최초 1회)
+
+1. <https://github.com/mspetter0/Tools/settings/pages> 열기
+2. **Source**: `Deploy from a branch`
+3. **Branch**: `main` / `/ (root)` → **Save**
+4. 1분 뒤 <https://mspetter0.github.io/Tools/> 접속
+
+> API로 켜려면(`gh api -X POST repos/mspetter0/Tools/pages`) GitHub 연결 앱에
+> **Pages(Administration)** 권한이 있어야 합니다. 권한이 없으면 위 화면에서 한 번만 눌러 주세요.
+> Actions 권한이 있다면 `tools/pages-workflow.yml`을 `.github/workflows/deploy.yml`로 두고
+> push 하는 방식으로도 배포할 수 있습니다.
+
+### 배포 후 확인
+
 ```bash
-git clone https://github.com/mspetter0/Tools.git
-cd Tools
-# 이 폴더의 파일을 복사한 뒤
-git add -A && git commit -m "PickTools: 도구 5종 + SEO/AdSense 페이지"
-git push origin main
+for p in "" ladder/ random/ timer/ calc/ charcount/; do
+  printf "%s " "$p"; curl -s -o /dev/null -w "%{http_code}\n" "https://mspetter0.github.io/Tools/$p"
+done
 ```
 
-저장소 → Settings → Pages → Source: **Deploy from a branch**, Branch: `main` / `/ (root)`.
+모두 `200`이면 정상입니다. 이후 코드를 고칠 때는 저장소에 push 하면 1분 안에 반영됩니다.
 
 ## 애드센스 승인 후 할 일
 

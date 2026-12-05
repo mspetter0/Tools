@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    width: 1200px; height: 630px; overflow: hidden;
+    font-family: "Pretendard", "Noto Sans KR", "Noto Sans CJK KR", "Apple SD Gothic Neo", sans-serif;
+    background: #f5f6fa; color: #141926; position: relative;
+    letter-spacing: -0.03em;
+  }
+  .bg {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(46% 62% at 12% 6%, rgba(99,102,241,.26), transparent 70%),
+      radial-gradient(40% 55% at 92% 4%, rgba(14,165,233,.20), transparent 70%),
+      radial-gradient(34% 44% at 58% 28%, rgba(168,85,247,.14), transparent 70%);
+  }
+  .wrap { position: relative; padding: 62px 72px; height: 100%; display: flex; flex-direction: column; }
+  .brand { display: flex; align-items: center; gap: 14px; }
+  .mark {
+    width: 56px; height: 56px; border-radius: 17px;
+    background: linear-gradient(140deg, #6366f1, #4f46e5 55%, #7c3aed);
+    display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 12px;
+    box-shadow: 0 16px 34px -16px rgba(79,70,229,.9);
+  }
+  .mark i { background: #fff; border-radius: 4px; display: block; }
+  .mark i:nth-child(2) { opacity: .72; }
+  .mark i:nth-child(3) { opacity: .72; }
+  .mark i:nth-child(4) { opacity: .45; }
+  .brand b { font-size: 34px; font-weight: 800; letter-spacing: -.05em; }
+  .brand span { font-size: 17px; font-weight: 700; color: #626d84; margin-left: 8px; }
+  h1 { margin-top: 46px; font-size: 74px; font-weight: 800; line-height: 1.16; letter-spacing: -.055em; }
+  h1 em { font-style: normal; background: linear-gradient(100deg, #4f46e5 8%, #7c3aed 48%, #0ea5e9 96%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .chips { margin-top: auto; display: flex; gap: 12px; flex-wrap: wrap; }
+  .chip {
+    display: inline-flex; align-items: center; gap: 9px;
+    background: #fff; border: 1px solid #e3e7f0; border-radius: 999px;
+    padding: 13px 22px; font-size: 21px; font-weight: 700; color: #333c4f;
+    box-shadow: 0 10px 24px -18px rgba(17,24,39,.5);
+  }
+  .chip .dot { width: 11px; height: 11px; border-radius: 50%; }
+  .foot { margin-top: 20px; font-size: 19px; font-weight: 600; color: #626d84; }
+</style>
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="wrap">
+    <div class="brand">
+      <div class="mark"><i></i><i></i><i></i><i></i></div>
+      <b>픽툴즈</b><span>PickTools</span>
+    </div>
+    <h1>필요할 때 바로 쓰는<br><em>무료 도구 5가지</em></h1>
+    <div class="chips">
+      <span class="chip"><span class="dot" style="background:#7c3aed"></span>사다리타기</span>
+      <span class="chip"><span class="dot" style="background:#f59e0b"></span>돌림판 룰렛</span>
+      <span class="chip"><span class="dot" style="background:#0ea5e9"></span>타이머</span>
+      <span class="chip"><span class="dot" style="background:#10b981"></span>생활 계산기</span>
+      <span class="chip"><span class="dot" style="background:#e11d48"></span>글자수 세기</span>
+    </div>
+    <div class="foot">설치 없이 · 로그인 없이 · 입력은 내 브라우저에만</div>
+  </div>
+</body>
+</html>
