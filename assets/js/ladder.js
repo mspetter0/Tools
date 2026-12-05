@@ -311,7 +311,7 @@
     clearResults();
     setBusy(true);
     ensureStageVisible();
-    playPath(index, 1350).then(function (end) {
+    playPath(index, 2800).then(function (end) {
       addPair(index, end);
       setBusy(false);
     });
@@ -331,7 +331,7 @@
     clearResults();
     setBusy(true);
     ensureStageVisible();
-    var dur = state.count > 6 ? 500 : 700;
+    var dur = state.count > 6 ? 1200 : 1800;
     var i = 0;
     function next() {
       if (i >= state.count) { setBusy(false); return; }
