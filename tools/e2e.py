@@ -71,6 +71,7 @@ def link_check():
 
 PAGES = [
     ("home", "", "home"),
+    ("pinball", "pinball/", "pinball"),
     ("ladder", "ladder/", "ladder"),
     ("random", "random/", "random"),
     ("timer", "timer/", "timer"),
@@ -115,7 +116,7 @@ def run_viewport(pw, vp_name, width, height):
     # ---------- 홈 ----------
     page.goto(BASE + "", wait_until="networkidle")
     check(f"[{vp_name}] home title", "픽툴즈" in page.title(), page.title())
-    check(f"[{vp_name}] home 5 tool cards", page.locator(".tool-card").count() == 5,
+    check(f"[{vp_name}] home 6 tool cards", page.locator(".tool-card").count() == 6,
           page.locator(".tool-card").count())
     page.fill("#toolSearch", "타이머")
     page.wait_for_timeout(200)
@@ -123,7 +124,13 @@ def run_viewport(pw, vp_name, width, height):
     check(f"[{vp_name}] home search filter", visible == 1, visible)
     page.fill("#toolSearch", "")
     page.wait_for_timeout(150)
-    check(f"[{vp_name}] home search reset", page.locator(".tool-card:visible").count() == 5)
+    check(f"[{vp_name}] home search reset", page.locator(".tool-card:visible").count() == 6)
+    page.fill("#toolSearch", "핀볼")
+    page.wait_for_timeout(200)
+    check(f"[{vp_name}] home search finds pinball",
+          page.locator(".tool-card:visible").count() == 1 and
+          page.locator('.tool-card[data-tool="pinball"]').is_visible())
+    page.fill("#toolSearch", "")
     check(f"[{vp_name}] home no overflow",
           page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 1"),
           page.evaluate("[document.documentElement.scrollWidth, window.innerWidth]"))
@@ -180,6 +187,104 @@ def run_viewport(pw, vp_name, width, height):
     except Exception as exc:  # noqa: BLE001
         check(f"[{vp_name}] ladder share link", False, exc)
     check(f"[{vp_name}] ladder console", not errs(), "")
+
+
+    # ---------- 핀볼 추첨 ----------
+    page.goto(BASE + "pinball/", wait_until="networkidle")
+    check(f"[{vp_name}] pinball title", "핀볼" in page.title(), page.title())
+    check(f"[{vp_name}] pinball 4 rows", page.locator(".pb-row").count() == 4,
+          page.locator(".pb-row").count())
+    check(f"[{vp_name}] pinball 4 marbles", len(page.evaluate("window.__PT_PINBALL__.getBalls()")) == 4)
+    bd = page.evaluate("window.__PT_PINBALL__.getBoard()")
+    check(f"[{vp_name}] pinball board built", bd["pegs"] >= 10 and bd["spinners"] >= 1, bd)
+    check(f"[{vp_name}] pinball count label", "4" in page.locator("#pbBallCount").inner_text(),
+          page.locator("#pbBallCount").inner_text())
+    check(f"[{vp_name}] pinball no overflow",
+          page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 1"),
+          page.evaluate("[document.documentElement.scrollWidth, window.innerWidth]"))
+
+    page.click('[data-speed="2"]')
+    page.click("#pbStart")
+    page.wait_for_timeout(1300)
+    moved = page.evaluate("window.__PT_PINBALL__.getBalls().filter(function (b) { return b.y > 130; }).length")
+    check(f"[{vp_name}] pinball marbles fall", moved >= 2, moved)
+    try:
+        page.wait_for_function("window.__PT_PINBALL__.getRace().done", timeout=60000)
+        done = True
+    except Exception as exc:  # noqa: BLE001
+        done = False
+        check(f"[{vp_name}] pinball race timeout", False, exc)
+    race = page.evaluate("window.__PT_PINBALL__.getRace()")
+    check(f"[{vp_name}] pinball all finished", race["finished"] == 4 and race["done"], race)
+    check(f"[{vp_name}] pinball winner known", bool(race["winner"]), race)
+    check(f"[{vp_name}] pinball winner banner", page.locator("#pbWinner").is_visible())
+    check(f"[{vp_name}] pinball winner name shown",
+          race["winner"] and race["winner"] in page.locator("#pbWinner").inner_text(),
+          page.locator("#pbWinner").inner_text())
+    check(f"[{vp_name}] pinball 4 result chips", page.locator("#pbResult .pb-chip").count() == 4,
+          page.locator("#pbResult .pb-chip").count())
+    order = page.evaluate(
+        "[].slice.call(document.querySelectorAll('.pb-row'))"
+        ".sort(function (a, b) { return (+a.style.order) - (+b.style.order); })"
+        ".map(function (r) { return r.querySelector('.pb-name').textContent; })")
+    check(f"[{vp_name}] pinball rank sorted by finish", order and order[0] == race["winner"], order)
+    shot(f"pinball-{vp_name}.png", ".pb-stage", 74)
+
+    # 맵 전환
+    page.click('[data-map="wheel"]')
+    page.wait_for_timeout(400)
+    bd2 = page.evaluate("window.__PT_PINBALL__.getBoard()")
+    check(f"[{vp_name}] pinball map switch to wheel",
+          page.evaluate("window.__PT_PINBALL__.getState().map") == "wheel" and bd2["spinners"] == 1, bd2)
+    check(f"[{vp_name}] pinball map switch resets",
+          page.evaluate("window.__PT_PINBALL__.getBalls().every(function (b) { return !b.done; })"))
+    check(f"[{vp_name}] pinball map switch keeps names",
+          page.evaluate("window.__PT_PINBALL__.getBalls()[0].name") == "민수")
+    check(f"[{vp_name}] pinball map switch clears result",
+          page.locator("#pbResult .pb-chip").count() == 0)
+
+    # 꼴등 당첨
+    page.click('[data-mode="last"]')
+    page.wait_for_timeout(200)
+    check(f"[{vp_name}] pinball last mode state",
+          page.evaluate("window.__PT_PINBALL__.getState().mode") == "last")
+    check(f"[{vp_name}] pinball last mode hint", page.locator("#pbModeHintLast").is_visible())
+    page.click("#pbStart")
+    page.wait_for_function("window.__PT_PINBALL__.getRace().done", timeout=60000)
+    race2 = page.evaluate("window.__PT_PINBALL__.getRace()")
+    balls2 = page.evaluate("window.__PT_PINBALL__.getBalls()")
+    last_ball = max(balls2, key=lambda b: b["order"])
+    check(f"[{vp_name}] pinball last-place winner", race2["mode"] == "last" and race2["winner"] == last_ball["name"],
+          [race2, last_ball["name"]])
+    check(f"[{vp_name}] pinball last banner text",
+          "꼴등" in page.locator("#pbWinnerMode").inner_text(),
+          page.locator("#pbWinnerMode").inner_text())
+
+    # 다시 섞기 = 새 레이스
+    page.click("#pbShuffle")
+    page.wait_for_timeout(300)
+    check(f"[{vp_name}] pinball reshuffle restarts",
+          page.evaluate("window.__PT_PINBALL__.getRace().running") and
+          page.evaluate("window.__PT_PINBALL__.getRace().finished") < 4)
+    page.wait_for_function("window.__PT_PINBALL__.getRace().done", timeout=60000)
+    check(f"[{vp_name}] pinball reshuffle finishes",
+          page.evaluate("window.__PT_PINBALL__.getRace().finished") == 4)
+
+    # 공유 링크 + 저장
+    page.click("#pbShare")
+    try:
+        clip = page.evaluate("navigator.clipboard.readText()")
+        check(f"[{vp_name}] pinball share link", "?d=" in clip, clip[:120])
+        if "?d=" in clip:
+            page.goto(clip, wait_until="networkidle")
+            st = page.evaluate("window.__PT_PINBALL__.getState()")
+            check(f"[{vp_name}] pinball share restores", st["mode"] == "last" and st["map"] == "wheel", st)
+            page.goto(BASE + "pinball/", wait_until="networkidle")
+            st2 = page.evaluate("window.__PT_PINBALL__.getState()")
+            check(f"[{vp_name}] pinball autosave restores", st2["mode"] == "last" and st2["map"] == "wheel", st2)
+    except Exception as exc:  # noqa: BLE001
+        check(f"[{vp_name}] pinball share link", False, exc)
+    check(f"[{vp_name}] pinball console", not errs(), "")
 
     # ---------- 랜덤 뽑기 ----------
     page.goto(BASE + "random/", wait_until="networkidle")
@@ -299,7 +404,7 @@ def run_viewport(pw, vp_name, width, height):
     page.click('[data-lang-btn="en"]')
     page.wait_for_timeout(250)
     h1 = page.locator("h1").inner_text()
-    check(f"[{vp_name}] EN hero", "Five free tools" in h1, h1[:80])
+    check(f"[{vp_name}] EN hero", "Six free tools" in h1, h1[:80])
     check(f"[{vp_name}] EN html lang", page.evaluate("document.documentElement.lang") == "en")
     check(f"[{vp_name}] EN title", "PickTools" in page.title(), page.title())
     check(f"[{vp_name}] EN card label",
@@ -311,8 +416,25 @@ def run_viewport(pw, vp_name, width, height):
     for slug, path, _ in PAGES[1:]:
         page.goto(BASE + path, wait_until="networkidle")
         body = page.locator("body").inner_text()
-        leftovers = re.findall(r"\b(?:home|ladder|random|timer|calc|cc|about|privacy|footer|ad|brand)\.[a-z0-9.]+\b", body)
+        leftovers = re.findall(r"\b(?:home|pinball|ladder|random|timer|calc|cc|about|privacy|footer|ad|brand)\.[a-z0-9.]+\b", body)
         check(f"[{vp_name}] EN no raw keys on {slug}", not leftovers, leftovers[:5])
+
+    page.goto(BASE + "pinball/?lang=en", wait_until="networkidle")
+    check(f"[{vp_name}] pinball EN h1", page.locator("h1").inner_text().strip() == "Pinball draw",
+          page.locator("h1").inner_text())
+    check(f"[{vp_name}] pinball EN rank title",
+          "Live ranking" in page.locator("#pbRankTitle").inner_text(),
+          page.locator("#pbRankTitle").inner_text())
+    check(f"[{vp_name}] pinball EN start button",
+          "Start pinball" in page.locator("#pbStart").inner_text(),
+          page.locator("#pbStart").inner_text())
+    check(f"[{vp_name}] pinball EN mode label",
+          "First place" in page.locator('[data-mode="first"]').inner_text(),
+          page.locator('[data-mode="first"]').inner_text())
+    check(f"[{vp_name}] pinball EN no hangul in status",
+          not re.search(r"[가-힣]", page.locator("#pbStatus").inner_text()),
+          page.locator("#pbStatus").inner_text())
+    check(f"[{vp_name}] pinball EN console", not errs(), "")
 
     page.click('[data-lang-btn="ko"]') if page.locator('[data-lang-btn="ko"]').count() else None
     page.goto(BASE + "", wait_until="networkidle")

@@ -1,67 +1,72 @@
 {
-  "total": 136,
-  "passed": 136,
+  "total": 207,
+  "passed": 207,
   "failed": 0,
   "results": [
     {
       "name": "link 200 /assets/favicon.svg",
       "ok": true,
-      "detail": "http://127.0.0.1:36835/assets/favicon.svg"
+      "detail": "http://127.0.0.1:47837/assets/favicon.svg"
     },
     {
       "name": "link 200 /assets/css/style.css",
       "ok": true,
-      "detail": "http://127.0.0.1:36835/assets/css/style.css"
+      "detail": "http://127.0.0.1:47837/assets/css/style.css"
     },
     {
       "name": "link 200 /",
       "ok": true,
-      "detail": "http://127.0.0.1:36835/"
+      "detail": "http://127.0.0.1:47837/"
     },
     {
       "name": "link 200 /about.html",
       "ok": true,
-      "detail": "http://127.0.0.1:36835/about.html"
+      "detail": "http://127.0.0.1:47837/about.html"
     },
     {
       "name": "link 200 /privacy.html",
       "ok": true,
-      "detail": "http://127.0.0.1:36835/privacy.html"
+      "detail": "http://127.0.0.1:47837/privacy.html"
+    },
+    {
+      "name": "link 200 /pinball",
+      "ok": true,
+      "detail": "http://127.0.0.1:47837/pinball"
     },
     {
       "name": "link 200 /ladder",
       "ok": true,
-      "detail": "http://127.0.0.1:36835/ladder"
+      "detail": "http://127.0.0.1:47837/ladder"
     },
     {
       "name": "link 200 /random",
       "ok": true,
-      "detail": "http://127.0.0.1:36835/random"
+      "detail": "http://127.0.0.1:47837/random"
     },
     {
       "name": "link 200 /timer",
       "ok": true,
-      "detail": "http://127.0.0.1:36835/timer"
+      "detail": "http://127.0.0.1:47837/timer"
     },
     {
       "name": "link 200 /calc",
       "ok": true,
-      "detail": "http://127.0.0.1:36835/calc"
+      "detail": "http://127.0.0.1:47837/calc"
     },
     {
       "name": "link 200 /charcount",
       "ok": true,
-      "detail": "http://127.0.0.1:36835/charcount"
+      "detail": "http://127.0.0.1:47837/charcount"
     },
     {
       "name": "[mobile] home title",
       "ok": true,
-      "detail": "픽툴즈 — 사다리타기·룰렛·타이머·계산기 무료 도구"
+      "detail": "픽툴즈 — 사다리타기·룰렛·핀볼·타이머·계산기 무료 도구"
     },
     {
-      "name": "[mobile] home 5 tool cards",
+      "name": "[mobile] home 6 tool cards",
       "ok": true,
-      "detail": "5"
+      "detail": "6"
     },
     {
       "name": "[mobile] home search filter",
@@ -70,6 +75,11 @@
     },
     {
       "name": "[mobile] home search reset",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] home search finds pinball",
       "ok": true,
       "detail": ""
     },
@@ -101,17 +111,17 @@
     {
       "name": "[mobile] ladder 4 pairs",
       "ok": true,
-      "detail": "['민수\\n→\\n패스', '지은\\n→\\n패스', '도윤\\n→\\n패스', '서연\\n→\\n한턱 쏘기']"
+      "detail": "['민수\\n→\\n패스', '지은\\n→\\n패스', '도윤\\n→\\n한턱 쏘기', '서연\\n→\\n패스']"
     },
     {
       "name": "[mobile] ladder is a permutation",
       "ok": true,
-      "detail": "[1, 3, 2, 0]"
+      "detail": "[2, 3, 0, 1]"
     },
     {
       "name": "[mobile] ladder pairs=all players",
       "ok": true,
-      "detail": "['패스', '패스', '패스', '한턱 쏘기']"
+      "detail": "['패스', '패스', '한턱 쏘기', '패스']"
     },
     {
       "name": "[mobile] ladder state count",
@@ -136,7 +146,7 @@
     {
       "name": "[mobile] ladder share link",
       "ok": true,
-      "detail": "http://127.0.0.1:36835/ladder/?d=eyJjb3VudCI6NiwibmFtZXMiOlsi7YWM7Iqk7YSwIiwi7KeA7J2AIiwi64-E7JykIiwi7ISc7JewIiwi7ZWY64q"
+      "detail": "http://127.0.0.1:47837/ladder/?d=eyJjb3VudCI6NiwibmFtZXMiOlsi7YWM7Iqk7YSwIiwi7KeA7J2AIiwi64-E7JykIiwi7ISc7JewIiwi7ZWY64q"
     },
     {
       "name": "[mobile] ladder share restores names",
@@ -149,6 +159,141 @@
       "detail": ""
     },
     {
+      "name": "[mobile] pinball title",
+      "ok": true,
+      "detail": "핀볼 추첨 무료 — 구슬 마블 룰렛으로 1등·꼴등 뽑기 | 픽툴즈"
+    },
+    {
+      "name": "[mobile] pinball 4 rows",
+      "ok": true,
+      "detail": "4"
+    },
+    {
+      "name": "[mobile] pinball 4 marbles",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] pinball board built",
+      "ok": true,
+      "detail": "{'segs': 7, 'pegs': 25, 'bumpers': 3, 'spinners': 1}"
+    },
+    {
+      "name": "[mobile] pinball count label",
+      "ok": true,
+      "detail": "구슬 4개"
+    },
+    {
+      "name": "[mobile] pinball no overflow",
+      "ok": true,
+      "detail": "[390, 390]"
+    },
+    {
+      "name": "[mobile] pinball marbles fall",
+      "ok": true,
+      "detail": "4"
+    },
+    {
+      "name": "[mobile] pinball all finished",
+      "ok": true,
+      "detail": "{'running': True, 'done': True, 'finished': 4, 't': 6.53, 'mode': 'first', 'winner': '서연'}"
+    },
+    {
+      "name": "[mobile] pinball winner known",
+      "ok": true,
+      "detail": "{'running': True, 'done': True, 'finished': 4, 't': 6.53, 'mode': 'first', 'winner': '서연'}"
+    },
+    {
+      "name": "[mobile] pinball winner banner",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] pinball winner name shown",
+      "ok": true,
+      "detail": "1등 당첨\n서연\n골인!"
+    },
+    {
+      "name": "[mobile] pinball 4 result chips",
+      "ok": true,
+      "detail": "4"
+    },
+    {
+      "name": "[mobile] pinball rank sorted by finish",
+      "ok": true,
+      "detail": "['서연', '지은', '도윤', '민수']"
+    },
+    {
+      "name": "[mobile] pinball map switch to wheel",
+      "ok": true,
+      "detail": "{'segs': 7, 'pegs': 12, 'bumpers': 2, 'spinners': 1}"
+    },
+    {
+      "name": "[mobile] pinball map switch resets",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] pinball map switch keeps names",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] pinball map switch clears result",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] pinball last mode state",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] pinball last mode hint",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] pinball last-place winner",
+      "ok": true,
+      "detail": "[{'running': True, 'done': True, 'finished': 4, 't': 5.3, 'mode': 'last', 'winner': '민수'}, '민수']"
+    },
+    {
+      "name": "[mobile] pinball last banner text",
+      "ok": true,
+      "detail": "꼴등 당첨"
+    },
+    {
+      "name": "[mobile] pinball reshuffle restarts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] pinball reshuffle finishes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] pinball share link",
+      "ok": true,
+      "detail": "http://127.0.0.1:47837/pinball/?d=eyJ0Ijoi66-87IiYLCDsp4DsnYAsIOuPhOycpCwg7ISc7JewIiwibSI6Imxhc3QiLCJwIjoid2hlZWwiLCJ2Ij"
+    },
+    {
+      "name": "[mobile] pinball share restores",
+      "ok": true,
+      "detail": "{'text': '민수, 지은, 도윤, 서연', 'mode': 'last', 'map': 'wheel', 'speed': 2, 'seed': 1666291380}"
+    },
+    {
+      "name": "[mobile] pinball autosave restores",
+      "ok": true,
+      "detail": "{'text': '민수, 지은, 도윤, 서연', 'mode': 'last', 'map': 'wheel', 'speed': 2, 'seed': 1666291380}"
+    },
+    {
+      "name": "[mobile] pinball console",
+      "ok": true,
+      "detail": ""
+    },
+    {
       "name": "[mobile] random title",
       "ok": true,
       "detail": "랜덤 뽑기·돌림판 룰렛 — 제비뽑기·팀 나누기 무료 | 픽툴즈"
@@ -156,7 +301,7 @@
     {
       "name": "[mobile] roulette spin winner",
       "ok": true,
-      "detail": "당첨! 짜장면"
+      "detail": "당첨! 김밥"
     },
     {
       "name": "[mobile] draw 6 balls",
@@ -166,7 +311,7 @@
     {
       "name": "[mobile] draw no duplicates",
       "ok": true,
-      "detail": "[['10', '14', '22', '23', '26', '41'], ['5', '9', '18', '20', '37', '42']]"
+      "detail": "[['8', '23', '26', '30', '35', '43'], ['10', '16', '17', '20', '22', '36']]"
     },
     {
       "name": "[mobile] team cards",
@@ -301,7 +446,7 @@
     {
       "name": "[mobile] EN hero",
       "ok": true,
-      "detail": "Five free tools\nthat open in one tap"
+      "detail": "Six free tools\nthat open in one tap"
     },
     {
       "name": "[mobile] EN html lang",
@@ -311,12 +456,17 @@
     {
       "name": "[mobile] EN title",
       "ok": true,
-      "detail": "PickTools — Free Ladder, Roulette, Timer & Calculator Tools"
+      "detail": "PickTools — Free Ladder, Roulette, Pinball, Timer & Calculator Tools"
     },
     {
       "name": "[mobile] EN card label",
       "ok": true,
       "detail": "Ladder game"
+    },
+    {
+      "name": "[mobile] EN no raw keys on pinball",
+      "ok": true,
+      "detail": "[]"
     },
     {
       "name": "[mobile] EN no raw keys on ladder",
@@ -354,6 +504,36 @@
       "detail": "[]"
     },
     {
+      "name": "[mobile] pinball EN h1",
+      "ok": true,
+      "detail": "Pinball draw"
+    },
+    {
+      "name": "[mobile] pinball EN rank title",
+      "ok": true,
+      "detail": "Live ranking"
+    },
+    {
+      "name": "[mobile] pinball EN start button",
+      "ok": true,
+      "detail": "Start pinball"
+    },
+    {
+      "name": "[mobile] pinball EN mode label",
+      "ok": true,
+      "detail": "First place"
+    },
+    {
+      "name": "[mobile] pinball EN no hangul in status",
+      "ok": true,
+      "detail": "Ready. Press “Start pinball” to drop the marbles."
+    },
+    {
+      "name": "[mobile] pinball EN console",
+      "ok": true,
+      "detail": ""
+    },
+    {
       "name": "[mobile] timer ?m=10 loads",
       "ok": true,
       "detail": "10:00"
@@ -386,12 +566,12 @@
     {
       "name": "[desktop] home title",
       "ok": true,
-      "detail": "픽툴즈 — 사다리타기·룰렛·타이머·계산기 무료 도구"
+      "detail": "픽툴즈 — 사다리타기·룰렛·핀볼·타이머·계산기 무료 도구"
     },
     {
-      "name": "[desktop] home 5 tool cards",
+      "name": "[desktop] home 6 tool cards",
       "ok": true,
-      "detail": "5"
+      "detail": "6"
     },
     {
       "name": "[desktop] home search filter",
@@ -400,6 +580,11 @@
     },
     {
       "name": "[desktop] home search reset",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] home search finds pinball",
       "ok": true,
       "detail": ""
     },
@@ -431,17 +616,17 @@
     {
       "name": "[desktop] ladder 4 pairs",
       "ok": true,
-      "detail": "['민수\\n→\\n패스', '지은\\n→\\n한턱 쏘기', '도윤\\n→\\n패스', '서연\\n→\\n패스']"
+      "detail": "['민수\\n→\\n한턱 쏘기', '지은\\n→\\n패스', '도윤\\n→\\n패스', '서연\\n→\\n패스']"
     },
     {
       "name": "[desktop] ladder is a permutation",
       "ok": true,
-      "detail": "[1, 0, 3, 2]"
+      "detail": "[0, 1, 2, 3]"
     },
     {
       "name": "[desktop] ladder pairs=all players",
       "ok": true,
-      "detail": "['패스', '한턱 쏘기', '패스', '패스']"
+      "detail": "['한턱 쏘기', '패스', '패스', '패스']"
     },
     {
       "name": "[desktop] ladder state count",
@@ -466,7 +651,7 @@
     {
       "name": "[desktop] ladder share link",
       "ok": true,
-      "detail": "http://127.0.0.1:36835/ladder/?d=eyJjb3VudCI6NiwibmFtZXMiOlsi7YWM7Iqk7YSwIiwi7KeA7J2AIiwi64-E7JykIiwi7ISc7JewIiwi7ZWY64q"
+      "detail": "http://127.0.0.1:47837/ladder/?d=eyJjb3VudCI6NiwibmFtZXMiOlsi7YWM7Iqk7YSwIiwi7KeA7J2AIiwi64-E7JykIiwi7ISc7JewIiwi7ZWY64q"
     },
     {
       "name": "[desktop] ladder share restores names",
@@ -479,6 +664,141 @@
       "detail": ""
     },
     {
+      "name": "[desktop] pinball title",
+      "ok": true,
+      "detail": "핀볼 추첨 무료 — 구슬 마블 룰렛으로 1등·꼴등 뽑기 | 픽툴즈"
+    },
+    {
+      "name": "[desktop] pinball 4 rows",
+      "ok": true,
+      "detail": "4"
+    },
+    {
+      "name": "[desktop] pinball 4 marbles",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] pinball board built",
+      "ok": true,
+      "detail": "{'segs': 7, 'pegs': 25, 'bumpers': 3, 'spinners': 1}"
+    },
+    {
+      "name": "[desktop] pinball count label",
+      "ok": true,
+      "detail": "구슬 4개"
+    },
+    {
+      "name": "[desktop] pinball no overflow",
+      "ok": true,
+      "detail": "[1280, 1280]"
+    },
+    {
+      "name": "[desktop] pinball marbles fall",
+      "ok": true,
+      "detail": "4"
+    },
+    {
+      "name": "[desktop] pinball all finished",
+      "ok": true,
+      "detail": "{'running': True, 'done': True, 'finished': 4, 't': 10.13, 'mode': 'first', 'winner': '도윤'}"
+    },
+    {
+      "name": "[desktop] pinball winner known",
+      "ok": true,
+      "detail": "{'running': True, 'done': True, 'finished': 4, 't': 10.13, 'mode': 'first', 'winner': '도윤'}"
+    },
+    {
+      "name": "[desktop] pinball winner banner",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] pinball winner name shown",
+      "ok": true,
+      "detail": "1등 당첨\n도윤\n골인!"
+    },
+    {
+      "name": "[desktop] pinball 4 result chips",
+      "ok": true,
+      "detail": "4"
+    },
+    {
+      "name": "[desktop] pinball rank sorted by finish",
+      "ok": true,
+      "detail": "['도윤', '지은', '민수', '서연']"
+    },
+    {
+      "name": "[desktop] pinball map switch to wheel",
+      "ok": true,
+      "detail": "{'segs': 7, 'pegs': 12, 'bumpers': 2, 'spinners': 1}"
+    },
+    {
+      "name": "[desktop] pinball map switch resets",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] pinball map switch keeps names",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] pinball map switch clears result",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] pinball last mode state",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] pinball last mode hint",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] pinball last-place winner",
+      "ok": true,
+      "detail": "[{'running': True, 'done': True, 'finished': 4, 't': 9, 'mode': 'last', 'winner': '서연'}, '서연']"
+    },
+    {
+      "name": "[desktop] pinball last banner text",
+      "ok": true,
+      "detail": "꼴등 당첨"
+    },
+    {
+      "name": "[desktop] pinball reshuffle restarts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] pinball reshuffle finishes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] pinball share link",
+      "ok": true,
+      "detail": "http://127.0.0.1:47837/pinball/?d=eyJ0Ijoi66-87IiYLCDsp4DsnYAsIOuPhOycpCwg7ISc7JewIiwibSI6Imxhc3QiLCJwIjoid2hlZWwiLCJ2Ij"
+    },
+    {
+      "name": "[desktop] pinball share restores",
+      "ok": true,
+      "detail": "{'text': '민수, 지은, 도윤, 서연', 'mode': 'last', 'map': 'wheel', 'speed': 2, 'seed': 1095052674}"
+    },
+    {
+      "name": "[desktop] pinball autosave restores",
+      "ok": true,
+      "detail": "{'text': '민수, 지은, 도윤, 서연', 'mode': 'last', 'map': 'wheel', 'speed': 2, 'seed': 1095052674}"
+    },
+    {
+      "name": "[desktop] pinball console",
+      "ok": true,
+      "detail": ""
+    },
+    {
       "name": "[desktop] random title",
       "ok": true,
       "detail": "랜덤 뽑기·돌림판 룰렛 — 제비뽑기·팀 나누기 무료 | 픽툴즈"
@@ -486,7 +806,7 @@
     {
       "name": "[desktop] roulette spin winner",
       "ok": true,
-      "detail": "당첨! 떡볶이"
+      "detail": "당첨! 짬뽕"
     },
     {
       "name": "[desktop] draw 6 balls",
@@ -496,7 +816,7 @@
     {
       "name": "[desktop] draw no duplicates",
       "ok": true,
-      "detail": "[['5', '10', '14', '31', '35', '36'], ['19', '20', '26', '37', '39', '43']]"
+      "detail": "[['5', '8', '12', '16', '23', '34'], ['3', '15', '27', '29', '37', '45']]"
     },
     {
       "name": "[desktop] team cards",
@@ -631,7 +951,7 @@
     {
       "name": "[desktop] EN hero",
       "ok": true,
-      "detail": "Five free tools\nthat open in one tap"
+      "detail": "Six free tools\nthat open in one tap"
     },
     {
       "name": "[desktop] EN html lang",
@@ -641,12 +961,17 @@
     {
       "name": "[desktop] EN title",
       "ok": true,
-      "detail": "PickTools — Free Ladder, Roulette, Timer & Calculator Tools"
+      "detail": "PickTools — Free Ladder, Roulette, Pinball, Timer & Calculator Tools"
     },
     {
       "name": "[desktop] EN card label",
       "ok": true,
       "detail": "Ladder game"
+    },
+    {
+      "name": "[desktop] EN no raw keys on pinball",
+      "ok": true,
+      "detail": "[]"
     },
     {
       "name": "[desktop] EN no raw keys on ladder",
@@ -682,6 +1007,36 @@
       "name": "[desktop] EN no raw keys on privacy",
       "ok": true,
       "detail": "[]"
+    },
+    {
+      "name": "[desktop] pinball EN h1",
+      "ok": true,
+      "detail": "Pinball draw"
+    },
+    {
+      "name": "[desktop] pinball EN rank title",
+      "ok": true,
+      "detail": "Live ranking"
+    },
+    {
+      "name": "[desktop] pinball EN start button",
+      "ok": true,
+      "detail": "Start pinball"
+    },
+    {
+      "name": "[desktop] pinball EN mode label",
+      "ok": true,
+      "detail": "First place"
+    },
+    {
+      "name": "[desktop] pinball EN no hangul in status",
+      "ok": true,
+      "detail": "Ready. Press “Start pinball” to drop the marbles."
+    },
+    {
+      "name": "[desktop] pinball EN console",
+      "ok": true,
+      "detail": ""
     }
   ]
 }

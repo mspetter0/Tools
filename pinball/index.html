@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>핀볼 추첨 무료 — 구슬 마블 룰렛으로 1등·꼴등 뽑기 | 픽툴즈</title>
+<meta name="description" content="참가자 이름을 넣고 구슬을 떨어뜨려 1등 당첨·꼴등 당첨을 정하세요. 실제 물리 엔진으로 튕기는 마블 룰렛, 3가지 맵, 가중치 구슬(이름*3), 실시간 순위, 자동 저장과 링크 공유를 지원합니다.">
+<meta name="theme-color" content="#0b1020">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PickTools">
+<meta property="og:title" content="핀볼 추첨 무료 — 구슬 마블 룰렛으로 1등·꼴등 뽑기">
+<meta property="og:description" content="구슬을 떨어뜨려 1등과 꼴등을 뽑는 마블 룰렛. 실제 물리 엔진, 3가지 맵, 가중치 구슬, 실시간 순위.">
+<meta property="og:url" content="https://onepicktools.com/pinball/">
+<meta property="og:image" content="https://onepicktools.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="픽툴즈 — 핀볼 추첨, 사다리타기, 돌림판 룰렛, 타이머, 생활 계산기, 글자수 세기">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "핀볼 추첨 (Marble Pinball Draw)",
+  "url": "https://onepicktools.com/pinball/",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript",
+  "inLanguage": ["ko", "en"],
+  "isAccessibleForFree": true,
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"},
+  "description": "구슬을 물리 엔진으로 떨어뜨려 가장 먼저 또는 가장 마지막에 골인한 참가자를 뽑는 무료 핀볼 추첨(마블 룰렛)."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "픽툴즈", "item": "https://onepicktools.com/"},
+    {"@type": "ListItem", "position": 2, "name": "핀볼 추첨", "item": "https://onepicktools.com/pinball/"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "핀볼 추첨은 어떻게 결과가 정해지나요?",
+     "acceptedAnswer": {"@type": "Answer", "text": "구슬마다 중력·마찰·충돌이 적용된 물리 엔진이 돌아갑니다. 가장 먼저 결승선을 통과한 구슬의 주인이 1등 당첨, 가장 마지막에 통과한 구슬의 주인이 꼴등 당첨입니다."}},
+    {"@type": "Question", "name": "한 사람에게 구슬을 여러 개 줄 수 있나요?",
+     "acceptedAnswer": {"@type": "Answer", "text": "네. 이름 뒤에 *3을 붙이면 그 사람 몫의 구슬이 3개가 되어 당첨 확률이 높아집니다. 예: 민수*3, 지은*2, 도윤"}},
+    {"@type": "Question", "name": "결과가 마음에 안 들면 다시 뽑을 수 있나요?",
+     "acceptedAnswer": {"@type": "Answer", "text": "‘다시 섞기’를 누르면 구슬 위치와 보드 배치가 새로 만들어집니다. 참가자 이름과 설정은 그대로 유지됩니다."}}
+  ]
+}
+</script>
+<!-- Google AdSense: 사이트 소유권 확인 및 광고 스크립트 -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8776075848913276" crossorigin="anonymous"></script>
+</head>
+<body data-title-key="pinball.meta.title" data-desc-key="pinball.meta.desc">
+<a class="skip" href="#main" data-i18n="skip.link">본문으로 건너뛰기</a>
+
+<header class="site-header">
+  <div class="container inner">
+    <a class="brand" href="../" data-i18n-aria="brand.home" aria-label="픽툴즈 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff"/><rect x="13.4" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="3" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="13.4" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".45"/></svg>
+      </span>
+      <span class="brand-text"><span data-i18n="brand.name">픽툴즈</span></span>
+    </a>
+    <nav class="site-nav" aria-label="메인 메뉴">
+      <a href="../" data-i18n="nav.tools">도구</a>
+      <a href="../about.html" data-i18n="nav.about">소개</a>
+      <a href="../privacy.html" data-i18n="nav.privacy">개인정보처리방침</a>
+    </nav>
+    <div class="header-right">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang-btn="ko" class="active" aria-pressed="true">KO</button>
+        <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="tool-page">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="breadcrumb">
+      <a href="../" data-i18n="nav.home">홈</a><span class="sep">/</span>
+      <span data-i18n="pinball.h1">핀볼 추첨</span>
+    </nav>
+
+    <div class="tool-head">
+      <h1>
+        <span class="t-icon" style="background:#e7f1ff;color:#1d4ed8" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="8.6" cy="8.4" r="1.05" fill="currentColor" stroke="none"/><circle cx="15.2" cy="9.2" r="1.05" fill="currentColor" stroke="none"/><circle cx="9" cy="14.6" r="1.05" fill="currentColor" stroke="none"/><circle cx="14.8" cy="15" r="2.1" fill="currentColor" stroke="none"/></svg>
+        </span>
+        <span data-i18n="pinball.h1">핀볼 추첨</span>
+      </h1>
+      <p class="lead" data-i18n="pinball.lead"></p>
+      <div class="badges">
+        <span class="badge ok" data-i18n="pinball.badge1">3가지 맵</span>
+        <span class="badge" data-i18n="pinball.badge2">실제 물리 엔진</span>
+        <span class="badge" data-i18n="pinball.badge3">실시간 순위</span>
+        <span class="badge" data-i18n="pinball.badge4">링크 공유</span>
+      </div>
+    </div>
+
+    <section class="app-card" aria-label="핀볼 추첨 도구">
+      <div class="pb-setup">
+        <div class="pb-field">
+          <div class="pb-field-head">
+            <label class="field-label" for="pbNames" data-i18n="pinball.players.label">참가자</label>
+            <button type="button" class="pb-clear" id="pbResetNames" data-i18n="pinball.preset.clear">비우기</button>
+          </div>
+          <textarea class="input pb-names" id="pbNames" rows="2" spellcheck="false" autocomplete="off" data-i18n-ph="pinball.players.ph" placeholder="민수, 지은, 도윤, 서연"></textarea>
+          <p class="pb-hint" data-i18n="pinball.players.hint">쉼표나 줄바꿈으로 구분합니다. 이름*3처럼 쓰면 그 사람 몫의 구슬이 3개가 됩니다.</p>
+          <div class="preset-row" id="pbPresets">
+            <button type="button" class="chip" data-preset="lunch" data-i18n="pinball.preset.lunch">점심 내기</button>
+            <button type="button" class="chip" data-preset="coffee" data-i18n="pinball.preset.coffee">커피 쏘기</button>
+            <button type="button" class="chip" data-preset="weight" data-i18n="pinball.preset.weight">가중치 예시</button>
+          </div>
+        </div>
+
+        <div class="pb-options">
+          <div class="pb-opt">
+            <span class="field-label" id="pbModeLabel" data-i18n="pinball.mode.label">승리 조건</span>
+            <div class="segmented" role="group" id="pbMode" aria-labelledby="pbModeLabel">
+              <button type="button" data-mode="first" class="active" aria-pressed="true" data-i18n="pinball.mode.first">1등 당첨</button>
+              <button type="button" data-mode="last" aria-pressed="false" data-i18n="pinball.mode.last">꼴등 당첨</button>
+            </div>
+            <p class="pb-hint" id="pbModeHintFirst" data-i18n="pinball.mode.first.hint">가장 먼저 골인한 구슬이 당첨</p>
+            <p class="pb-hint" id="pbModeHintLast" data-i18n="pinball.mode.last.hint" hidden>가장 마지막에 골인한 구슬이 당첨 — 내기용</p>
+          </div>
+
+          <div class="pb-opt">
+            <span class="field-label" data-i18n="pinball.map.label">맵</span>
+            <div class="segmented" role="group" id="pbMap">
+              <button type="button" data-map="classic" class="active" aria-pressed="true" data-i18n="pinball.map.classic">클래식</button>
+              <button type="button" data-map="wheel" aria-pressed="false" data-i18n="pinball.map.wheel">수레바퀴</button>
+              <button type="button" data-map="zigzag" aria-pressed="false" data-i18n="pinball.map.zigzag">지그재그</button>
+            </div>
+          </div>
+
+          <div class="pb-opt">
+            <span class="field-label" data-i18n="pinball.speed.label">속도</span>
+            <div class="segmented" role="group" id="pbSpeed">
+              <button type="button" data-speed="1" class="active" aria-pressed="true">1x</button>
+              <button type="button" data-speed="2" aria-pressed="false">2x</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pb-stage">
+        <div class="pb-board" id="pbBoard">
+          <canvas id="pbCanvas" width="840" height="1280" role="img" data-i18n-aria="pinball.board.aria" aria-label="핀볼 보드"></canvas>
+          <div class="pb-winner" id="pbWinner" hidden>
+            <span class="pb-winner-kicker" id="pbWinnerMode"></span>
+            <strong class="pb-winner-name" id="pbWinnerName"></strong>
+            <span class="pb-winner-sub" data-i18n="pinball.winner.sub">골인!</span>
+          </div>
+          <div class="pb-flash" id="pbFlash" aria-hidden="true"></div>
+        </div>
+
+        <aside class="pb-side" aria-labelledby="pbRankTitle">
+          <div class="pb-side-head">
+            <h2 class="field-label" id="pbRankTitle" data-i18n="pinball.rank.title">실시간 순위</h2>
+            <span class="pb-count" id="pbBallCount"></span>
+          </div>
+          <ol class="pb-rank" id="pbRank" aria-live="polite"></ol>
+          <p class="pb-hint" id="pbStatus" data-i18n="pinball.status.ready">구슬을 떨어뜨릴 준비가 되었습니다. ‘핀볼 시작’을 누르세요.</p>
+        </aside>
+      </div>
+
+      <div class="app-actions pb-actions" role="group">
+        <button type="button" class="btn btn-primary" id="pbStart" data-i18n="pinball.actions.start">핀볼 시작</button>
+        <button type="button" class="btn" id="pbShuffle" data-i18n="pinball.actions.shuffle">다시 섞기</button>
+        <button type="button" class="btn" id="pbShare" data-i18n="pinball.actions.share">공유 링크</button>
+        <button type="button" class="btn btn-ghost" id="pbReset" data-i18n="pinball.actions.reset">초기화</button>
+      </div>
+
+      <div style="margin-top:18px">
+        <h2 class="field-label" data-i18n="pinball.result.title">결과</h2>
+        <div class="pair-list" id="pbResult"></div>
+        <p class="note" id="pbResultNote" data-i18n="pinball.result.empty" style="margin-top:10px"></p>
+      </div>
+    </section>
+
+    <aside class="ad-slot" aria-label="광고">
+      <span class="ad-label" data-i18n="ad.label">광고</span>
+      <p data-i18n="ad.text"></p>
+    </aside>
+
+    <section class="prose">
+      <h2 data-i18n="pinball.use.title">이런 때 써요</h2>
+      <div class="use-cases">
+        <div class="use-case">
+          <span class="uc-emoji" aria-hidden="true">🍱</span>
+          <h3 data-i18n="pinball.use1.title">점심·커피 내기</h3>
+          <p data-i18n="pinball.use1.desc"></p>
+        </div>
+        <div class="use-case">
+          <span class="uc-emoji" aria-hidden="true">🎲</span>
+          <h3 data-i18n="pinball.use2.title">벌칙·당번 뽑기</h3>
+          <p data-i18n="pinball.use2.desc"></p>
+        </div>
+        <div class="use-case">
+          <span class="uc-emoji" aria-hidden="true">⚖️</span>
+          <h3 data-i18n="pinball.use3.title">확률을 다르게</h3>
+          <p data-i18n="pinball.use3.desc"></p>
+        </div>
+      </div>
+
+      <h2 data-i18n="pinball.how.title">사용 방법</h2>
+      <ol>
+        <li data-i18n="pinball.how.li1"></li>
+        <li data-i18n="pinball.how.li2"></li>
+        <li data-i18n="pinball.how.li3"></li>
+        <li data-i18n="pinball.how.li4"></li>
+      </ol>
+
+      <h2 data-i18n="pinball.faq.title">자주 묻는 질문</h2>
+      <div class="faq">
+        <details>
+          <summary data-i18n="pinball.faq.q1"></summary>
+          <div class="faq-body"><p data-i18n="pinball.faq.a1"></p></div>
+        </details>
+        <details>
+          <summary data-i18n="pinball.faq.q2"></summary>
+          <div class="faq-body"><p data-i18n="pinball.faq.a2"></p></div>
+        </details>
+        <details>
+          <summary data-i18n="pinball.faq.q3"></summary>
+          <div class="faq-body"><p data-i18n="pinball.faq.a3"></p></div>
+        </details>
+        <details>
+          <summary data-i18n="pinball.faq.q4"></summary>
+          <div class="faq-body"><p data-i18n="pinball.faq.a4"></p></div>
+        </details>
+      </div>
+    </section>
+  </div>
+</main>
+
+<aside class="ad-rail ad-rail--left" aria-label="좌측 사이드 광고">
+  <span class="ad-label" data-i18n="ad.label">광고</span>
+  <p data-i18n="ad.rail">PC 사이드 광고 영역<br>(160×600)</p>
+  <!-- 애드센스 게재 코드: 승인 후 아래 주석을 해제하고 data-ad-client / data-ad-slot 값을 채우세요.
+  <ins class="adsbygoogle" style="display:inline-block;width:160px;height:600px" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="0000000001"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  -->
+</aside>
+<aside class="ad-rail ad-rail--right" aria-label="우측 사이드 광고">
+  <span class="ad-label" data-i18n="ad.label">광고</span>
+  <p data-i18n="ad.rail">PC 사이드 광고 영역<br>(160×600)</p>
+  <!-- 애드센스 게재 코드: 승인 후 아래 주석을 해제하고 data-ad-client / data-ad-slot 값을 채우세요.
+  <ins class="adsbygoogle" style="display:inline-block;width:160px;height:600px" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="0000000002"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  -->
+</aside>
+
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../" data-i18n-aria="brand.home" aria-label="픽툴즈 홈">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff"/><rect x="13.4" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="3" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="13.4" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".45"/></svg>
+          </span>
+          <span class="brand-text"><span data-i18n="brand.name">픽툴즈</span></span>
+        </a>
+        <p data-i18n="footer.desc"></p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.col.tools">도구</h4>
+        <a href="../pinball/" data-i18n="home.card.pinball.name">핀볼 추첨</a>
+        <a href="../ladder/" data-i18n="home.card.ladder.name">사다리타기</a>
+        <a href="../random/" data-i18n="home.card.random.name">랜덤 뽑기 · 룰렛</a>
+        <a href="../timer/" data-i18n="home.card.timer.name">타이머 · 뽀모도로</a>
+        <a href="../calc/" data-i18n="home.card.calc.name">생활 계산기</a>
+        <a href="../charcount/" data-i18n="home.card.cc.name">글자수 세기</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.col.site">사이트</h4>
+        <a href="../about.html" data-i18n="footer.about">사이트 소개</a>
+        <a href="../privacy.html" data-i18n="footer.privacy">개인정보처리방침</a>
+        <a href="mailto:dla208563@gmail.com" data-i18n="footer.contact">문의하기</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="footer.copyright"></span>
+      <span data-i18n="footer.note"></span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/i18n.js"></script>
+<script src="../assets/js/common.js"></script>
+<script src="../assets/js/pinball.js"></script>
+</body>
+</html>

@@ -10,7 +10,8 @@
 
 | 경로 | 도구 | 핵심 기능 |
 | --- | --- | --- |
-| `/` | 홈 | 도구 카드 5개, 즉시 검색, KO/EN 전환 |
+| `/` | 홈 | 도구 카드 6개, 즉시 검색, KO/EN 전환 |
+| `/pinball/` | 핀볼 추첨 (마블 룰렛) | 구슬 2~12개, 실제 2D 물리(중력·마찰·탄성·회전 장애물), 3가지 맵, 1등/꼴등 당첨, 실시간 순위, 가중치 구슬(`이름*3`), 1x/2x, 링크 공유 |
 | `/ladder/` | 사다리타기 | 참가자 2~12명, 이름·결과 편집, 프리셋, 경로 애니메이션, 링크 공유 |
 | `/random/` | 랜덤 뽑기 | 돌림판(감속 회전), 중복 없는 제비뽑기, 팀 나누기 |
 | `/timer/` | 타이머 | 1~60분 프리셋·직접 설정, 뽀모도로(25/5), 스톱워치, 탭 제목 표시, 알림음 3종 |
@@ -26,6 +27,7 @@
 ├─ index.html              홈
 ├─ about.html              사이트 소개
 ├─ privacy.html            개인정보처리방침
+├─ pinball/index.html      핀볼 추첨(마블 룰렛)
 ├─ ladder/index.html       사다리타기
 ├─ random/index.html       랜덤 뽑기·룰렛
 ├─ timer/index.html        타이머·뽀모도로·스톱워치
@@ -33,8 +35,9 @@
 ├─ charcount/index.html    글자수 세기
 ├─ assets/
 │  ├─ css/style.css        공통 디자인 시스템·도구별 스타일
-│  ├─ js/i18n.js           한/영 문구 사전 (약 450개 키)
+│  ├─ js/i18n.js           한/영 문구 사전 (약 525개 키)
 │  ├─ js/common.js         언어 전환·저장·복사·토스트·탭
+│  ├─ js/pinball.js        핀볼 물리 엔진·실시간 순위
 │  ├─ js/ladder.js         사다리 생성(시드)·경로 애니메이션
 │  ├─ js/random.js         룰렛 캔버스·제비뽑기·팀 나누기
 │  ├─ js/timer.js          카운트다운·뽀모도로·스톱워치·Web Audio
@@ -60,6 +63,7 @@
 | 키 | 내용 |
 | --- | --- |
 | `pt.lang` | 선택한 언어(`ko`/`en`) |
+| `pt.pinball.v1` | 핀볼 참가자·승리 조건·맵·속도·시드 |
 | `pt.ladder.v1` | 참가자 이름·결과·사다리 시드 |
 | `pt.random.wheel.v1` | 돌림판 항목 |
 | `pt.random.draw.v1` | 제비뽑기 범위·개수·기록 |
@@ -86,8 +90,8 @@ LD_LIBRARY_PATH=/workspace/.chromedeps/root/usr/lib/x86_64-linux-gnu \
 python3 tools/check_i18n.py     # 문구 키 누락 확인
 ```
 
-E2E는 홈·도구 5개·소개·방침을 모바일/데스크톱 두 화면에서 열어
-검색 필터, 사다리 실행, 룰렛 회전, 타이머 카운트다운, 계산기 입력, 글자수 집계,
+E2E는 홈·도구 6개·소개·방침을 모바일/데스크톱 두 화면에서 열어
+검색 필터, 핀볼 레이스(골인·순위·맵 전환·꼴등 전환), 사다리 실행, 룰렛 회전, 타이머 카운트다운, 계산기 입력, 글자수 집계,
 언어 전환, 내부 링크 200 응답, 콘솔 에러 0건을 확인하고
 `screenshots/`에 스크린샷을 저장합니다.
 
@@ -111,7 +115,7 @@ E2E는 홈·도구 5개·소개·방침을 모바일/데스크톱 두 화면에�
 ### 배포 후 확인
 
 ```bash
-for p in "" ladder/ random/ timer/ calc/ charcount/; do
+for p in "" pinball/ ladder/ random/ timer/ calc/ charcount/; do
   printf "%s " "$p"; curl -s -o /dev/null -w "%{http_code}\n" "https://mspetter0.github.io/Tools/$p"
 done
 ```
