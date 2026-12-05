@@ -205,6 +205,9 @@
     var x;
     b.spinners.push(cross(210, 110, 36, 2.7, r() * Math.PI, '#fbbf24'));
 
+    // 상단 직선 낙하 차단용 페그 (바퀴 반경 밖)
+    b.pegs.push(peg(150, 202, 4.2), peg(180, 180, 4.2), peg(240, 180, 4.2), peg(270, 202, 4.2));
+
     // 대형 수레바퀴 + 좌우 역회전 바람개비
     b.spinners.push(windmill(210, 290, 92, 1.25, r() * Math.PI, '#f472b6', 3));
     b.spinners.push(windmill(80, 172, 40, -2.9, r() * Math.PI, '#22d3ee', 3));
