@@ -215,28 +215,24 @@
       var pts = info.points;
       var ns = 'http://www.w3.org/2000/svg';
 
-      var d = 'M ' + pts.map(function (p) { return p.x.toFixed(1) + ' ' + p.y.toFixed(1); }).join(' L ');
+      var d = 'M ' + pts[0].x.toFixed(1) + ' ' + pts[0].y.toFixed(1);
       var path = document.createElementNS(ns, 'path');
       path.setAttribute('d', d);
       path.setAttribute('class', 'trail show');
       path.setAttribute('vector-effect', 'non-scaling-stroke');
       path.style.stroke = PALETTE[start % PALETTE.length];
-      el.svg.appendChild(path);
-      var len = 0;
-      try { len = path.getTotalLength(); } catch (e) { len = 1000; }
-      path.style.strokeDasharray = len;
-      path.style.strokeDashoffset = len;
       path.style.opacity = '1';
+      el.svg.appendChild(path);
 
-      // 표시 좌표(퍼센트) 기준 누적 길이
+      // SVG viewBox 좌표 기준 누적 길이 (선과 러너 점이 정확히 일치하도록)
       var segs = [];
       var total = 0;
       for (var i = 1; i < pts.length; i++) {
         var a = pts[i - 1], b = pts[i];
-        var dx = (b.x - a.x) / 1000 * 100;
-        var dy = (b.y - a.y) / H * 100;
+        var dx = b.x - a.x;
+        var dy = b.y - a.y;
         var l = Math.sqrt(dx * dx + dy * dy);
-        segs.push({ a: a, b: b, len: l, start: total });
+        segs.push({ a: a, b: b, idx: i - 1, len: l, start: total });
         total += l;
       }
 
@@ -245,7 +241,7 @@
       runner.style.background = PALETTE[start % PALETTE.length];
 
       var t0 = null;
-      var dur = duration || 900;
+      var dur = duration || 1350;
 
       function frame(ts) {
         if (t0 === null) t0 = ts;
@@ -260,7 +256,13 @@
         var y = seg.a.y + (seg.b.y - seg.a.y) * local;
         runner.style.left = (x / 1000 * 100) + '%';
         runner.style.top = (y / H * 100) + '%';
-        path.style.strokeDashoffset = len * (1 - t);
+
+        var partial = 'M ' + pts[0].x.toFixed(1) + ' ' + pts[0].y.toFixed(1);
+        for (var k = 1; k <= seg.idx; k++) {
+          partial += ' L ' + pts[k].x.toFixed(1) + ' ' + pts[k].y.toFixed(1);
+        }
+        partial += ' L ' + x.toFixed(1) + ' ' + y.toFixed(1);
+        path.setAttribute('d', partial);
 
         if (t < 1) { requestAnimationFrame(frame); }
         else {
@@ -309,7 +311,7 @@
     clearResults();
     setBusy(true);
     ensureStageVisible();
-    playPath(index, 900).then(function (end) {
+    playPath(index, 1350).then(function (end) {
       addPair(index, end);
       setBusy(false);
     });
