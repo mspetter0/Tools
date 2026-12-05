@@ -5,4 +5,4 @@ Allow: /
 User-agent: Mediapartners-Google
 Allow: /
 
-Sitemap: https://mspetter0.github.io/Tools/sitemap.xml
+Sitemap: https://onepicktools.com/sitemap.xml
