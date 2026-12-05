@@ -243,7 +243,7 @@ def run_viewport(pw, vp_name, width, height):
     page.wait_for_timeout(400)
     bd2 = page.evaluate("window.__PT_PINBALL__.getBoard()")
     check(f"[{vp_name}] pinball map switch to wheel",
-          page.evaluate("window.__PT_PINBALL__.getState().map") == "wheel" and bd2["spinners"] == 1, bd2)
+          page.evaluate("window.__PT_PINBALL__.getState().map") == "wheel" and bd2["spinners"] >= 3, bd2)
     check(f"[{vp_name}] pinball map switch resets",
           page.evaluate("window.__PT_PINBALL__.getBalls().every(function (b) { return !b.done; })"))
     check(f"[{vp_name}] pinball map switch keeps names",
