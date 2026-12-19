@@ -3,7 +3,7 @@
 검색 유입과 Google AdSense 수익화를 목표로 만든 **무료 도구 허브**입니다.
 빌드 도구 없이 정적 HTML/CSS/JS만으로 동작하며, GitHub Pages(`mspetter0/Tools`)에 그대로 올려 사용합니다.
 
-- 라이브: <https://mspetter0.github.io/Tools/>
+- 라이브: <https://onepicktools.com/> (커스텀 도메인 · `mspetter0.github.io/Tools/`는 301로 리디렉션)
 - 저장소: <https://github.com/mspetter0/Tools>
 
 ## 도구
@@ -105,7 +105,7 @@ E2E는 홈·도구 6개·소개·방침을 모바일/데스크톱 두 화면에�
 1. <https://github.com/mspetter0/Tools/settings/pages> 열기
 2. **Source**: `Deploy from a branch`
 3. **Branch**: `main` / `/ (root)` → **Save**
-4. 1분 뒤 <https://mspetter0.github.io/Tools/> 접속
+4. 1분 뒤 <https://onepicktools.com/> 접속
 
 > API로 켜려면(`gh api -X POST repos/mspetter0/Tools/pages`) GitHub 연결 앱에
 > **Pages(Administration)** 권한이 있어야 합니다. 권한이 없으면 위 화면에서 한 번만 눌러 주세요.
@@ -116,7 +116,7 @@ E2E는 홈·도구 6개·소개·방침을 모바일/데스크톱 두 화면에�
 
 ```bash
 for p in "" pinball/ ladder/ random/ timer/ calc/ charcount/; do
-  printf "%s " "$p"; curl -s -o /dev/null -w "%{http_code}\n" "https://mspetter0.github.io/Tools/$p"
+  printf "%s " "$p"; curl -s -o /dev/null -w "%{http_code}\n" "https://onepicktools.com/$p"
 done
 ```
 
@@ -124,14 +124,17 @@ done
 
 ## 애드센스 승인 후 할 일
 
-1. **`ads.txt`**: 주석 처리된 줄을 풀고 `pub-XXXXXXXXXXXXXXXX`을 실제 게시자 ID로 교체.
+1. **`ads.txt`**: 실제 게시자 ID(`pub-8776075848913276`)로 이미 설정되어 있습니다.
    ```
-   google.com, pub-1234567890123456, DIRECT, f08c47fec0942fa0
+   google.com, pub-8776075848913276, DIRECT, f08c47fec0942fa0
    ```
-2. **광고 코드 삽입**: 각 페이지의 `<aside class="ad-slot">` 안에 있는 주석을 해제하고
-   `data-ad-client`, `data-ad-slot` 값을 채웁니다. (페이지당 광고 1개, 본문을 가리지 않는 위치)
-3. **사이트 추가**: 애드센스 → 사이트 → `mspetter0.github.io/Tools/` 등록 후 소유 확인.
-4. 승인 전에는 광고 영역이 점선 안내 박스로 표시되며, 정책상 문제가 없습니다.
+2. **광고 코드 삽입**: 승인 전 정리로 빈 플레이스홀더(`ad-slot`/`ad-rail` 마크업과 안내 문구)는 HTML·i18n에서 제거된 상태입니다.
+   승인 후에는 각 페이지 본문 아래(예: `<section class="prose">` 앞)에 애드센스 광고 단위(`<ins class="adsbygoogle">`)를 넣고
+   `data-ad-client="ca-pub-8776075848913276"`, `data-ad-slot` 값을 채운 뒤 `(adsbygoogle = window.adsbygoogle || []).push({});`를 실행합니다.
+   (스타일은 `assets/css/style.css`의 `.ad-slot`·`.ad-rail` 규칙을 그대로 쓸 수 있습니다.)
+3. **사이트 추가**: 애드센스 → 사이트 → `onepicktools.com` 등록 후 소유 확인.
+   (`mspetter0.github.io/Tools/` 같은 서브경로가 아니라 커스텀 도메인으로 등록해야 `ads.txt`가 도메인 루트에서 검증됩니다.)
+4. 승인 전 현재 페이지에는 광고 자리 표시가 없습니다. `<head>`의 애드센스 스크립트와 `ads.txt`·`robots.txt`는 유지합니다.
 
 ## 문의
 

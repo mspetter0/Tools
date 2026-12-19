@@ -1,6 +1,10 @@
 User-agent: *
 Allow: /
 
+# 개발·검증용 파일 (사이트 콘텐츠 아님)
+Disallow: /screenshots/
+Disallow: /tools/
+
 # 애드센스 크롤러
 User-agent: Mediapartners-Google
 Allow: /

@@ -43,11 +43,6 @@ window.PT_DICT = {
   'toast.shareCopied': ['공유 링크를 복사했어요', 'Share link copied'],
   'toast.savedAuto': ['자동 저장됨', 'Saved automatically'],
 
-  'ad.label': ['광고', 'AD'],
-  'ad.rail': ['PC 사이드 광고 영역 (160×600)', 'PC Side Ad Slot (160×600)'],
-  'ad.text': ['광고 영역입니다. 애드센스 승인 후 이 자리에 광고가 표시됩니다.',
-              'Ad space. Ads appear here once AdSense is approved.'],
-
   /* ---------- 홈 ---------- */
   'home.meta.title': ['픽툴즈 — 사다리타기·룰렛·핀볼·타이머·계산기 무료 도구', 'PickTools — Free Ladder, Roulette, Pinball, Timer & Calculator Tools'],
   'home.meta.desc': ['설치도 로그인도 없이 바로 쓰는 무료 온라인 도구. 사다리타기, 랜덤 뽑기·룰렛, 핀볼 추첨(마블 룰렛), 타이머·뽀모도로, 연봉 실수령액·주휴수당 계산기, 글자수 세기를 모바일에서 바로 사용하세요.',
