@@ -330,7 +330,7 @@ button { font: inherit; color: inherit; }
 .feature h3 { font-size: 14.5px; font-weight: 800; margin-bottom: 4px; }
 .feature p { margin: 0; font-size: 13px; color: var(--muted); line-height: 1.55; }
 
-/* ---------- 광고 영역 ---------- */
+/* ---------- 광고 영역 (애드센스 승인 후 광고 단위용 — 승인 전 현재 HTML에는 광고 마크업 없음) ---------- */
 .ad-slot {
   margin: 30px 0;
   padding: 16px;
@@ -383,15 +383,6 @@ button { font: inherit; color: inherit; }
   .ad-rail p { margin: 0; }
   .ad-rail--left { left: max(12px, calc(50% - 500px - 176px)); }
   .ad-rail--right { right: max(12px, calc(50% - 500px - 176px)); }
-}
-
-/* ---------- 광고 영역 (승인 전 플레이스홀더 숨김) ----------
-   애드센스 승인 전까지는 빈 광고 플레이스홀더 박스(본문 광고 1개 + PC 양옆 레일 2개)를
-   화면에 노출하지 않습니다. <head>의 애드센스 스크립트와 ads.txt는 건드리지 않습니다.
-   승인 후 광고를 다시 보이게 하려면 아래 규칙 한 덩어리만 주석 처리하거나 지우면 됩니다. */
-.ad-slot,
-.ad-rail {
-  display: none !important;
 }
 
 /* ---------- 도구 페이지 공통 ---------- */

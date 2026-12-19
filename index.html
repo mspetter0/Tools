@@ -39,8 +39,9 @@
   "@type": "FAQPage",
   "mainEntity": [
     {"@type": "Question", "name": "회원가입이 필요한가요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 모든 도구는 로그인 없이 무료로 사용할 수 있습니다."}},
-    {"@type": "Question", "name": "입력한 내용이 서버에 저장되나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 각 도구의 설정은 사용 중인 브라우저의 localStorage에만 저장되고 서버로 전송되지 않습니다."}},
-    {"@type": "Question", "name": "휴대폰에서도 쓸 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 390px 폭의 모바일 화면을 기준으로 만들었고 태블릿과 PC에서는 넓은 화면에 맞춰 배치됩니다."}}
+    {"@type": "Question", "name": "입력한 내용이 서버에 저장되나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 각 도구의 설정은 사용 중인 브라우저의 localStorage에만 저장됩니다. 브라우저 데이터를 지우면 함께 삭제됩니다."}},
+    {"@type": "Question", "name": "휴대폰에서도 쓸 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 390px 폭의 모바일 화면을 기준으로 만들었고, 태블릿과 PC에서는 넓은 화면에 맞춰 배치됩니다."}},
+    {"@type": "Question", "name": "광고가 많지는 않나요?", "acceptedAnswer": {"@type": "Answer", "text": "콘텐츠를 가리지 않는 위치에 광고 영역을 한 곳만 두고 있습니다. 도구를 쓰는 동안 광고가 화면을 덮지 않습니다."}}
   ]
 }
 </script>
@@ -145,11 +146,6 @@
 
     <div class="no-results" id="noResults" hidden data-i18n="home.noResults">검색 결과가 없어요. 다른 단어로 찾아보세요.</div>
 
-    <aside class="ad-slot" aria-label="광고">
-      <span class="ad-label" data-i18n="ad.label">광고</span>
-      <p data-i18n="ad.text">광고 영역입니다. 애드센스 승인 후 이 자리에 광고가 표시됩니다.</p>
-    </aside>
-
     <section aria-labelledby="whyTitle">
       <div class="section-head">
         <div>
@@ -206,16 +202,6 @@
     </section>
   </div>
 </main>
-
-<aside class="ad-rail ad-rail--left" aria-label="좌측 사이드 광고">
-  <span class="ad-label" data-i18n="ad.label">광고</span>
-  <p data-i18n="ad.rail">PC 사이드 광고 영역<br>(160×600)</p>
-</aside>
-<aside class="ad-rail ad-rail--right" aria-label="우측 사이드 광고">
-  <span class="ad-label" data-i18n="ad.label">광고</span>
-  <p data-i18n="ad.rail">PC 사이드 광고 영역<br>(160×600)</p>
-</aside>
-
 
 <footer class="site-footer">
   <div class="container">
