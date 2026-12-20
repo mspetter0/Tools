@@ -25,23 +25,72 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "PickTools",
-  "alternateName": "픽툴즈",
-  "url": "https://onepicktools.com/",
-  "inLanguage": ["ko", "en"],
-  "description": "핀볼 추첨, 사다리타기, 랜덤 뽑기·돌림판, 타이머, 생활 계산기, 글자수 세기를 한곳에 모은 무료 도구 사이트."
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {"@type": "Question", "name": "회원가입이 필요한가요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 모든 도구는 로그인 없이 무료로 사용할 수 있습니다."}},
-    {"@type": "Question", "name": "입력한 내용이 서버에 저장되나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 각 도구의 설정은 사용 중인 브라우저의 localStorage에만 저장됩니다. 브라우저 데이터를 지우면 함께 삭제됩니다."}},
-    {"@type": "Question", "name": "휴대폰에서도 쓸 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 390px 폭의 모바일 화면을 기준으로 만들었고, 태블릿과 PC에서는 넓은 화면에 맞춰 배치됩니다."}},
-    {"@type": "Question", "name": "광고가 많지는 않나요?", "acceptedAnswer": {"@type": "Answer", "text": "콘텐츠를 가리지 않는 위치에 광고 영역을 한 곳만 두고 있습니다. 도구를 쓰는 동안 광고가 화면을 덮지 않습니다."}}
+    {
+      "@type": "Question",
+      "name": "회원가입이 필요한가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요. 모든 도구는 로그인 없이 무료로 사용할 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "입력한 내용이 서버에 저장되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요. 각 도구의 설정은 사용 중인 브라우저의 localStorage에만 저장됩니다. 브라우저 데이터를 지우면 함께 삭제됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "휴대폰에서도 쓸 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. 390px 폭의 모바일 화면을 기준으로 만들었고, 태블릿과 PC에서는 넓은 화면에 맞춰 배치됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "광고가 많지는 않나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "콘텐츠를 가리지 않는 위치에 광고 영역을 한 곳만 두고 있습니다. 도구를 쓰는 동안 광고가 화면을 덮지 않습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "어떤 도구들이 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "핀볼 추첨(마블 룰렛), 사다리타기, 랜덤 뽑기·돌림판 룰렛, 타이머·뽀모도로·스톱워치, 생활 계산기(연봉 실수령액·주휴수당·부가세·평수), 글자수 세기까지 여섯 가지입니다. 홈 화면의 검색창에 ‘타이머’, ‘연봉’처럼 입력하면 해당 도구 카드만 남습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "결과를 다른 사람과 공유할 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "사다리타기, 핀볼 추첨, 타이머는 ‘공유 링크’로 설정을 주소에 담아 보낼 수 있습니다. 랜덤 뽑기, 생활 계산기, 글자수 세기는 ‘결과 복사’ 버튼으로 결과나 텍스트를 클립보드에 복사해 메신저에 붙여넣을 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "계산기 결과를 급여·세무 신고에 그대로 써도 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요. 계산 결과는 입력한 조건으로 계산한 참고용 예상치입니다. 실제 급여명세서, 국세청·국민건강보험공단 안내, 계약서 원문과 함께 확인해 주세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "영어로도 사용할 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. 모든 페이지 오른쪽 위의 KO·EN 버튼으로 한국어와 영어 화면을 바꿀 수 있습니다. 선택한 언어는 브라우저에 저장되고, 주소 끝에 ?lang=en을 붙여 영어 화면으로 바로 열 수도 있습니다."
+      }
+    }
   ]
 }
 </script>
@@ -177,6 +226,23 @@
       <p data-i18n="home.content.p1"></p>
       <p data-i18n="home.content.p2"></p>
       <p data-i18n="home.content.p3"></p>
+      <p data-i18n="home.content.p4"></p>
+      <p data-i18n="home.content.p5"></p>
+    </section>
+
+    <section class="prose" aria-labelledby="homeGuideTitle">
+      <h2 id="homeGuideTitle" data-i18n="home.guide.title">상황별로 고르는 도구</h2>
+      <p class="lead-p" data-i18n="home.guide.lead"></p>
+      <h3 data-i18n="home.guide1.h">누가 무엇을 할지 정할 때 — 사다리타기</h3>
+      <p data-i18n="home.guide1.p"></p>
+      <h3 data-i18n="home.guide2.h">짜릿하게 뽑고 싶을 때 — 핀볼 추첨</h3>
+      <p data-i18n="home.guide2.p"></p>
+      <h3 data-i18n="home.guide3.h">메뉴·벌칙·팀을 즉석에서 정할 때 — 랜덤 뽑기·룰렛</h3>
+      <p data-i18n="home.guide3.p"></p>
+      <h3 data-i18n="home.guide4.h">집중과 시간 관리 — 타이머·뽀모도로·스톱워치</h3>
+      <p data-i18n="home.guide4.p"></p>
+      <h3 data-i18n="home.guide5.h">돈과 분량을 계산할 때 — 생활 계산기·글자수 세기</h3>
+      <p data-i18n="home.guide5.p"></p>
     </section>
 
     <section class="prose">
@@ -197,6 +263,22 @@
         <details>
           <summary data-i18n="home.faq.q4">광고가 많지는 않나요?</summary>
           <div class="faq-body"><p data-i18n="home.faq.a4"></p></div>
+        </details>
+        <details>
+          <summary data-i18n="home.faq.q5">어떤 도구들이 있나요?</summary>
+          <div class="faq-body"><p data-i18n="home.faq.a5"></p></div>
+        </details>
+        <details>
+          <summary data-i18n="home.faq.q6">결과를 다른 사람과 공유할 수 있나요?</summary>
+          <div class="faq-body"><p data-i18n="home.faq.a6"></p></div>
+        </details>
+        <details>
+          <summary data-i18n="home.faq.q7">계산기 결과를 급여·세무 신고에 그대로 써도 되나요?</summary>
+          <div class="faq-body"><p data-i18n="home.faq.a7"></p></div>
+        </details>
+        <details>
+          <summary data-i18n="home.faq.q8">영어로도 사용할 수 있나요?</summary>
+          <div class="faq-body"><p data-i18n="home.faq.a8"></p></div>
         </details>
       </div>
     </section>

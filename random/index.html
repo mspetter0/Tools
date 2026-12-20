@@ -25,25 +25,72 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebApplication",
-  "name": "랜덤 뽑기·돌림판 룰렛 (Random Picker & Wheel)",
-  "url": "https://onepicktools.com/random/",
-  "applicationCategory": "UtilitiesApplication",
-  "operatingSystem": "Any",
-  "browserRequirements": "Requires JavaScript",
-  "inLanguage": ["ko", "en"],
-  "isAccessibleForFree": true,
-  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"},
-  "description": "돌림판 룰렛, 중복 없는 번호 뽑기, 랜덤 팀 나누기를 제공하는 무료 온라인 도구."
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {"@type": "ListItem", "position": 1, "name": "픽툴즈", "item": "https://onepicktools.com/"},
-    {"@type": "ListItem", "position": 2, "name": "랜덤 뽑기", "item": "https://onepicktools.com/random/"}
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "뽑기가 정말 무작위인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "브라우저의 crypto.getRandomValues를 사용합니다. Math.random보다 예측이 어려운 방식입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "중복 없이 뽑을 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "제비뽑기의 ‘중복 제외’를 켜면 이미 뽑은 번호는 다시 나오지 않습니다. 범위 안의 번호를 모두 뽑으면 기록을 지우라는 안내가 나옵니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "팀이 고르게 나뉘나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "인원이 나누어떨어지지 않으면 앞 팀부터 한 명씩 더 받습니다. 예를 들어 7명을 3팀으로 나누면 3·2·2명이 됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "결과를 저장할 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "항목과 설정은 자동 저장되고, 결과는 ‘결과 복사’로 클립보드에 복사해 메신저에 붙여넣을 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "항목은 몇 개까지 넣을 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "돌림판은 2개 이상 20개까지, 팀 나누기 팀 수는 2~6팀까지 고를 수 있습니다. 제비뽑기는 최솟값과 최댓값의 차이가 10만 이하인 범위에서 여러 개를 뽑을 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "번호 뽑기 범위를 크게 잡아도 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "최솟값과 최댓값의 차이가 100,000 이하이면 됩니다. 범위가 너무 넓으면 안내 문구가 나오고 뽑지 않습니다. 1~45 같은 일반적인 범위는 문제없이 동작합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "돌림판 결과는 어떻게 복사하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "돌림판이 멈춘 뒤 ‘결과 복사’를 누르면 당첨 항목이 클립보드에 복사됩니다. 팀 나누기는 ‘결과 복사’로 팀별 명단이 한 번에 복사됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "추첨 기록이 사라지지 않게 하려면?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "뽑은 번호와 설정은 브라우저 localStorage에 자동 저장됩니다. 다만 브라우저 데이터를 지우거나 시크릿 모드 창을 닫으면 기록이 사라질 수 있으니, 필요한 결과는 ‘결과 복사’나 화면 캡처로 남겨 두세요."
+      }
+    }
   ]
 }
 </script>
@@ -204,12 +251,36 @@
         </div>
       </div>
 
+      <h2 data-i18n="random.guide.title">상황별 활용 가이드</h2>
+      <p class="lead-p" data-i18n="random.guide.lead"></p>
+      <h3 data-i18n="random.guide1.h">점심 메뉴와 회식 장소 정하기</h3>
+      <p data-i18n="random.guide1.p"></p>
+      <h3 data-i18n="random.guide2.h">벌칙·발표자·순서 뽑기</h3>
+      <p data-i18n="random.guide2.p"></p>
+      <h3 data-i18n="random.guide3.h">로또 번호·연속 번호 뽑기</h3>
+      <p data-i18n="random.guide3.p"></p>
+      <h3 data-i18n="random.guide4.h">팀 나누기와 조 편성</h3>
+      <p data-i18n="random.guide4.p"></p>
+
       <h2 data-i18n="random.how.title">사용 방법</h2>
       <ol>
         <li data-i18n="random.how.li1"></li>
         <li data-i18n="random.how.li2"></li>
         <li data-i18n="random.how.li3"></li>
       </ol>
+      <h3 data-i18n="random.tips.title">더 유용하게 쓰는 팁</h3>
+      <ul>
+        <li data-i18n="random.tips.li1"></li>
+        <li data-i18n="random.tips.li2"></li>
+        <li data-i18n="random.tips.li3"></li>
+        <li data-i18n="random.tips.li4"></li>
+      </ul>
+
+      <h2 data-i18n="random.principle.title">원리와 공정성</h2>
+      <p data-i18n="random.principle.p1"></p>
+      <p data-i18n="random.principle.p2"></p>
+      <p data-i18n="random.principle.p3"></p>
+      <p data-i18n="random.principle.p4"></p>
 
       <h2 data-i18n="random.faq.title">자주 묻는 질문</h2>
       <div class="faq">
@@ -228,6 +299,22 @@
         <details>
           <summary data-i18n="random.faq.q4"></summary>
           <div class="faq-body"><p data-i18n="random.faq.a4"></p></div>
+        </details>
+        <details>
+          <summary data-i18n="random.faq.q5"></summary>
+          <div class="faq-body"><p data-i18n="random.faq.a5"></p></div>
+        </details>
+        <details>
+          <summary data-i18n="random.faq.q6"></summary>
+          <div class="faq-body"><p data-i18n="random.faq.a6"></p></div>
+        </details>
+        <details>
+          <summary data-i18n="random.faq.q7"></summary>
+          <div class="faq-body"><p data-i18n="random.faq.a7"></p></div>
+        </details>
+        <details>
+          <summary data-i18n="random.faq.q8"></summary>
+          <div class="faq-body"><p data-i18n="random.faq.a8"></p></div>
         </details>
       </div>
     </section>
