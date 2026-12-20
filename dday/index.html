@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>D-Day 계산기 — 디데이·100일·전역일·만 나이·영업일 | 픽툴즈</title>
+<meta name="description" content="디데이 계산, 사귄 날 100일·1주년 기념일, 군별 전역일과 복무율, 만 나이, 두 날짜 사이 일수와 공휴일을 뺀 영업일까지 한 페이지에서 계산하세요. 2026~2027년 대한민국 공휴일·대체공휴일 반영.">
+<meta name="theme-color" content="#b45309">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://onepicktools.com/dday/">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PickTools">
+<meta property="og:title" content="D-Day 계산기 — 디데이·기념일·전역일·만 나이·영업일">
+<meta property="og:description" content="디데이, 100일·1주년, 전역일, 만 나이, 날짜 사이 영업일(공휴일 제외)까지 한 번에.">
+<meta property="og:url" content="https://onepicktools.com/dday/">
+<meta property="og:image" content="https://onepicktools.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="픽툴즈 — D-Day · 날짜 계산기">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "D-Day는 오늘을 포함해서 세나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요. D-N은 기준일(기본값 오늘)로부터 N일 뒤가 목표일이라는 뜻이라 오늘은 세지 않습니다. 목표일 당일이 D-Day이고, 지난 날짜는 D+1부터 셉니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "사귄 지 100일은 어떻게 계산하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "한국에서 흔히 쓰는 방식대로 사귀기 시작한 날을 1일로 셉니다. 따라서 100일은 시작일로부터 99일 뒤입니다. ‘시작일을 1일로 계산’을 끄면 시작일 다음 날을 1일로 셉니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "전역일 계산 기준이 궁금해요.",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "입대일에 군별 복무 개월 수(육군·해병 18, 해군 20, 공군 21, 사회복무 21개월)를 더한 날의 전날을 전역일로 계산합니다. 휴가·징계·병가 등 개인 사정은 반영되지 않으니 부대 공지를 우선하세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "만 나이와 연 나이는 무엇이 다른가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "만 나이는 생일이 지나야 1살이 늘어나는 나이로, 2023년 6월 28일부터 법령·계약·행정의 기본 기준입니다. 연 나이는 현재 연도에서 출생 연도를 뺀 값으로 생일과 상관없이 1월 1일에 함께 늘어납니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "영업일에 공휴일도 빠지나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. ‘공휴일 제외’를 켜면 2026~2027년 대한민국 관공서 공휴일, 대체공휴일, 선거일을 뺍니다. 근로자의 날(5월 1일)도 공휴일 목록에 포함되어 있습니다. 회사 자체 휴무일은 포함되지 않습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "2028년 이후 날짜도 계산되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "디데이, 기념일, 나이, 일수 계산은 연도와 상관없이 정확합니다. 다만 공휴일 목록은 2026~2027년만 들어 있어, 그 밖의 연도가 포함되면 주말만 빼고 계산하며 안내 문구가 표시됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "‘양 끝 날짜 포함’은 언제 켜나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "시작일과 종료일을 모두 하루로 쳐야 할 때 켭니다. 예를 들어 12월 1일~12월 3일 행사는 3일이지만, 단순 차이는 2일입니다. 숙박처럼 ‘몇 박’을 셀 때는 끄고 쓰세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "입력한 날짜는 저장되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "입력값은 이 기기의 브라우저에만 자동 저장되어 다시 들어와도 그대로 남아 있습니다. ‘링크 공유’를 누르면 같은 계산 화면을 다른 사람에게 보낼 수 있습니다."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "D-Day · 날짜 계산기",
+  "url": "https://onepicktools.com/dday/",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Web",
+  "inLanguage": [
+    "ko",
+    "en"
+  ],
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  }
+}
+</script>
+<!-- Google AdSense: 사이트 소유권 확인 및 광고 스크립트 -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8776075848913276" crossorigin="anonymous"></script>
+</head>
+<body data-title-key="dd.meta.title" data-desc-key="dd.meta.desc" data-tool="dday">
+<a class="skip" href="#main" data-i18n="skip.link">본문으로 건너뛰기</a>
+
+<header class="site-header">
+  <div class="container inner">
+    <a class="brand" href="../" data-i18n-aria="brand.home" aria-label="픽툴즈 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff"/><rect x="13.4" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="3" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="13.4" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".45"/></svg>
+      </span>
+      <span class="brand-text"><span data-i18n="brand.name">픽툴즈</span></span>
+    </a>
+    <nav class="site-nav" aria-label="메인 메뉴">
+      <a href="../" data-i18n="nav.tools">도구</a>
+      <a href="../about.html" data-i18n="nav.about">소개</a>
+      <a href="../privacy.html" data-i18n="nav.privacy">개인정보처리방침</a>
+    </nav>
+    <div class="header-right">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang-btn="ko" class="active" aria-pressed="true">KO</button>
+        <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="tool-page">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="breadcrumb">
+      <a href="../" data-i18n="nav.home">홈</a><span class="sep">/</span>
+      <span data-i18n="dd.h1">D-Day · 날짜 계산기</span>
+    </nav>
+
+    <div class="tool-head">
+      <h1>
+        <span class="t-icon" style="background:#fff4e5;color:#b45309" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/><path d="M8.5 13.5h3v3h-3z" fill="currentColor" stroke="none"/></svg>
+        </span>
+        <span data-i18n="dd.h1">D-Day · 날짜 계산기</span>
+      </h1>
+      <p class="lead" data-i18n="dd.lead">시험·여행·기념일까지 며칠 남았는지, 사귄 지 며칠째인지, 전역까지 얼마나 남았는지, 만 나이로 몇 살인지, 두 날짜 사이에 일하는 날이 며칠인지 탭 하나로 계산합니다.</p>
+      <div class="badges">
+        <span class="badge ok" data-i18n="dd.badge1">공휴일 반영 영업일</span>
+        <span class="badge" data-i18n="dd.badge2">100일·주년 표</span>
+        <span class="badge" data-i18n="dd.badge3">전역일·복무율</span>
+        <span class="badge" data-i18n="dd.badge4">만 나이</span>
+      </div>
+    </div>
+
+    <section class="app-card" aria-label="D-Day 날짜 계산 도구">
+      <div class="tabs" role="tablist" data-i18n-aria="dd.tabs.aria" aria-label="날짜 계산 종류">
+        <button type="button" class="tab active" role="tab" id="tab-dday" data-tab="dday" aria-selected="true" aria-controls="panel-dday" data-i18n="dd.tab.dday">디데이</button>
+        <button type="button" class="tab" role="tab" id="tab-anniv" data-tab="anniv" aria-selected="false" aria-controls="panel-anniv" data-i18n="dd.tab.anniv">기념일</button>
+        <button type="button" class="tab" role="tab" id="tab-army" data-tab="army" aria-selected="false" aria-controls="panel-army" data-i18n="dd.tab.army">전역일</button>
+        <button type="button" class="tab" role="tab" id="tab-age" data-tab="age" aria-selected="false" aria-controls="panel-age" data-i18n="dd.tab.age">만 나이</button>
+        <button type="button" class="tab" role="tab" id="tab-between" data-tab="between" aria-selected="false" aria-controls="panel-between" data-i18n="dd.tab.between">날짜 사이</button>
+      </div>
+
+      <div id="panel-dday" role="tabpanel" aria-labelledby="tab-dday">
+        <div class="two-col">
+          <div class="row-gap">
+            <div class="inline-fields">
+              <div class="field">
+                <label for="ddTarget" data-i18n="dd.f.target">목표 날짜</label>
+                <input id="ddTarget" class="input" type="date">
+              </div>
+              <div class="field">
+                <div class="pb-field-head"><label for="ddBase" data-i18n="dd.f.base">기준일</label><button type="button" class="pb-clear" data-today="ddBase" data-i18n="dd.today">오늘</button></div>
+                <input id="ddBase" class="input" type="date">
+              </div>
+            </div>
+            <div class="field">
+              <label for="ddTitle" data-i18n="dd.f.title">이름 (선택)</label>
+              <input id="ddTitle" class="input" type="text" maxlength="30" data-i18n-ph="dd.f.title.ph" placeholder="예: 정보처리기사 시험">
+            </div>
+            <div class="dd-presets">
+              <button type="button" class="chip" data-ddpreset="xmas" data-i18n="dd.preset.xmas">크리스마스</button>
+              <button type="button" class="chip" data-ddpreset="newyear" data-i18n="dd.preset.newyear">새해 첫날</button>
+              <button type="button" class="chip" data-ddpreset="seollal" data-i18n="dd.preset.seollal">설날</button>
+              <button type="button" class="chip" data-ddpreset="chuseok" data-i18n="dd.preset.chuseok">추석</button>
+              <button type="button" class="chip" data-ddpreset="d100" data-i18n="dd.preset.d100">오늘부터 100일 뒤</button>
+            </div>
+            <div class="pc-block">
+              <h3 data-i18n="dd.add.title">날짜 더하기·빼기</h3>
+              <div class="field">
+                <label for="addN" data-i18n="dd.add.label">기준일에서 며칠 뒤? (음수면 전)</label>
+                <input id="addN" class="input num" type="text" inputmode="numeric" value="100">
+              </div>
+              <p class="pc-out" id="addOut"></p>
+            </div>
+          </div>
+          <div>
+            <div class="big-result"><div class="k" id="ddBigK"></div><div class="v" id="ddBigV"></div><div class="s" id="ddBigS"></div></div>
+            <div class="kv-list" id="ddList"></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="panel-anniv" role="tabpanel" aria-labelledby="tab-anniv" hidden>
+        <div class="two-col">
+          <div class="row-gap">
+            <div class="field">
+              <label for="anStart" data-i18n="dd.f.start">처음 만난 날</label>
+              <input id="anStart" class="input" type="date">
+            </div>
+            <label class="check-row"><input type="checkbox" id="anIncl" checked> <span data-i18n="dd.f.incl">시작일을 1일로 계산</span></label>
+            <div class="big-result"><div class="k" id="anBigK"></div><div class="v" id="anBigV"></div><div class="s" id="anBigS"></div></div>
+          </div>
+          <div style="overflow-x:auto"><table class="mini-table" id="anTable"></table></div>
+        </div>
+      </div>
+
+      <div id="panel-army" role="tabpanel" aria-labelledby="tab-army" hidden>
+        <div class="two-col">
+          <div class="row-gap">
+            <div class="field">
+              <label for="arStart" data-i18n="dd.f.enlist">입대일</label>
+              <input id="arStart" class="input" type="date">
+            </div>
+            <div class="field">
+              <label for="arBranch" data-i18n="dd.f.branch">복무 형태</label>
+              <select id="arBranch" class="select">
+                <option value="army" data-i18n="dd.br.army">육군 (18개월)</option>
+                <option value="marine" data-i18n="dd.br.marine">해병대 (18개월)</option>
+                <option value="navy" data-i18n="dd.br.navy">해군 (20개월)</option>
+                <option value="air" data-i18n="dd.br.air">공군 (21개월)</option>
+                <option value="social" data-i18n="dd.br.social">사회복무요원 (21개월)</option>
+              </select>
+            </div>
+            <p class="note" data-i18n="dd.army.note">복무 기간은 2026년 병역법 기준입니다. 실제 전역일은 휴가·병가 등으로 달라질 수 있어요.</p>
+          </div>
+          <div>
+            <div class="big-result"><div class="k" id="arBigK"></div><div class="v" id="arBigV"></div><div class="s" id="arBigS"></div></div>
+            <div class="progress" style="margin-top:12px"><i id="arBar" style="width:0%"></i></div>
+            <div class="kv-list" id="arList"></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="panel-age" role="tabpanel" aria-labelledby="tab-age" hidden>
+        <div class="two-col">
+          <div class="inline-fields">
+            <div class="field">
+              <label for="agBirth" data-i18n="dd.f.birth">생년월일</label>
+              <input id="agBirth" class="input" type="date">
+            </div>
+            <div class="field">
+              <div class="pb-field-head"><label for="agBase" data-i18n="dd.f.ageBase">기준일</label><button type="button" class="pb-clear" data-today="agBase" data-i18n="dd.today">오늘</button></div>
+              <input id="agBase" class="input" type="date">
+            </div>
+          </div>
+          <div>
+            <div class="big-result"><div class="k" id="agBigK"></div><div class="v" id="agBigV"></div><div class="s" id="agBigS"></div></div>
+            <div class="kv-list" id="agList"></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="panel-between" role="tabpanel" aria-labelledby="tab-between" hidden>
+        <div class="two-col">
+          <div class="row-gap">
+            <div class="inline-fields">
+              <div class="field">
+                <label for="btA" data-i18n="dd.f.a">시작 날짜</label>
+                <input id="btA" class="input" type="date">
+              </div>
+              <div class="field">
+                <label for="btB" data-i18n="dd.f.b">끝 날짜</label>
+                <input id="btB" class="input" type="date">
+              </div>
+            </div>
+            <label class="check-row"><input type="checkbox" id="btIncl"> <span data-i18n="dd.f.both">양 끝 날짜 포함 (+1일)</span></label>
+            <label class="check-row"><input type="checkbox" id="btHol" checked> <span data-i18n="dd.f.hol">공휴일 제외 (2026~2027 대한민국)</span></label>
+            <p class="warn-note" id="btPartial" hidden data-i18n="dd.partial">* 2026~2027년 밖의 기간은 공휴일 없이 주말만 제외했어요.</p>
+          </div>
+          <div>
+            <div class="big-result"><div class="k" id="btBigK"></div><div class="v" id="btBigV"></div><div class="s" id="btBigS"></div></div>
+            <div class="kv-list" id="btList"></div>
+            <p class="note" id="btHolList" style="margin-top:10px"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose">
+      <h2 data-i18n="dd.use.title">이런 때 써요</h2>
+      <div class="use-cases">
+        <div class="use-case">
+          <span class="uc-emoji" aria-hidden="true">📚</span>
+          <h3 data-i18n="dd.use1.title">시험·자격증 D-Day</h3>
+          <p data-i18n="dd.use1.desc">시험일을 넣으면 남은 날짜와 주 단위, 남은 평일 수까지 보여 줍니다. 공부 계획을 주 단위로 쪼갤 때 유용해요.</p>
+        </div>
+        <div class="use-case">
+          <span class="uc-emoji" aria-hidden="true">💑</span>
+          <h3 data-i18n="dd.use2.title">연애·결혼 기념일</h3>
+          <p data-i18n="dd.use2.desc">처음 만난 날을 넣으면 100일, 200일, 1주년, 1000일이 언제인지 요일과 함께 표로 정리됩니다.</p>
+        </div>
+        <div class="use-case">
+          <span class="uc-emoji" aria-hidden="true">🪖</span>
+          <h3 data-i18n="dd.use3.title">전역일·복무율</h3>
+          <p data-i18n="dd.use3.desc">입대일과 군을 고르면 전역일, 남은 일수, 복무율(%)을 바로 계산합니다. 가족·연인에게 공유하기도 좋아요.</p>
+        </div>
+      </div>
+
+      <h2 data-i18n="dd.how.title">사용 방법</h2>
+      <ol>
+        <li data-i18n="dd.how.li1">위쪽 탭에서 계산 종류(디데이·기념일·전역일·만 나이·날짜 사이)를 고릅니다.</li>
+        <li data-i18n="dd.how.li2">날짜 칸을 눌러 달력에서 날짜를 고르거나, ‘오늘’ 버튼으로 기준일을 오늘로 맞춥니다.</li>
+        <li data-i18n="dd.how.li3">결과는 입력 즉시 바뀝니다. 디데이 탭의 프리셋(크리스마스·설날·추석 등)을 누르면 가장 가까운 날짜가 자동으로 들어갑니다.</li>
+        <li data-i18n="dd.how.li4">아래쪽 ‘결과 복사’로 결과 문장과 링크를, ‘링크 공유’로 같은 계산 화면을 보낼 수 있습니다. 입력값은 자동 저장돼요.</li>
+      </ol>
+
+      <h2 data-i18n="dd.guide.title">날짜 계산, 이렇게 쓰면 편해요</h2>
+      <p class="lead-p" data-i18n="dd.guide.lead">날짜 계산이 헷갈리는 이유는 ‘시작일을 1일로 세느냐, 0일로 세느냐’가 상황마다 다르기 때문입니다. 아래 기준을 알아 두면 결과를 정확히 읽을 수 있습니다.</p>
+      <h3 data-i18n="dd.guide1.h">디데이(D-Day) — 오늘은 세지 않습니다</h3>
+      <p data-i18n="dd.guide1.p">D-10은 ‘기준일에서 10일 뒤가 목표일’이라는 뜻입니다. 오늘이 12월 15일이고 목표일이 12월 25일이면 D-10, 목표일 당일은 D-Day, 지난 날은 D+1, D+2…로 표시됩니다. 수능·자격증·여행 출발일처럼 ‘앞으로 며칠’이 궁금할 때 쓰는 방식이며, 남은 평일 수(주말·공휴일 제외)도 함께 보여 주므로 근무일 기준 일정을 짤 때 참고하세요.</p>
+      <h3 data-i18n="dd.guide2.h">연애 기념일 — 처음 만난 날이 1일</h3>
+      <p data-i18n="dd.guide2.p">한국에서 연인 기념일은 보통 사귀기 시작한 날을 1일로 셉니다. 그래서 100일은 시작일로부터 99일 뒤입니다. ‘시작일을 1일로 계산’ 체크를 끄면 시작일 다음 날을 1일로 계산합니다. 1주년·2주년 같은 ‘주년’은 날짜 기준(같은 월·일)으로 계산되고, 표에서 다음에 다가올 기념일은 초록색으로 강조됩니다.</p>
+      <h3 data-i18n="dd.guide3.h">전역일 — 복무 기간과 계산 기준</h3>
+      <p data-i18n="dd.guide3.p">2026년 기준 병사 복무 기간은 육군·해병대 18개월, 해군 20개월, 공군 21개월, 사회복무요원 21개월입니다. 전역일은 입대일에 복무 개월 수를 더한 날의 전날로 계산합니다(예: 2026년 1월 5일 육군 입대 → 2027년 7월 4일 전역). 실제 전역일은 휴가 사용, 군 사정, 징계·병가 등으로 달라질 수 있으니 부대 안내를 우선하세요.</p>
+      <h3 data-i18n="dd.guide4.h">영업일 — 주말과 공휴일을 뺀 날</h3>
+      <p data-i18n="dd.guide4.p">‘날짜 사이’ 탭은 두 날짜 사이의 전체 일수, 주말 수, 그리고 토·일요일과 관공서 공휴일을 뺀 영업일을 계산합니다. 2026~2027년 대한민국 공휴일과 대체공휴일, 선거일(2026년 6월 3일 지방선거)이 반영되어 있어 계약 기간, 배송 예정일, 프로젝트 일정 계산에 바로 쓸 수 있습니다. 회사 창립기념일처럼 사내 휴무는 포함되지 않습니다.</p>
+
+      <h2 data-i18n="dd.principle.title">계산 기준과 정확도</h2>
+      <p data-i18n="dd.principle.p1">모든 계산은 시간대 영향을 받지 않도록 ‘달력 날짜’ 단위로 처리합니다. 그래서 해외에서 열어도, 서머타임이 바뀌는 날이 끼어 있어도 하루씩 어긋나지 않습니다. 날짜 사이 일수는 기본적으로 ‘끝 날짜 − 시작 날짜’이며, ‘양 끝 날짜 포함’을 켜면 1일을 더합니다(예: 숙박 일수가 아니라 행사 기간을 셀 때).</p>
+      <p data-i18n="dd.principle.p2">만 나이는 생일이 지났는지에 따라 1살씩 더해지는 국제 표준 나이로, 2023년 6월부터 법령·행정의 기본 나이 기준입니다. 연 나이(현재 연도 − 출생 연도)는 병역법·청소년보호법 등 일부 법률에서, 세는 나이(연 나이 + 1)는 일상 대화에서 쓰이던 방식이라 참고용으로 함께 보여 줍니다. 2월 29일생은 평년에는 3월 1일에 나이가 오릅니다.</p>
+      <p data-i18n="dd.principle.p3">공휴일 목록은 2026~2027년 정부 발표를 기준으로 합니다. 그 밖의 연도가 포함된 기간은 주말만 제외되며 화면에 안내가 표시됩니다. 임시공휴일이 새로 지정되면 결과가 달라질 수 있으니 중요한 일정은 공식 달력과 함께 확인해 주세요.</p>
+
+      <h2 data-i18n="dd.faq.title">자주 묻는 질문</h2>
+      <div class="faq">
+        <details>
+          <summary data-i18n="dd.faq.q1">D-Day는 오늘을 포함해서 세나요?</summary>
+          <div class="faq-body"><p data-i18n="dd.faq.a1">아니요. D-N은 기준일(기본값 오늘)로부터 N일 뒤가 목표일이라는 뜻이라 오늘은 세지 않습니다. 목표일 당일이 D-Day이고, 지난 날짜는 D+1부터 셉니다.</p></div>
+        </details>
+        <details>
+          <summary data-i18n="dd.faq.q2">사귄 지 100일은 어떻게 계산하나요?</summary>
+          <div class="faq-body"><p data-i18n="dd.faq.a2">한국에서 흔히 쓰는 방식대로 사귀기 시작한 날을 1일로 셉니다. 따라서 100일은 시작일로부터 99일 뒤입니다. ‘시작일을 1일로 계산’을 끄면 시작일 다음 날을 1일로 셉니다.</p></div>
+        </details>
+        <details>
+          <summary data-i18n="dd.faq.q3">전역일 계산 기준이 궁금해요.</summary>
+          <div class="faq-body"><p data-i18n="dd.faq.a3">입대일에 군별 복무 개월 수(육군·해병 18, 해군 20, 공군 21, 사회복무 21개월)를 더한 날의 전날을 전역일로 계산합니다. 휴가·징계·병가 등 개인 사정은 반영되지 않으니 부대 공지를 우선하세요.</p></div>
+        </details>
+        <details>
+          <summary data-i18n="dd.faq.q4">만 나이와 연 나이는 무엇이 다른가요?</summary>
+          <div class="faq-body"><p data-i18n="dd.faq.a4">만 나이는 생일이 지나야 1살이 늘어나는 나이로, 2023년 6월 28일부터 법령·계약·행정의 기본 기준입니다. 연 나이는 현재 연도에서 출생 연도를 뺀 값으로 생일과 상관없이 1월 1일에 함께 늘어납니다.</p></div>
+        </details>
+        <details>
+          <summary data-i18n="dd.faq.q5">영업일에 공휴일도 빠지나요?</summary>
+          <div class="faq-body"><p data-i18n="dd.faq.a5">네. ‘공휴일 제외’를 켜면 2026~2027년 대한민국 관공서 공휴일, 대체공휴일, 선거일을 뺍니다. 근로자의 날(5월 1일)도 공휴일 목록에 포함되어 있습니다. 회사 자체 휴무일은 포함되지 않습니다.</p></div>
+        </details>
+        <details>
+          <summary data-i18n="dd.faq.q6">2028년 이후 날짜도 계산되나요?</summary>
+          <div class="faq-body"><p data-i18n="dd.faq.a6">디데이, 기념일, 나이, 일수 계산은 연도와 상관없이 정확합니다. 다만 공휴일 목록은 2026~2027년만 들어 있어, 그 밖의 연도가 포함되면 주말만 빼고 계산하며 안내 문구가 표시됩니다.</p></div>
+        </details>
+        <details>
+          <summary data-i18n="dd.faq.q7">‘양 끝 날짜 포함’은 언제 켜나요?</summary>
+          <div class="faq-body"><p data-i18n="dd.faq.a7">시작일과 종료일을 모두 하루로 쳐야 할 때 켭니다. 예를 들어 12월 1일~12월 3일 행사는 3일이지만, 단순 차이는 2일입니다. 숙박처럼 ‘몇 박’을 셀 때는 끄고 쓰세요.</p></div>
+        </details>
+        <details>
+          <summary data-i18n="dd.faq.q8">입력한 날짜는 저장되나요?</summary>
+          <div class="faq-body"><p data-i18n="dd.faq.a8">입력값은 이 기기의 브라우저에만 자동 저장되어 다시 들어와도 그대로 남아 있습니다. ‘링크 공유’를 누르면 같은 계산 화면을 다른 사람에게 보낼 수 있습니다.</p></div>
+        </details>
+      </div>
+    </section>
+
+<!-- related:start -->
+    <section class="related" aria-labelledby="relTitle">
+      <h2 id="relTitle" data-i18n="rel.title">함께 쓰면 좋은 도구</h2>
+      <p data-i18n="rel.sub">이 도구를 쓴 사람들이 함께 많이 여는 도구예요</p>
+      <div class="rel-grid">
+      <a class="rel-card" href="../timer/" data-tool="timer">
+        <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg></span>
+        <div>
+          <h3 data-i18n="home.card.timer.name">타이머 · 뽀모도로</h3>
+          <p data-i18n="home.card.timer.desc">원하는 시간을 골라 바로 시작, 스톱워치까지</p>
+          <span class="rel-why" data-i18n="rel.dday.timer">남은 시간을 집중 시간으로</span>
+        </div>
+      </a>
+      <a class="rel-card" href="../calc/" data-tool="calc">
+        <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/></svg></span>
+        <div>
+          <h3 data-i18n="home.card.calc.name">생활 계산기</h3>
+          <p data-i18n="home.card.calc.desc">연봉 실수령액·주휴수당·부가세·평수 변환</p>
+          <span class="rel-why" data-i18n="rel.dday.calc">입사일 기준 연봉·주휴수당 계산</span>
+        </div>
+      </a>
+      <a class="rel-card" href="../percent/" data-tool="percent">
+        <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19 5 5 19"/><circle cx="7" cy="7" r="2.6"/><circle cx="17" cy="17" r="2.6"/></svg></span>
+        <div>
+          <h3 data-i18n="home.card.percent.name">퍼센트 · 할인율 계산기</h3>
+          <p data-i18n="home.card.percent.desc">할인가·증감률·100g당 가성비·부가세 단가</p>
+          <span class="rel-why" data-i18n="rel.dday.percent">진행률·증감률 계산</span>
+        </div>
+      </a>
+      </div>
+    </section>
+<!-- related:end -->
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../" data-i18n-aria="brand.home" aria-label="픽툴즈 홈">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff"/><rect x="13.4" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="3" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="13.4" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".45"/></svg>
+          </span>
+          <span class="brand-text"><span data-i18n="brand.name">픽툴즈</span></span>
+        </a>
+        <p data-i18n="footer.desc"></p>
+      </div>
+<!-- footer-tools:start -->
+      <div class="footer-col">
+        <h4 data-i18n="footer.col.draw">추첨·모임</h4>
+        <a href="../pinball/" data-i18n="home.card.pinball.name">핀볼 추첨 · 마블 룰렛</a>
+        <a href="../ladder/" data-i18n="home.card.ladder.name">사다리타기</a>
+        <a href="../roulette/" data-i18n="home.card.roulette.name">원판 룰렛 돌리기</a>
+        <a href="../team/" data-i18n="home.card.team.name">팀 나누기 · 조 짜기</a>
+        <a href="../random/" data-i18n="home.card.random.name">랜덤 뽑기 · 룰렛</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.col.life">시간·계산·유틸</h4>
+        <a href="../timer/" data-i18n="home.card.timer.name">타이머 · 뽀모도로</a>
+        <a href="../dday/" data-i18n="home.card.dday.name">D-Day · 날짜 계산기</a>
+        <a href="../calc/" data-i18n="home.card.calc.name">생활 계산기</a>
+        <a href="../percent/" data-i18n="home.card.percent.name">퍼센트 · 할인율 계산기</a>
+        <a href="../charcount/" data-i18n="home.card.cc.name">글자수 세기</a>
+        <a href="../qr/" data-i18n="home.card.qr.name">QR 코드 생성기</a>
+      </div>
+<!-- footer-tools:end -->
+      <div class="footer-col">
+        <h4 data-i18n="footer.col.site">사이트</h4>
+        <a href="../about.html" data-i18n="footer.about">사이트 소개</a>
+        <a href="../privacy.html" data-i18n="footer.privacy">개인정보처리방침</a>
+        <a href="mailto:dla208563@gmail.com" data-i18n="footer.contact">문의하기</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="footer.copyright"></span>
+      <span data-i18n="footer.note"></span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/i18n.js"></script>
+<script src="../assets/js/common.js"></script>
+<script src="../assets/js/dday.js"></script>
+<script src="../assets/js/hub.js"></script>
+</body>
+</html>

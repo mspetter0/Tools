@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>원판 룰렛 돌리기 — 비율(가중치)·결과 기록·효과음 | 픽툴즈</title>
+<meta name="description" content="항목마다 비율(가중치)을 정해 돌리는 무료 원판 룰렛. 점심 메뉴·벌칙·경품 추첨을 결과 히스토리, 효과음, 당첨 항목 제외 옵션과 함께 바로 돌려 보세요. 로그인 없이 모바일에서 사용.">
+<meta name="theme-color" content="#db2777">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://onepicktools.com/roulette/">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PickTools">
+<meta property="og:title" content="원판 룰렛 돌리기 — 비율 설정·결과 기록">
+<meta property="og:description" content="항목별 가중치, 결과 히스토리, 효과음, 당첨 제외까지. 설치 없이 바로 돌리는 원판 룰렛.">
+<meta property="og:url" content="https://onepicktools.com/roulette/">
+<meta property="og:image" content="https://onepicktools.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="픽툴즈 — 원판 룰렛 돌리기">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "비율(가중치)은 어떻게 계산되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "각 항목의 당첨 확률은 그 항목의 비율을 전체 비율의 합으로 나눈 값입니다. 비율 2인 항목은 비율 1인 항목보다 두 배 자주 나오고, 원판의 칸 크기도 그만큼 넓게 그려집니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "결과는 정말 무작위인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. 당첨 항목은 브라우저의 암호학적 난수(crypto.getRandomValues)로 정해지며, 원판은 그 칸 안의 임의 지점에 멈춥니다. 버튼을 누르는 타이밍이나 연타로 결과를 바꿀 수 없습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "항목은 몇 개까지 넣을 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "최대 30개까지 넣을 수 있습니다. 항목이 많거나 비율이 아주 작아 칸이 좁아지면 글자는 생략되지만 확률 계산에는 그대로 포함됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "‘당첨 항목 제외’는 무엇인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "켜 두면 당첨된 항목이 목록에서 자동으로 빠져 다음 회전에서 다시 나오지 않습니다. 발표 순서 정하기나 벌칙 돌리기처럼 중복 없이 하나씩 뽑을 때 쓰세요. 항목이 2개만 남으면 더 이상 빠지지 않습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "효과음이 나지 않아요.",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "‘효과음’ 체크가 켜져 있는지, 휴대폰이 무음 모드가 아닌지 확인하세요. 아이폰은 무음 스위치가 켜져 있으면 웹 효과음이 나지 않을 수 있습니다. 조용한 곳에서는 체크를 꺼 두면 됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "결과 기록은 언제 지워지나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "직접 ‘기록 지우기’를 누르거나 브라우저 데이터를 삭제하기 전까지 최근 30회 결과가 이 기기에 남습니다. 다른 사람과 공유할 때는 ‘결과 복사’로 최근 결과와 링크를 함께 보낼 수 있어요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "랜덤 뽑기 페이지의 돌림판과 무엇이 다른가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "랜덤 뽑기의 돌림판은 모든 항목이 같은 확률로 나오는 간단한 버전입니다. 원판 룰렛은 항목별 비율, 확률 표시, 결과 히스토리, 효과음, 당첨 항목 제외처럼 이벤트·게임 진행에 필요한 기능을 더한 전용 도구입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "만든 룰렛을 친구에게 보낼 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. ‘링크 공유’를 누르면 항목과 비율이 담긴 주소가 복사됩니다. 받은 사람이 링크를 열면 같은 원판이 그대로 나타납니다. 히스토리는 링크에 포함되지 않습니다."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "원판 룰렛 돌리기",
+  "url": "https://onepicktools.com/roulette/",
+  "applicationCategory": "GameApplication",
+  "operatingSystem": "Web",
+  "inLanguage": [
+    "ko",
+    "en"
+  ],
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  }
+}
+</script>
+<!-- Google AdSense: 사이트 소유권 확인 및 광고 스크립트 -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8776075848913276" crossorigin="anonymous"></script>
+</head>
+<body data-title-key="rl.meta.title" data-desc-key="rl.meta.desc" data-tool="roulette">
+<a class="skip" href="#main" data-i18n="skip.link">본문으로 건너뛰기</a>
+
+<header class="site-header">
+  <div class="container inner">
+    <a class="brand" href="../" data-i18n-aria="brand.home" aria-label="픽툴즈 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff"/><rect x="13.4" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="3" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="13.4" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".45"/></svg>
+      </span>
+      <span class="brand-text"><span data-i18n="brand.name">픽툴즈</span></span>
+    </a>
+    <nav class="site-nav" aria-label="메인 메뉴">
+      <a href="../" data-i18n="nav.tools">도구</a>
+      <a href="../about.html" data-i18n="nav.about">소개</a>
+      <a href="../privacy.html" data-i18n="nav.privacy">개인정보처리방침</a>
+    </nav>
+    <div class="header-right">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang-btn="ko" class="active" aria-pressed="true">KO</button>
+        <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="tool-page">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="breadcrumb">
+      <a href="../" data-i18n="nav.home">홈</a><span class="sep">/</span>
+      <span data-i18n="rl.h1">원판 룰렛 돌리기</span>
+    </nav>
+
+    <div class="tool-head">
+      <h1>
+        <span class="t-icon" style="background:#fff0f3;color:#db2777" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 5v8l5.7 5.7M12 13l-7.7 2"/><path d="M10 2h4l-2 3z" fill="currentColor"/></svg>
+        </span>
+        <span data-i18n="rl.h1">원판 룰렛 돌리기</span>
+      </h1>
+      <p class="lead" data-i18n="rl.lead">항목과 비율을 입력하고 원판을 돌리세요. 비율이 큰 항목일수록 칸이 넓어지고 당첨 확률도 그만큼 높아집니다. 결과는 기록으로 남고, 링크 하나로 같은 룰렛을 친구에게 보낼 수 있어요.</p>
+      <div class="badges">
+        <span class="badge ok" data-i18n="rl.badge1">비율(가중치) 설정</span>
+        <span class="badge" data-i18n="rl.badge2">결과 히스토리</span>
+        <span class="badge" data-i18n="rl.badge3">효과음 토글</span>
+        <span class="badge" data-i18n="rl.badge4">링크 공유</span>
+      </div>
+    </div>
+
+    <section class="app-card" aria-label="원판 룰렛 도구">
+      <div class="roulette-layout">
+        <div>
+          <div class="wheel-box">
+            <span class="wheel-pointer" aria-hidden="true"></span>
+            <canvas id="rlCanvas" width="640" height="640" role="button" tabindex="0" data-i18n-aria="rl.canvas.aria" aria-label="원판 룰렛 (누르면 회전)"></canvas>
+          </div>
+          <div class="spin-result" id="rlResult" aria-live="polite" data-i18n="rl.idle">돌리기를 누르거나 원판을 탭하세요</div>
+          <button type="button" class="btn btn-primary btn-block" id="rlSpin" data-i18n="rl.spin">돌리기</button>
+          <div class="rl-opts">
+            <label class="check-row"><input type="checkbox" id="rlSound" checked> <span data-i18n="rl.opt.sound">효과음</span></label>
+            <label class="check-row"><input type="checkbox" id="rlRemove"> <span data-i18n="rl.opt.remove">당첨 항목 제외하고 계속</span></label>
+          </div>
+        </div>
+        <div>
+          <div class="pb-field-head" style="margin-bottom:8px">
+            <span class="field-label"><span data-i18n="rl.items.title">항목과 비율</span> <span class="hint" id="rlCount"></span></span>
+            <button type="button" class="pb-clear" id="rlReset" data-i18n="rl.reset">비율 1로 맞추기</button>
+          </div>
+          <div class="rl-head" aria-hidden="true"><span></span><span data-i18n="rl.col.item">항목</span><span data-i18n="rl.col.weight">비율</span><span></span></div>
+          <div class="rl-rows" id="rlRows"></div>
+          <button type="button" class="btn btn-sm btn-soft" id="rlAdd" style="margin-top:8px" data-i18n="rl.add">+ 항목 추가</button>
+          <p class="rl-stats" id="rlStats"></p>
+          <div class="preset-row" style="margin-top:12px">
+            <span class="field-label" data-i18n="rl.preset.label">프리셋</span>
+            <button type="button" class="chip" data-rpreset="lunch" data-i18n="rl.preset.lunch">점심 메뉴</button>
+            <button type="button" class="chip" data-rpreset="yesno" data-i18n="rl.preset.yesno">예 / 아니오</button>
+            <button type="button" class="chip" data-rpreset="penalty" data-i18n="rl.preset.penalty">벌칙</button>
+            <button type="button" class="chip" data-rpreset="prize" data-i18n="rl.preset.prize">경품 추첨</button>
+            <button type="button" class="chip" data-rpreset="num" data-i18n="rl.preset.num">숫자 1~10</button>
+          </div>
+        </div>
+      </div>
+      <div style="margin-top:18px;border-top:1px solid var(--line);padding-top:14px">
+        <div class="pb-field-head">
+          <h2 class="field-label" style="margin:0" data-i18n="rl.hist.title">결과 히스토리</h2>
+          <button type="button" class="pb-clear" id="rlHistClear" data-i18n="rl.hist.clear">기록 지우기</button>
+        </div>
+        <div class="rl-history" id="rlHistory" aria-live="polite"></div>
+        <p class="note" id="rlHistEmpty" data-i18n="rl.hist.empty">아직 결과가 없어요. 원판을 돌려 보세요.</p>
+        <p class="rl-stats" id="rlHistStats"></p>
+      </div>
+    </section>
+
+    <section class="prose">
+      <h2 data-i18n="rl.use.title">이런 때 써요</h2>
+      <div class="use-cases">
+        <div class="use-case">
+          <span class="uc-emoji" aria-hidden="true">🍱</span>
+          <h3 data-i18n="rl.use1.title">점심·저녁 메뉴 정하기</h3>
+          <p data-i18n="rl.use1.desc">어제 먹은 메뉴는 비율을 1로, 다들 당기는 메뉴는 3으로. 취향을 반영하면서도 마지막 결정은 운에 맡길 수 있어요.</p>
+        </div>
+        <div class="use-case">
+          <span class="uc-emoji" aria-hidden="true">🎁</span>
+          <h3 data-i18n="rl.use2.title">경품·이벤트 추첨</h3>
+          <p data-i18n="rl.use2.desc">1등 1칸, 2등 3칸, 꽝 10칸처럼 실제 경품 수량에 맞춰 비율을 넣으면 현장 이벤트용 룰렛이 바로 만들어집니다.</p>
+        </div>
+        <div class="use-case">
+          <span class="uc-emoji" aria-hidden="true">🎲</span>
+          <h3 data-i18n="rl.use3.title">벌칙·게임 진행</h3>
+          <p data-i18n="rl.use3.desc">‘당첨 항목 제외’를 켜면 한 번 나온 벌칙은 다음 회전에서 빠집니다. 모임 게임에서 같은 벌칙이 반복되지 않아요.</p>
+        </div>
+      </div>
+
+      <h2 data-i18n="rl.how.title">사용 방법</h2>
+      <ol>
+        <li data-i18n="rl.how.li1">오른쪽(모바일에서는 아래) 목록에 항목 이름을 입력합니다. ‘항목 추가’로 최대 30개까지 늘릴 수 있어요.</li>
+        <li data-i18n="rl.how.li2">각 항목의 비율(1~100)을 정합니다. 모두 1이면 똑같은 확률, 3을 넣은 항목은 1인 항목보다 세 배 잘 나옵니다.</li>
+        <li data-i18n="rl.how.li3">‘돌리기’ 버튼이나 원판을 누르면 회전이 시작되고, 4~5초 뒤 위쪽 화살표가 가리키는 칸이 당첨입니다.</li>
+        <li data-i18n="rl.how.li4">결과는 아래 히스토리에 쌓입니다. 아래쪽 ‘결과 복사’ 또는 ‘링크 공유’로 단톡방에 바로 보낼 수 있어요.</li>
+      </ol>
+
+      <h2 data-i18n="rl.guide.title">상황별 활용 팁</h2>
+      <p class="lead-p" data-i18n="rl.guide.lead">원판 룰렛은 ‘공정하게 보이는 것’이 가장 중요합니다. 모두가 같은 화면을 보고, 비율을 미리 합의하고, 결과를 기록으로 남기면 뒷말이 사라집니다.</p>
+      <h3 data-i18n="rl.guide1.h">회식·모임 메뉴 — 비율로 취향 반영하기</h3>
+      <p data-i18n="rl.guide1.p">먼저 후보를 모두 1로 넣고, 원하는 사람이 많은 메뉴만 2~3으로 올려 보세요. 칸 너비가 곧 확률이라 누구나 한눈에 납득할 수 있습니다. 정하기 전에 화면을 단톡방에 공유하면 “그 메뉴는 왜 칸이 커?” 같은 질문도 미리 해결돼요.</p>
+      <h3 data-i18n="rl.guide2.h">매장·학교 이벤트 — 경품 수량에 맞춘 비율</h3>
+      <p data-i18n="rl.guide2.p">경품이 1등 1개, 2등 5개, 3등 20개라면 비율을 1·5·20으로, 꽝을 넣고 싶다면 꽝의 비율을 따로 정하면 됩니다. ‘결과 히스토리’에 지금까지 나온 결과가 회차 번호와 함께 남으니, 남은 경품 수를 확인하면서 진행하기 좋습니다. 큰 화면에 띄울 때는 PC 브라우저를 전체 화면(F11)으로 쓰세요.</p>
+      <h3 data-i18n="rl.guide3.h">수업·회의 — 발표 순서와 당번 정하기</h3>
+      <p data-i18n="rl.guide3.p">참가자 이름을 넣고 ‘당첨 항목 제외’를 켜면, 돌릴 때마다 뽑힌 사람이 빠지면서 자연스럽게 발표 순서가 만들어집니다. 히스토리를 위에서부터 읽으면 그대로 순서표가 돼요. 청소 당번처럼 매주 돌리는 경우에는 지난주 당번의 비율만 낮춰 두면 연속 당첨을 줄일 수 있습니다.</p>
+      <h3 data-i18n="rl.guide4.h">공유 링크로 같은 룰렛을 다시 쓰기</h3>
+      <p data-i18n="rl.guide4.p">‘링크 공유’를 누르면 항목과 비율이 주소에 담깁니다. 받은 사람은 같은 원판을 그대로 열 수 있고, 내 기기에서는 입력값이 자동 저장되어 다음에 들어와도 그대로 남아 있어요. 자주 쓰는 룰렛은 주소를 즐겨찾기 해 두거나 상단의 ⭐ 버튼으로 홈 화면에 고정해 두세요.</p>
+
+      <h2 data-i18n="rl.principle.title">당첨 확률과 공정성</h2>
+      <p data-i18n="rl.principle.p1">각 항목의 당첨 확률은 ‘내 비율 ÷ 전체 비율의 합’입니다. 예를 들어 짜장면 3, 짬뽕 1, 볶음밥 1이면 짜장면은 3/5 = 60%, 나머지는 각각 20%입니다. 목록 아래에 항목별 확률이 실시간으로 표시되고, 원판의 칸 크기도 같은 비율로 그려집니다.</p>
+      <p data-i18n="rl.principle.p2">당첨 항목은 회전이 시작되는 순간 브라우저의 암호학적 난수 생성기(crypto.getRandomValues)로 먼저 정해지고, 원판은 그 칸 안의 무작위 지점에 멈추도록 감속합니다. 화면에서 멈추는 위치와 실제 결과가 항상 일치하며, 버튼을 누르는 타이밍이나 연타로 결과를 조작할 수 없습니다.</p>
+      <p data-i18n="rl.principle.p3">입력한 항목, 비율, 히스토리는 이 기기의 브라우저(localStorage)에만 저장되며 서버로 전송되지 않습니다. 효과음은 Web Audio로 브라우저에서 직접 만들어 재생하므로 소리 파일을 내려받지 않습니다.</p>
+
+      <h2 data-i18n="rl.faq.title">자주 묻는 질문</h2>
+      <div class="faq">
+        <details>
+          <summary data-i18n="rl.faq.q1">비율(가중치)은 어떻게 계산되나요?</summary>
+          <div class="faq-body"><p data-i18n="rl.faq.a1">각 항목의 당첨 확률은 그 항목의 비율을 전체 비율의 합으로 나눈 값입니다. 비율 2인 항목은 비율 1인 항목보다 두 배 자주 나오고, 원판의 칸 크기도 그만큼 넓게 그려집니다.</p></div>
+        </details>
+        <details>
+          <summary data-i18n="rl.faq.q2">결과는 정말 무작위인가요?</summary>
+          <div class="faq-body"><p data-i18n="rl.faq.a2">네. 당첨 항목은 브라우저의 암호학적 난수(crypto.getRandomValues)로 정해지며, 원판은 그 칸 안의 임의 지점에 멈춥니다. 버튼을 누르는 타이밍이나 연타로 결과를 바꿀 수 없습니다.</p></div>
+        </details>
+        <details>
+          <summary data-i18n="rl.faq.q3">항목은 몇 개까지 넣을 수 있나요?</summary>
+          <div class="faq-body"><p data-i18n="rl.faq.a3">최대 30개까지 넣을 수 있습니다. 항목이 많거나 비율이 아주 작아 칸이 좁아지면 글자는 생략되지만 확률 계산에는 그대로 포함됩니다.</p></div>
+        </details>
+        <details>
+          <summary data-i18n="rl.faq.q4">‘당첨 항목 제외’는 무엇인가요?</summary>
+          <div class="faq-body"><p data-i18n="rl.faq.a4">켜 두면 당첨된 항목이 목록에서 자동으로 빠져 다음 회전에서 다시 나오지 않습니다. 발표 순서 정하기나 벌칙 돌리기처럼 중복 없이 하나씩 뽑을 때 쓰세요. 항목이 2개만 남으면 더 이상 빠지지 않습니다.</p></div>
+        </details>
+        <details>
+          <summary data-i18n="rl.faq.q5">효과음이 나지 않아요.</summary>
+          <div class="faq-body"><p data-i18n="rl.faq.a5">‘효과음’ 체크가 켜져 있는지, 휴대폰이 무음 모드가 아닌지 확인하세요. 아이폰은 무음 스위치가 켜져 있으면 웹 효과음이 나지 않을 수 있습니다. 조용한 곳에서는 체크를 꺼 두면 됩니다.</p></div>
+        </details>
+        <details>
+          <summary data-i18n="rl.faq.q6">결과 기록은 언제 지워지나요?</summary>
+          <div class="faq-body"><p data-i18n="rl.faq.a6">직접 ‘기록 지우기’를 누르거나 브라우저 데이터를 삭제하기 전까지 최근 30회 결과가 이 기기에 남습니다. 다른 사람과 공유할 때는 ‘결과 복사’로 최근 결과와 링크를 함께 보낼 수 있어요.</p></div>
+        </details>
+        <details>
+          <summary data-i18n="rl.faq.q7">랜덤 뽑기 페이지의 돌림판과 무엇이 다른가요?</summary>
+          <div class="faq-body"><p data-i18n="rl.faq.a7">랜덤 뽑기의 돌림판은 모든 항목이 같은 확률로 나오는 간단한 버전입니다. 원판 룰렛은 항목별 비율, 확률 표시, 결과 히스토리, 효과음, 당첨 항목 제외처럼 이벤트·게임 진행에 필요한 기능을 더한 전용 도구입니다.</p></div>
+        </details>
+        <details>
+          <summary data-i18n="rl.faq.q8">만든 룰렛을 친구에게 보낼 수 있나요?</summary>
+          <div class="faq-body"><p data-i18n="rl.faq.a8">네. ‘링크 공유’를 누르면 항목과 비율이 담긴 주소가 복사됩니다. 받은 사람이 링크를 열면 같은 원판이 그대로 나타납니다. 히스토리는 링크에 포함되지 않습니다.</p></div>
+        </details>
+      </div>
+    </section>
+
+<!-- related:start -->
+    <section class="related" aria-labelledby="relTitle">
+      <h2 id="relTitle" data-i18n="rel.title">함께 쓰면 좋은 도구</h2>
+      <p data-i18n="rel.sub">이 도구를 쓴 사람들이 함께 많이 여는 도구예요</p>
+      <div class="rel-grid">
+      <a class="rel-card" href="../random/" data-tool="random">
+        <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v9l6.4 6.4"/><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/></svg></span>
+        <div>
+          <h3 data-i18n="home.card.random.name">랜덤 뽑기 · 룰렛</h3>
+          <p data-i18n="home.card.random.desc">돌림판, 제비뽑기, 팀 나누기를 한 화면에서</p>
+          <span class="rel-why" data-i18n="rel.roulette.random">번호 뽑기·제비뽑기가 필요할 때</span>
+        </div>
+      </a>
+      <a class="rel-card" href="../pinball/" data-tool="pinball">
+        <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="8.6" cy="8.4" r="1.05" fill="currentColor" stroke="none"/><circle cx="15.2" cy="9.2" r="1.05" fill="currentColor" stroke="none"/><circle cx="9" cy="14.6" r="1.05" fill="currentColor" stroke="none"/><circle cx="14.8" cy="15" r="2.1" fill="currentColor" stroke="none"/></svg></span>
+        <div>
+          <h3 data-i18n="home.card.pinball.name">핀볼 추첨 · 마블 룰렛</h3>
+          <p data-i18n="home.card.pinball.desc">30~45초 롱코스, 구슬이 물리 엔진으로 튕기며 1등과 꼴등을 가립니다</p>
+          <span class="rel-why" data-i18n="rel.roulette.pinball">구슬 레이스로 당첨자 가리기</span>
+        </div>
+      </a>
+      <a class="rel-card" href="../team/" data-tool="team">
+        <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="3"/><circle cx="16.5" cy="9" r="2.5"/><path d="M2.5 19c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5M13.6 14.5c.9-.3 1.9-.5 2.9-.5 2.4 0 4.3 1.6 4.9 4.5"/></svg></span>
+        <div>
+          <h3 data-i18n="home.card.team.name">팀 나누기 · 조 짜기</h3>
+          <p data-i18n="home.card.team.desc">실력 밸런스·조장 분산, 카톡용 결과 복사</p>
+          <span class="rel-why" data-i18n="rel.roulette.team">게임 전에 편 가르기</span>
+        </div>
+      </a>
+      </div>
+    </section>
+<!-- related:end -->
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../" data-i18n-aria="brand.home" aria-label="픽툴즈 홈">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff"/><rect x="13.4" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="3" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="13.4" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".45"/></svg>
+          </span>
+          <span class="brand-text"><span data-i18n="brand.name">픽툴즈</span></span>
+        </a>
+        <p data-i18n="footer.desc"></p>
+      </div>
+<!-- footer-tools:start -->
+      <div class="footer-col">
+        <h4 data-i18n="footer.col.draw">추첨·모임</h4>
+        <a href="../pinball/" data-i18n="home.card.pinball.name">핀볼 추첨 · 마블 룰렛</a>
+        <a href="../ladder/" data-i18n="home.card.ladder.name">사다리타기</a>
+        <a href="../roulette/" data-i18n="home.card.roulette.name">원판 룰렛 돌리기</a>
+        <a href="../team/" data-i18n="home.card.team.name">팀 나누기 · 조 짜기</a>
+        <a href="../random/" data-i18n="home.card.random.name">랜덤 뽑기 · 룰렛</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.col.life">시간·계산·유틸</h4>
+        <a href="../timer/" data-i18n="home.card.timer.name">타이머 · 뽀모도로</a>
+        <a href="../dday/" data-i18n="home.card.dday.name">D-Day · 날짜 계산기</a>
+        <a href="../calc/" data-i18n="home.card.calc.name">생활 계산기</a>
+        <a href="../percent/" data-i18n="home.card.percent.name">퍼센트 · 할인율 계산기</a>
+        <a href="../charcount/" data-i18n="home.card.cc.name">글자수 세기</a>
+        <a href="../qr/" data-i18n="home.card.qr.name">QR 코드 생성기</a>
+      </div>
+<!-- footer-tools:end -->
+      <div class="footer-col">
+        <h4 data-i18n="footer.col.site">사이트</h4>
+        <a href="../about.html" data-i18n="footer.about">사이트 소개</a>
+        <a href="../privacy.html" data-i18n="footer.privacy">개인정보처리방침</a>
+        <a href="mailto:dla208563@gmail.com" data-i18n="footer.contact">문의하기</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="footer.copyright"></span>
+      <span data-i18n="footer.note"></span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/i18n.js"></script>
+<script src="../assets/js/common.js"></script>
+<script src="../assets/js/roulette.js"></script>
+<script src="../assets/js/hub.js"></script>
+</body>
+</html>

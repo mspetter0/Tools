@@ -97,7 +97,7 @@
 <!-- Google AdSense: 사이트 소유권 확인 및 광고 스크립트 -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8776075848913276" crossorigin="anonymous"></script>
 </head>
-<body data-title-key="ladder.meta.title" data-desc-key="ladder.meta.desc">
+<body data-tool="ladder" data-title-key="ladder.meta.title" data-desc-key="ladder.meta.desc">
 <a class="skip" href="#main" data-i18n="skip.link">본문으로 건너뛰기</a>
 
 <header class="site-header">
@@ -286,6 +286,38 @@
         </details>
       </div>
     </section>
+<!-- related:start -->
+    <section class="related" aria-labelledby="relTitle">
+      <h2 id="relTitle" data-i18n="rel.title">함께 쓰면 좋은 도구</h2>
+      <p data-i18n="rel.sub">이 도구를 쓴 사람들이 함께 많이 여는 도구예요</p>
+      <div class="rel-grid">
+      <a class="rel-card" href="../pinball/" data-tool="pinball">
+        <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="8.6" cy="8.4" r="1.05" fill="currentColor" stroke="none"/><circle cx="15.2" cy="9.2" r="1.05" fill="currentColor" stroke="none"/><circle cx="9" cy="14.6" r="1.05" fill="currentColor" stroke="none"/><circle cx="14.8" cy="15" r="2.1" fill="currentColor" stroke="none"/></svg></span>
+        <div>
+          <h3 data-i18n="home.card.pinball.name">핀볼 추첨 · 마블 룰렛</h3>
+          <p data-i18n="home.card.pinball.desc">30~45초 롱코스, 구슬이 물리 엔진으로 튕기며 1등과 꼴등을 가립니다</p>
+          <span class="rel-why" data-i18n="rel.ladder.pinball">결과를 더 짜릿하게 보여 주고 싶다면</span>
+        </div>
+      </a>
+      <a class="rel-card" href="../team/" data-tool="team">
+        <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="3"/><circle cx="16.5" cy="9" r="2.5"/><path d="M2.5 19c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5M13.6 14.5c.9-.3 1.9-.5 2.9-.5 2.4 0 4.3 1.6 4.9 4.5"/></svg></span>
+        <div>
+          <h3 data-i18n="home.card.team.name">팀 나누기 · 조 짜기</h3>
+          <p data-i18n="home.card.team.desc">실력 밸런스·조장 분산, 카톡용 결과 복사</p>
+          <span class="rel-why" data-i18n="rel.ladder.team">여러 명을 조로 나눌 때</span>
+        </div>
+      </a>
+      <a class="rel-card" href="../roulette/" data-tool="roulette">
+        <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 5v8l5.7 5.7M12 13l-7.7 2"/><path d="M10 2h4l-2 3z" fill="currentColor"/></svg></span>
+        <div>
+          <h3 data-i18n="home.card.roulette.name">원판 룰렛 돌리기</h3>
+          <p data-i18n="home.card.roulette.desc">항목별 비율 설정, 결과 히스토리, 효과음까지</p>
+          <span class="rel-why" data-i18n="rel.ladder.roulette">벌칙·메뉴를 비율로 정할 때</span>
+        </div>
+      </a>
+      </div>
+    </section>
+<!-- related:end -->
   </div>
 </main>
 
@@ -301,15 +333,25 @@
         </a>
         <p data-i18n="footer.desc"></p>
       </div>
+<!-- footer-tools:start -->
       <div class="footer-col">
-        <h4 data-i18n="footer.col.tools">도구</h4>
+        <h4 data-i18n="footer.col.draw">추첨·모임</h4>
         <a href="../pinball/" data-i18n="home.card.pinball.name">핀볼 추첨 · 마블 룰렛</a>
         <a href="../ladder/" data-i18n="home.card.ladder.name">사다리타기</a>
+        <a href="../roulette/" data-i18n="home.card.roulette.name">원판 룰렛 돌리기</a>
+        <a href="../team/" data-i18n="home.card.team.name">팀 나누기 · 조 짜기</a>
         <a href="../random/" data-i18n="home.card.random.name">랜덤 뽑기 · 룰렛</a>
-        <a href="../timer/" data-i18n="home.card.timer.name">타이머 · 뽀모도로</a>
-        <a href="../calc/" data-i18n="home.card.calc.name">생활 계산기</a>
-        <a href="../charcount/" data-i18n="home.card.cc.name">글자수 세기</a>
       </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.col.life">시간·계산·유틸</h4>
+        <a href="../timer/" data-i18n="home.card.timer.name">타이머 · 뽀모도로</a>
+        <a href="../dday/" data-i18n="home.card.dday.name">D-Day · 날짜 계산기</a>
+        <a href="../calc/" data-i18n="home.card.calc.name">생활 계산기</a>
+        <a href="../percent/" data-i18n="home.card.percent.name">퍼센트 · 할인율 계산기</a>
+        <a href="../charcount/" data-i18n="home.card.cc.name">글자수 세기</a>
+        <a href="../qr/" data-i18n="home.card.qr.name">QR 코드 생성기</a>
+      </div>
+<!-- footer-tools:end -->
       <div class="footer-col">
         <h4 data-i18n="footer.col.site">사이트</h4>
         <a href="../about.html" data-i18n="footer.about">사이트 소개</a>
@@ -327,5 +369,6 @@
 <script src="../assets/js/i18n.js"></script>
 <script src="../assets/js/common.js"></script>
 <script src="../assets/js/ladder.js"></script>
+<script src="../assets/js/hub.js"></script>
 </body>
 </html>

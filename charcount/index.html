@@ -97,7 +97,7 @@
 <!-- Google AdSense: 사이트 소유권 확인 및 광고 스크립트 -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8776075848913276" crossorigin="anonymous"></script>
 </head>
-<body data-title-key="cc.meta.title" data-desc-key="cc.meta.desc">
+<body data-tool="charcount" data-title-key="cc.meta.title" data-desc-key="cc.meta.desc">
 <a class="skip" href="#main" data-i18n="skip.link">본문으로 건너뛰기</a>
 
 <header class="site-header">
@@ -294,6 +294,38 @@
         </details>
       </div>
     </section>
+<!-- related:start -->
+    <section class="related" aria-labelledby="relTitle">
+      <h2 id="relTitle" data-i18n="rel.title">함께 쓰면 좋은 도구</h2>
+      <p data-i18n="rel.sub">이 도구를 쓴 사람들이 함께 많이 여는 도구예요</p>
+      <div class="rel-grid">
+      <a class="rel-card" href="../qr/" data-tool="qr">
+        <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="6.5" height="6.5" rx="1.2"/><rect x="14" y="3.5" width="6.5" height="6.5" rx="1.2"/><rect x="3.5" y="14" width="6.5" height="6.5" rx="1.2"/><path d="M14 14h2.5v2.5H14zM18 18h2.5v2.5H18zM14 19.5h1.5M19.5 14v1.5"/></svg></span>
+        <div>
+          <h3 data-i18n="home.card.qr.name">QR 코드 생성기</h3>
+          <p data-i18n="home.card.qr.desc">URL·텍스트·와이파이 QR, PNG/SVG 저장</p>
+          <span class="rel-why" data-i18n="rel.charcount.qr">완성한 글 링크를 QR로 공유</span>
+        </div>
+      </a>
+      <a class="rel-card" href="../timer/" data-tool="timer">
+        <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg></span>
+        <div>
+          <h3 data-i18n="home.card.timer.name">타이머 · 뽀모도로</h3>
+          <p data-i18n="home.card.timer.desc">원하는 시간을 골라 바로 시작, 스톱워치까지</p>
+          <span class="rel-why" data-i18n="rel.charcount.timer">발표 리허설 시간 재기</span>
+        </div>
+      </a>
+      <a class="rel-card" href="../calc/" data-tool="calc">
+        <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/></svg></span>
+        <div>
+          <h3 data-i18n="home.card.calc.name">생활 계산기</h3>
+          <p data-i18n="home.card.calc.desc">연봉 실수령액·주휴수당·부가세·평수 변환</p>
+          <span class="rel-why" data-i18n="rel.charcount.calc">지원 회사 연봉 실수령액 확인</span>
+        </div>
+      </a>
+      </div>
+    </section>
+<!-- related:end -->
   </div>
 </main>
 
@@ -309,15 +341,25 @@
         </a>
         <p data-i18n="footer.desc"></p>
       </div>
+<!-- footer-tools:start -->
       <div class="footer-col">
-        <h4 data-i18n="footer.col.tools">도구</h4>
+        <h4 data-i18n="footer.col.draw">추첨·모임</h4>
         <a href="../pinball/" data-i18n="home.card.pinball.name">핀볼 추첨 · 마블 룰렛</a>
         <a href="../ladder/" data-i18n="home.card.ladder.name">사다리타기</a>
+        <a href="../roulette/" data-i18n="home.card.roulette.name">원판 룰렛 돌리기</a>
+        <a href="../team/" data-i18n="home.card.team.name">팀 나누기 · 조 짜기</a>
         <a href="../random/" data-i18n="home.card.random.name">랜덤 뽑기 · 룰렛</a>
-        <a href="../timer/" data-i18n="home.card.timer.name">타이머 · 뽀모도로</a>
-        <a href="../calc/" data-i18n="home.card.calc.name">생활 계산기</a>
-        <a href="../charcount/" data-i18n="home.card.cc.name">글자수 세기</a>
       </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.col.life">시간·계산·유틸</h4>
+        <a href="../timer/" data-i18n="home.card.timer.name">타이머 · 뽀모도로</a>
+        <a href="../dday/" data-i18n="home.card.dday.name">D-Day · 날짜 계산기</a>
+        <a href="../calc/" data-i18n="home.card.calc.name">생활 계산기</a>
+        <a href="../percent/" data-i18n="home.card.percent.name">퍼센트 · 할인율 계산기</a>
+        <a href="../charcount/" data-i18n="home.card.cc.name">글자수 세기</a>
+        <a href="../qr/" data-i18n="home.card.qr.name">QR 코드 생성기</a>
+      </div>
+<!-- footer-tools:end -->
       <div class="footer-col">
         <h4 data-i18n="footer.col.site">사이트</h4>
         <a href="../about.html" data-i18n="footer.about">사이트 소개</a>
@@ -335,5 +377,6 @@
 <script src="../assets/js/i18n.js"></script>
 <script src="../assets/js/common.js"></script>
 <script src="../assets/js/charcount.js"></script>
+<script src="../assets/js/hub.js"></script>
 </body>
 </html>

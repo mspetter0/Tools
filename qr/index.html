@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>QR 코드 생성기 — URL·텍스트·와이파이 QR 무료 만들기, PNG/SVG 저장 | 픽툴즈</title>
+<meta name="description" content="링크, 텍스트, 와이파이 접속 정보를 QR 코드로 즉시 만들고 PNG·SVG로 저장하세요. 색상·여백·오류 복원 수준 설정 지원. 외부 서버 없이 브라우저에서 직접 생성해 입력 내용이 전송되지 않습니다.">
+<meta name="theme-color" content="#1f2937">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://onepicktools.com/qr/">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PickTools">
+<meta property="og:title" content="QR 코드 생성기 — URL·텍스트·와이파이, PNG/SVG 저장">
+<meta property="og:description" content="서버 전송 없이 브라우저에서 바로 만드는 무료 QR 코드. 와이파이 QR, 색상·여백 설정, PNG/SVG 다운로드.">
+<meta property="og:url" content="https://onepicktools.com/qr/">
+<meta property="og:image" content="https://onepicktools.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="픽툴즈 — QR 코드 생성기">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "만든 QR 코드에 유효기간이 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "없습니다. 이 도구는 내용을 그대로 QR에 담는 ‘정적 QR’을 만들기 때문에, 링크된 페이지가 살아 있는 한 영원히 동작합니다. 중간 서버를 거치는 단축 링크나 추적 기능도 없습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "상업적으로 사용해도 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. 만든 QR 코드 이미지는 전단지, 메뉴판, 포장지, 명함 등 어디에나 자유롭게 쓸 수 있습니다. ‘QR 코드’는 덴소 웨이브의 등록 상표입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "입력한 내용이 서버로 전송되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요. QR 코드는 브라우저 안에서 자바스크립트로 직접 만들어지며 외부 API를 호출하지 않습니다. 와이파이 비밀번호는 이 기기에도 저장하지 않습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "PNG와 SVG 중 무엇을 받아야 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "웹페이지, 메신저, 프레젠테이션에는 PNG가 편하고, 인쇄물이나 디자인 작업에는 확대해도 깨지지 않는 SVG가 좋습니다. 일러스트레이터, 피그마, 캔바에서 SVG를 바로 불러올 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "와이파이 QR이 인식되지 않아요.",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네트워크 이름과 비밀번호의 대소문자·띄어쓰기가 공유기 설정과 정확히 같은지, 보안 방식(WPA/WEP/없음)이 맞는지 확인하세요. 숨김 네트워크라면 ‘숨겨진 네트워크’를 체크해야 합니다. 일부 구형 휴대폰은 별도 QR 앱이 필요할 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "QR 코드 가운데에 로고를 넣을 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "이 도구는 로고 합성 기능을 제공하지 않습니다. 디자인 프로그램에서 로고를 올릴 계획이라면 오류 복원 수준을 H로 만들고, 로고가 전체 면적의 20%를 넘지 않게 한 뒤 반드시 실제로 스캔해 확인하세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "한글 텍스트도 넣을 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. 텍스트는 UTF-8로 저장되어 아이폰·안드로이드 기본 카메라에서 한글이 정상적으로 표시됩니다. 다만 한글은 글자당 3바이트라 영문보다 담을 수 있는 글자 수가 적습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "너무 길다는 오류가 나요.",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "QR 코드 한 개에 담을 수 있는 최대 용량을 넘었다는 뜻입니다. 오류 복원 수준을 L로 낮추거나, 긴 글은 구글 문서·노션 같은 페이지에 올린 뒤 그 링크를 QR로 만드세요."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "QR 코드 생성기",
+  "url": "https://onepicktools.com/qr/",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Web",
+  "inLanguage": [
+    "ko",
+    "en"
+  ],
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  }
+}
+</script>
+<!-- Google AdSense: 사이트 소유권 확인 및 광고 스크립트 -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8776075848913276" crossorigin="anonymous"></script>
+</head>
+<body data-title-key="qr.meta.title" data-desc-key="qr.meta.desc" data-tool="qr">
+<a class="skip" href="#main" data-i18n="skip.link">본문으로 건너뛰기</a>
+
+<header class="site-header">
+  <div class="container inner">
+    <a class="brand" href="../" data-i18n-aria="brand.home" aria-label="픽툴즈 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff"/><rect x="13.4" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="3" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="13.4" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".45"/></svg>
+      </span>
+      <span class="brand-text"><span data-i18n="brand.name">픽툴즈</span></span>
+    </a>
+    <nav class="site-nav" aria-label="메인 메뉴">
+      <a href="../" data-i18n="nav.tools">도구</a>
+      <a href="../about.html" data-i18n="nav.about">소개</a>
+      <a href="../privacy.html" data-i18n="nav.privacy">개인정보처리방침</a>
+    </nav>
+    <div class="header-right">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang-btn="ko" class="active" aria-pressed="true">KO</button>
+        <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="tool-page">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="breadcrumb">
+      <a href="../" data-i18n="nav.home">홈</a><span class="sep">/</span>
+      <span data-i18n="qr.h1">QR 코드 생성기</span>
+    </nav>
+
+    <div class="tool-head">
+      <h1>
+        <span class="t-icon" style="background:#eef2f7;color:#1f2937" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="6.5" height="6.5" rx="1.2"/><rect x="14" y="3.5" width="6.5" height="6.5" rx="1.2"/><rect x="3.5" y="14" width="6.5" height="6.5" rx="1.2"/><path d="M14 14h2.5v2.5H14zM18 18h2.5v2.5H18zM14 19.5h1.5M19.5 14v1.5"/></svg>
+        </span>
+        <span data-i18n="qr.h1">QR 코드 생성기</span>
+      </h1>
+      <p class="lead" data-i18n="qr.lead">URL·텍스트·와이파이 정보를 입력하면 QR 코드가 바로 만들어집니다. 모든 처리는 내 브라우저 안에서 이루어지고 외부 API를 쓰지 않으므로, 와이파이 비밀번호 같은 정보도 안심하고 넣을 수 있어요.</p>
+      <div class="badges">
+        <span class="badge ok" data-i18n="qr.badge1">서버 전송 없음</span>
+        <span class="badge" data-i18n="qr.badge2">와이파이 QR</span>
+        <span class="badge" data-i18n="qr.badge3">PNG · SVG</span>
+        <span class="badge" data-i18n="qr.badge4">색상·여백 설정</span>
+      </div>
+    </div>
+
+    <section class="app-card" aria-label="QR 코드 생성 도구">
+      <div class="qr-layout">
+        <div class="row-gap">
+          <div class="segmented" role="group" data-i18n-aria="qr.mode.aria" aria-label="QR 종류">
+            <button type="button" data-qmode="url" class="active" aria-pressed="true" data-i18n="qr.mode.url">URL 링크</button>
+            <button type="button" data-qmode="text" aria-pressed="false" data-i18n="qr.mode.text">텍스트</button>
+            <button type="button" data-qmode="wifi" aria-pressed="false" data-i18n="qr.mode.wifi">와이파이</button>
+          </div>
+
+          <div id="qrPane-url" class="field">
+            <label for="qrUrl" data-i18n="qr.f.url">웹 주소</label>
+            <input id="qrUrl" class="input" type="url" inputmode="url" autocomplete="off" placeholder="https://example.com">
+            <span class="hint" data-i18n="qr.f.url.hint">https://를 빼고 입력해도 자동으로 붙여요.</span>
+          </div>
+          <div id="qrPane-text" class="field" hidden>
+            <label for="qrText" data-i18n="qr.f.text">텍스트 내용</label>
+            <textarea id="qrText" class="input" rows="5" maxlength="1200" data-i18n-ph="qr.f.text.ph" placeholder="QR 코드에 담을 내용을 입력하세요"></textarea>
+          </div>
+          <div id="qrPane-wifi" class="row-gap" hidden>
+            <div class="field">
+              <label for="qrSsid" data-i18n="qr.f.ssid">네트워크 이름 (SSID)</label>
+              <input id="qrSsid" class="input" type="text" maxlength="64" autocomplete="off" placeholder="MyCafe_5G">
+            </div>
+            <div class="field">
+              <div class="pb-field-head"><label for="qrPw" data-i18n="qr.f.pw">비밀번호</label><button type="button" class="pb-clear" id="qrPwToggle" data-i18n="qr.pw.show">보기</button></div>
+              <input id="qrPw" class="input" type="password" maxlength="64" autocomplete="off" data-noshare>
+              <span class="hint" data-i18n="qr.wifi.note">비밀번호는 저장하거나 공유 링크에 넣지 않아요.</span>
+            </div>
+            <div class="inline-fields">
+              <div class="field">
+                <label for="qrSec" data-i18n="qr.f.sec">보안 방식</label>
+                <select id="qrSec" class="select">
+                  <option value="WPA" data-i18n="qr.sec.wpa">WPA/WPA2/WPA3</option>
+                  <option value="WEP" data-i18n="qr.sec.wep">WEP</option>
+                  <option value="nopass" data-i18n="qr.sec.none">없음 (개방형)</option>
+                </select>
+              </div>
+              <label class="check-row" style="align-self:end;min-height:44px"><input type="checkbox" id="qrHidden"> <span data-i18n="qr.f.hidden">숨겨진 네트워크</span></label>
+            </div>
+          </div>
+
+          <div class="pc-block">
+            <h3 data-i18n="qr.opt.title">디자인·출력 옵션</h3>
+            <div class="inline-fields">
+              <div class="field">
+                <label for="qrEc" data-i18n="qr.f.ec">오류 복원</label>
+                <select id="qrEc" class="select">
+                  <option value="L" data-i18n="qr.ec.l">L · 7%</option>
+                  <option value="M" selected data-i18n="qr.ec.m">M · 15% (권장)</option>
+                  <option value="Q" data-i18n="qr.ec.q">Q · 25%</option>
+                  <option value="H" data-i18n="qr.ec.h">H · 30%</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="qrSize" data-i18n="qr.f.size">PNG 크기</label>
+                <select id="qrSize" class="select">
+                  <option value="256">256 px</option>
+                  <option value="512" selected>512 px</option>
+                  <option value="1024">1024 px</option>
+                  <option value="2048">2048 px</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="qrMargin" data-i18n="qr.f.margin">여백 (칸)</label>
+                <input id="qrMargin" class="input num" type="number" min="0" max="10" value="4">
+              </div>
+            </div>
+            <div class="color-row" style="margin-top:10px">
+              <div class="field"><label for="qrFg" data-i18n="qr.f.fg">점 색</label><input id="qrFg" type="color" value="#111827"></div>
+              <div class="field"><label for="qrBg" data-i18n="qr.f.bg">배경 색</label><input id="qrBg" type="color" value="#ffffff"></div>
+              <div class="preset-row">
+                <button type="button" class="chip" data-qcolor="#111827,#ffffff" data-i18n="qr.color.black">기본</button>
+                <button type="button" class="chip" data-qcolor="#1e3a8a,#ffffff" data-i18n="qr.color.navy">네이비</button>
+                <button type="button" class="chip" data-qcolor="#14532d,#f0fdf4" data-i18n="qr.color.green">그린</button>
+                <button type="button" class="chip" data-qcolor="#422006,#fffbeb" data-i18n="qr.color.brown">브라운</button>
+              </div>
+            </div>
+            <p class="warn-note" id="qrContrast" hidden></p>
+            <p class="warn-note" id="qrMarginWarn" hidden data-i18n="qr.warn.margin">⚠ 여백이 2칸보다 좁으면 인식률이 떨어져요. 4칸을 권장합니다.</p>
+          </div>
+        </div>
+
+        <div>
+          <div class="qr-preview"><canvas id="qrCanvas" role="img" data-i18n-aria="qr.preview.aria" aria-label="QR 코드 미리보기"></canvas></div>
+          <p class="qr-meta" id="qrMeta" aria-live="polite"></p>
+          <p class="warn-note" id="qrErr" hidden></p>
+          <div class="qr-actions">
+            <button type="button" class="btn btn-primary" id="qrPng" data-i18n="qr.png">PNG 다운로드</button>
+            <button type="button" class="btn" id="qrSvg" data-i18n="qr.svg">SVG 다운로드</button>
+            <button type="button" class="btn btn-soft" id="qrCopy" data-i18n="qr.copy">내용 복사</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose">
+      <h2 data-i18n="qr.use.title">이런 때 써요</h2>
+      <div class="use-cases">
+        <div class="use-case">
+          <span class="uc-emoji" aria-hidden="true">📶</span>
+          <h3 data-i18n="qr.use1.title">카페·사무실 와이파이 안내</h3>
+          <p data-i18n="qr.use1.desc">네트워크 이름과 비밀번호로 와이파이 QR을 만들어 붙여 두면, 손님은 카메라로 비추기만 해도 바로 접속됩니다.</p>
+        </div>
+        <div class="use-case">
+          <span class="uc-emoji" aria-hidden="true">🧾</span>
+          <h3 data-i18n="qr.use2.title">전단지·메뉴판·명함</h3>
+          <p data-i18n="qr.use2.desc">예약 페이지, 인스타그램, 설문 링크를 QR로 넣으세요. SVG로 받으면 인쇄물에 크게 넣어도 깨지지 않습니다.</p>
+        </div>
+        <div class="use-case">
+          <span class="uc-emoji" aria-hidden="true">🎓</span>
+          <h3 data-i18n="qr.use3.title">수업·발표 자료</h3>
+          <p data-i18n="qr.use3.desc">슬라이드 구석에 자료 링크 QR을 넣어 두면 청중이 긴 주소를 받아 적지 않아도 됩니다.</p>
+        </div>
+      </div>
+
+      <h2 data-i18n="qr.how.title">사용 방법</h2>
+      <ol>
+        <li data-i18n="qr.how.li1">위쪽에서 종류(URL·텍스트·와이파이)를 고릅니다.</li>
+        <li data-i18n="qr.how.li2">내용을 입력하면 오른쪽(모바일에서는 아래) 미리보기에 QR 코드가 바로 나타납니다. 휴대폰 카메라로 비춰 제대로 열리는지 확인해 보세요.</li>
+        <li data-i18n="qr.how.li3">필요하면 오류 복원 수준, 이미지 크기, 여백, 색상을 바꿉니다. 대비가 낮거나 여백이 좁으면 경고가 표시됩니다.</li>
+        <li data-i18n="qr.how.li4">‘PNG 다운로드’ 또는 ‘SVG 다운로드’로 저장하고, 문서·인쇄물에 넣어 사용합니다.</li>
+      </ol>
+
+      <h2 data-i18n="qr.guide.title">잘 읽히는 QR 코드 만드는 법</h2>
+      <p class="lead-p" data-i18n="qr.guide.lead">QR 코드가 인식되지 않는 원인은 대부분 ‘대비 부족, 여백 부족, 너무 작은 인쇄 크기’ 세 가지입니다. 아래 팁만 지키면 어떤 휴대폰에서도 잘 읽힙니다.</p>
+      <h3 data-i18n="qr.guide1.h">인쇄 크기 — 최소 2cm, 멀리서 볼수록 크게</h3>
+      <p data-i18n="qr.guide1.p">명함처럼 가까이서 찍는 QR은 한 변 2cm 이상, 포스터처럼 1~2m 떨어져 찍는 QR은 10cm 이상이 안전합니다. 대략 ‘스캔 거리 ÷ 10’을 최소 크기로 생각하세요. 인쇄물에는 확대해도 깨지지 않는 SVG를 쓰는 것이 좋고, PNG를 쓸 때는 1024px로 받아 두세요.</p>
+      <h3 data-i18n="qr.guide2.h">색상 — 어두운 점, 밝은 배경</h3>
+      <p data-i18n="qr.guide2.p">브랜드 색을 써도 되지만, 점은 배경보다 확실히 어두워야 합니다. 밝은 점에 어두운 배경(반전)은 일부 카메라 앱이 읽지 못합니다. 이 도구는 명암비가 3:1보다 낮거나 색이 반전되면 경고를 보여 줍니다. 파스텔 배경 위에 연한 회색 점처럼 대비가 약한 조합은 피하세요.</p>
+      <h3 data-i18n="qr.guide3.h">여백(콰이어트 존)과 오류 복원 수준</h3>
+      <p data-i18n="qr.guide3.p">QR 둘레의 빈 여백은 표준상 4칸이 권장되며, 2칸보다 좁으면 인식률이 떨어집니다. 오류 복원 수준은 L(7%)·M(15%)·Q(25%)·H(30%)가 있어 높을수록 일부가 가려지거나 더러워져도 읽히지만 점이 촘촘해집니다. 일반 링크는 M, 스티커·야외 부착물처럼 훼손 가능성이 있으면 Q나 H를 고르세요.</p>
+      <h3 data-i18n="qr.guide4.h">와이파이 QR — 이름과 보안 방식을 정확하게</h3>
+      <p data-i18n="qr.guide4.p">네트워크 이름(SSID)은 대소문자와 띄어쓰기까지 공유기 설정과 똑같이 입력해야 합니다. 대부분의 공유기는 WPA/WPA2/WPA3 방식이므로 기본값 그대로 두면 되고, 비밀번호가 없는 개방형 네트워크만 ‘없음’을 고르세요. 아이폰(iOS 11 이상)과 대부분의 안드로이드 기본 카메라가 와이파이 QR을 지원합니다. 비밀번호는 이 기기에도 저장하지 않으며 공유 링크에도 넣지 않습니다.</p>
+
+      <h2 data-i18n="qr.principle.title">QR 코드가 만들어지는 방식</h2>
+      <p data-i18n="qr.principle.p1">입력한 내용은 UTF-8 바이트로 바뀐 뒤 국제 표준(ISO/IEC 18004)에 따라 리드-솔로몬 오류 정정 부호와 함께 점 패턴으로 배치됩니다. 데이터 길이와 오류 복원 수준에 맞춰 가장 작은 버전(1~40)이 자동으로 선택되며, 미리보기 아래에 버전·크기·바이트 수가 표시됩니다.</p>
+      <p data-i18n="qr.principle.p2">생성은 MIT 라이선스의 오픈소스 QR 라이브러리를 사이트에 직접 포함해 브라우저에서 실행합니다. 이미지 생성 API 같은 외부 서버를 호출하지 않기 때문에 인터넷이 잠시 끊겨도 동작하고, 입력한 주소나 비밀번호가 어디에도 전송되지 않습니다.</p>
+      <p data-i18n="qr.principle.p3">한 QR 코드에 담을 수 있는 양은 오류 복원 수준 M 기준으로 영문·숫자 약 2,300자, 한글 약 750자 정도입니다. 내용이 길수록 점이 촘촘해져 작게 인쇄하면 읽기 어려워지므로, 긴 글은 문서 링크로 바꿔 넣는 것을 권장합니다.</p>
+
+      <h2 data-i18n="qr.faq.title">자주 묻는 질문</h2>
+      <div class="faq">
+        <details>
+          <summary data-i18n="qr.faq.q1">만든 QR 코드에 유효기간이 있나요?</summary>
+          <div class="faq-body"><p data-i18n="qr.faq.a1">없습니다. 이 도구는 내용을 그대로 QR에 담는 ‘정적 QR’을 만들기 때문에, 링크된 페이지가 살아 있는 한 영원히 동작합니다. 중간 서버를 거치는 단축 링크나 추적 기능도 없습니다.</p></div>
+        </details>
+        <details>
+          <summary data-i18n="qr.faq.q2">상업적으로 사용해도 되나요?</summary>
+          <div class="faq-body"><p data-i18n="qr.faq.a2">네. 만든 QR 코드 이미지는 전단지, 메뉴판, 포장지, 명함 등 어디에나 자유롭게 쓸 수 있습니다. ‘QR 코드’는 덴소 웨이브의 등록 상표입니다.</p></div>
+        </details>
+        <details>
+          <summary data-i18n="qr.faq.q3">입력한 내용이 서버로 전송되나요?</summary>
+          <div class="faq-body"><p data-i18n="qr.faq.a3">아니요. QR 코드는 브라우저 안에서 자바스크립트로 직접 만들어지며 외부 API를 호출하지 않습니다. 와이파이 비밀번호는 이 기기에도 저장하지 않습니다.</p></div>
+        </details>
+        <details>
+          <summary data-i18n="qr.faq.q4">PNG와 SVG 중 무엇을 받아야 하나요?</summary>
+          <div class="faq-body"><p data-i18n="qr.faq.a4">웹페이지, 메신저, 프레젠테이션에는 PNG가 편하고, 인쇄물이나 디자인 작업에는 확대해도 깨지지 않는 SVG가 좋습니다. 일러스트레이터, 피그마, 캔바에서 SVG를 바로 불러올 수 있습니다.</p></div>
+        </details>
+        <details>
+          <summary data-i18n="qr.faq.q5">와이파이 QR이 인식되지 않아요.</summary>
+          <div class="faq-body"><p data-i18n="qr.faq.a5">네트워크 이름과 비밀번호의 대소문자·띄어쓰기가 공유기 설정과 정확히 같은지, 보안 방식(WPA/WEP/없음)이 맞는지 확인하세요. 숨김 네트워크라면 ‘숨겨진 네트워크’를 체크해야 합니다. 일부 구형 휴대폰은 별도 QR 앱이 필요할 수 있습니다.</p></div>
+        </details>
+        <details>
+          <summary data-i18n="qr.faq.q6">QR 코드 가운데에 로고를 넣을 수 있나요?</summary>
+          <div class="faq-body"><p data-i18n="qr.faq.a6">이 도구는 로고 합성 기능을 제공하지 않습니다. 디자인 프로그램에서 로고를 올릴 계획이라면 오류 복원 수준을 H로 만들고, 로고가 전체 면적의 20%를 넘지 않게 한 뒤 반드시 실제로 스캔해 확인하세요.</p></div>
+        </details>
+        <details>
+          <summary data-i18n="qr.faq.q7">한글 텍스트도 넣을 수 있나요?</summary>
+          <div class="faq-body"><p data-i18n="qr.faq.a7">네. 텍스트는 UTF-8로 저장되어 아이폰·안드로이드 기본 카메라에서 한글이 정상적으로 표시됩니다. 다만 한글은 글자당 3바이트라 영문보다 담을 수 있는 글자 수가 적습니다.</p></div>
+        </details>
+        <details>
+          <summary data-i18n="qr.faq.q8">너무 길다는 오류가 나요.</summary>
+          <div class="faq-body"><p data-i18n="qr.faq.a8">QR 코드 한 개에 담을 수 있는 최대 용량을 넘었다는 뜻입니다. 오류 복원 수준을 L로 낮추거나, 긴 글은 구글 문서·노션 같은 페이지에 올린 뒤 그 링크를 QR로 만드세요.</p></div>
+        </details>
+      </div>
+    </section>
+
+<!-- related:start -->
+    <section class="related" aria-labelledby="relTitle">
+      <h2 id="relTitle" data-i18n="rel.title">함께 쓰면 좋은 도구</h2>
+      <p data-i18n="rel.sub">이 도구를 쓴 사람들이 함께 많이 여는 도구예요</p>
+      <div class="rel-grid">
+      <a class="rel-card" href="../charcount/" data-tool="charcount">
+        <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h10M4 18h7"/><path d="M17 15v5M14.5 17.5h5"/></svg></span>
+        <div>
+          <h3 data-i18n="home.card.cc.name">글자수 세기</h3>
+          <p data-i18n="home.card.cc.desc">공백·바이트·읽는 시간까지 한 번에</p>
+          <span class="rel-why" data-i18n="rel.qr.charcount">QR에 넣을 글 길이 확인</span>
+        </div>
+      </a>
+      <a class="rel-card" href="../percent/" data-tool="percent">
+        <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19 5 5 19"/><circle cx="7" cy="7" r="2.6"/><circle cx="17" cy="17" r="2.6"/></svg></span>
+        <div>
+          <h3 data-i18n="home.card.percent.name">퍼센트 · 할인율 계산기</h3>
+          <p data-i18n="home.card.percent.desc">할인가·증감률·100g당 가성비·부가세 단가</p>
+          <span class="rel-why" data-i18n="rel.qr.percent">전단지 할인가 계산</span>
+        </div>
+      </a>
+      <a class="rel-card" href="../team/" data-tool="team">
+        <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="3"/><circle cx="16.5" cy="9" r="2.5"/><path d="M2.5 19c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5M13.6 14.5c.9-.3 1.9-.5 2.9-.5 2.4 0 4.3 1.6 4.9 4.5"/></svg></span>
+        <div>
+          <h3 data-i18n="home.card.team.name">팀 나누기 · 조 짜기</h3>
+          <p data-i18n="home.card.team.desc">실력 밸런스·조장 분산, 카톡용 결과 복사</p>
+          <span class="rel-why" data-i18n="rel.qr.team">행사 참가자 조 편성</span>
+        </div>
+      </a>
+      </div>
+    </section>
+<!-- related:end -->
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../" data-i18n-aria="brand.home" aria-label="픽툴즈 홈">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff"/><rect x="13.4" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="3" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="13.4" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".45"/></svg>
+          </span>
+          <span class="brand-text"><span data-i18n="brand.name">픽툴즈</span></span>
+        </a>
+        <p data-i18n="footer.desc"></p>
+      </div>
+<!-- footer-tools:start -->
+      <div class="footer-col">
+        <h4 data-i18n="footer.col.draw">추첨·모임</h4>
+        <a href="../pinball/" data-i18n="home.card.pinball.name">핀볼 추첨 · 마블 룰렛</a>
+        <a href="../ladder/" data-i18n="home.card.ladder.name">사다리타기</a>
+        <a href="../roulette/" data-i18n="home.card.roulette.name">원판 룰렛 돌리기</a>
+        <a href="../team/" data-i18n="home.card.team.name">팀 나누기 · 조 짜기</a>
+        <a href="../random/" data-i18n="home.card.random.name">랜덤 뽑기 · 룰렛</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.col.life">시간·계산·유틸</h4>
+        <a href="../timer/" data-i18n="home.card.timer.name">타이머 · 뽀모도로</a>
+        <a href="../dday/" data-i18n="home.card.dday.name">D-Day · 날짜 계산기</a>
+        <a href="../calc/" data-i18n="home.card.calc.name">생활 계산기</a>
+        <a href="../percent/" data-i18n="home.card.percent.name">퍼센트 · 할인율 계산기</a>
+        <a href="../charcount/" data-i18n="home.card.cc.name">글자수 세기</a>
+        <a href="../qr/" data-i18n="home.card.qr.name">QR 코드 생성기</a>
+      </div>
+<!-- footer-tools:end -->
+      <div class="footer-col">
+        <h4 data-i18n="footer.col.site">사이트</h4>
+        <a href="../about.html" data-i18n="footer.about">사이트 소개</a>
+        <a href="../privacy.html" data-i18n="footer.privacy">개인정보처리방침</a>
+        <a href="mailto:dla208563@gmail.com" data-i18n="footer.contact">문의하기</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="footer.copyright"></span>
+      <span data-i18n="footer.note"></span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/i18n.js"></script>
+<script src="../assets/js/common.js"></script>
+<script src="../assets/js/vendor/qrcode.js"></script>
+<script src="../assets/js/qr.js"></script>
+<script src="../assets/js/hub.js"></script>
+</body>
+</html>
