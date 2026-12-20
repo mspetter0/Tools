@@ -136,7 +136,7 @@
         </span>
         <span data-i18n="random.h1">랜덤 뽑기 · 돌림판 룰렛</span>
       </h1>
-      <p class="lead" data-i18n="random.lead"></p>
+      <p class="lead" data-i18n="random.lead">돌림판, 제비뽑기, 팀 나누기 세 가지를 한 화면에서. 항목만 넣으면 바로 돌아갑니다.</p>
       <div class="badges">
         <span class="badge ok" data-i18n="random.badge1">중복 제외</span>
         <span class="badge" data-i18n="random.badge2">감속 회전</span>
@@ -156,7 +156,7 @@
           <div>
             <div class="wheel-box">
               <span class="wheel-pointer" aria-hidden="true"></span>
-              <canvas id="wheelCanvas" width="640" height="640" data-i18n-aria="random.wheel.label" aria-label="돌림판"></canvas>
+              <canvas id="wheelCanvas" width="640" height="640" data-i18n-aria="random.wheel.label" aria-label="돌림판 항목"></canvas>
             </div>
             <div class="spin-result" id="spinResult" data-i18n="random.wheel.resultIdle">버튼을 누르면 돌림판이 돌아갑니다</div>
             <button type="button" class="btn btn-primary btn-block" id="spinBtn" data-i18n="random.wheel.spin">돌리기</button>
@@ -237,84 +237,84 @@
         <div class="use-case">
           <span class="uc-emoji" aria-hidden="true">🍜</span>
           <h3 data-i18n="random.use1.title">점심 메뉴 정하기</h3>
-          <p data-i18n="random.use1.desc"></p>
+          <p data-i18n="random.use1.desc">메뉴 후보를 넣고 한 번 돌리면 고민이 끝납니다.</p>
         </div>
         <div class="use-case">
           <span class="uc-emoji" aria-hidden="true">🎤</span>
           <h3 data-i18n="random.use2.title">벌칙·발표자 추첨</h3>
-          <p data-i18n="random.use2.desc"></p>
+          <p data-i18n="random.use2.desc">회의나 회식에서 순서와 벌칙을 공정하게 정할 때.</p>
         </div>
         <div class="use-case">
           <span class="uc-emoji" aria-hidden="true">🤝</span>
           <h3 data-i18n="random.use3.title">팀 편성</h3>
-          <p data-i18n="random.use3.desc"></p>
+          <p data-i18n="random.use3.desc">이름을 붙여넣으면 인원이 고르게 나뉩니다.</p>
         </div>
       </div>
 
       <h2 data-i18n="random.guide.title">상황별 활용 가이드</h2>
-      <p class="lead-p" data-i18n="random.guide.lead"></p>
+      <p class="lead-p" data-i18n="random.guide.lead">돌림판·제비뽑기·팀 나누기 세 가지 탭을 언제 어떻게 쓰는지 예시로 정리했습니다.</p>
       <h3 data-i18n="random.guide1.h">점심 메뉴와 회식 장소 정하기</h3>
-      <p data-i18n="random.guide1.p"></p>
+      <p data-i18n="random.guide1.p">돌림판 항목 칸에 후보를 한 줄에 하나씩 넣고 ‘점심 메뉴’ 프리셋으로 시작해 보세요. 8개 메뉴가 기본으로 들어 있고, 마음에 드는 메뉴만 남기거나 새로 추가하면 됩니다. 항목이 2~20개일 때 돌림판이 동작하고, ‘돌리기’를 누르면 약 4초 동안 감속하며 한 항목에 멈춥니다. 같은 항목을 두 줄로 넣으면 그 항목의 칸이 두 개가 되어 당첨 확률이 높아집니다.</p>
       <h3 data-i18n="random.guide2.h">벌칙·발표자·순서 뽑기</h3>
-      <p data-i18n="random.guide2.p"></p>
+      <p data-i18n="random.guide2.p">회식 벌칙은 ‘벌칙’ 프리셋, 발표자는 ‘발표자 뽑기’ 프리셋을 누르면 예시 항목이 바로 들어갑니다. 여러 명의 이름 중 한 명을 뽑거나 조별 발표 순서를 정할 때는 돌림판에 이름을 넣어 한 번씩 돌리는 방법이 직관적입니다. 같은 사람을 연달아 뽑지 않아야 한다면 제비뽑기나 사다리타기를 쓰는 편이 낫습니다.</p>
       <h3 data-i18n="random.guide3.h">로또 번호·연속 번호 뽑기</h3>
-      <p data-i18n="random.guide3.p"></p>
+      <p data-i18n="random.guide3.p">제비뽑기 탭은 기본값이 1~45, 6개, ‘중복 제외’ 켜짐이라 6/45 로또 번호를 뽑는 방식과 같습니다. ‘뽑기’를 누를 때마다 6개가 오름차순으로 기록에 쌓이고, 이미 나온 번호는 다음 번에 다시 나오지 않습니다. 범위의 번호를 모두 뽑으면 기록을 지우라는 안내가 나옵니다. ‘기록 지우기’를 누르면 기록이 비워지고 처음부터 다시 뽑습니다.</p>
       <h3 data-i18n="random.guide4.h">팀 나누기와 조 편성</h3>
-      <p data-i18n="random.guide4.p"></p>
+      <p data-i18n="random.guide4.p">팀 나누기 탭에 참가자 이름을 한 줄에 한 명씩 붙여넣고 팀 수(2~6팀)를 고른 뒤 ‘팀 나누기’를 누르세요. 이름을 먼저 무작위로 섞은 다음 1팀, 2팀… 순서로 한 명씩 배정하기 때문에 인원이 최대한 고르게 나뉩니다. 예를 들어 5명을 2팀으로 나누면 3명·2명, 7명을 3팀으로 나누면 3명·2명·2명이 됩니다. 결과는 ‘결과 복사’로 단체 채팅방에 바로 붙여넣을 수 있습니다.</p>
 
       <h2 data-i18n="random.how.title">사용 방법</h2>
       <ol>
-        <li data-i18n="random.how.li1"></li>
-        <li data-i18n="random.how.li2"></li>
-        <li data-i18n="random.how.li3"></li>
+        <li data-i18n="random.how.li1">돌림판: 항목을 한 줄에 하나씩 넣고 ‘돌리기’를 누릅니다.</li>
+        <li data-i18n="random.how.li2">제비뽑기: 범위와 개수를 정하고 ‘뽑기’. ‘중복 제외’를 켜면 이미 뽑힌 번호는 다시 나오지 않습니다.</li>
+        <li data-i18n="random.how.li3">팀 나누기: 이름을 붙여넣고 팀 수를 고른 뒤 ‘팀 나누기’를 누릅니다.</li>
       </ol>
       <h3 data-i18n="random.tips.title">더 유용하게 쓰는 팁</h3>
       <ul>
-        <li data-i18n="random.tips.li1"></li>
-        <li data-i18n="random.tips.li2"></li>
-        <li data-i18n="random.tips.li3"></li>
-        <li data-i18n="random.tips.li4"></li>
+        <li data-i18n="random.tips.li1">돌림판 항목은 한 줄에 하나씩 넣고, 비어 있는 줄은 자동으로 무시됩니다. 현재 항목 수는 항목 칸 옆에 표시됩니다.</li>
+        <li data-i18n="random.tips.li2">제비뽑기에서 ‘중복 제외’를 끄면 같은 번호가 다시 나올 수 있어, 주사위 굴리기처럼 매번 독립적인 추첨을 할 때 쓸 수 있습니다.</li>
+        <li data-i18n="random.tips.li3">뽑은 번호 기록과 돌림판 항목, 팀 나누기 명단·팀 수는 자동 저장되어 페이지를 다시 열어도 남아 있습니다.</li>
+        <li data-i18n="random.tips.li4">팀 나누기는 누를 때마다 새로 섞입니다. 결과가 한쪽으로 쏠렸다고 느끼면 ‘팀 나누기’를 한 번 더 누르세요.</li>
       </ul>
 
       <h2 data-i18n="random.principle.title">원리와 공정성</h2>
-      <p data-i18n="random.principle.p1"></p>
-      <p data-i18n="random.principle.p2"></p>
-      <p data-i18n="random.principle.p3"></p>
-      <p data-i18n="random.principle.p4"></p>
+      <p data-i18n="random.principle.p1">당첨 항목과 번호는 브라우저의 암호학적 난수 생성기인 crypto.getRandomValues로 뽑습니다. 단순히 나머지 연산을 하는 대신, 나머지가 한쪽에만 몰리지 않도록 범위를 벗어난 난수를 버리고 다시 뽑는 방식(거부 샘플링)을 써서 항목마다 확률이 같도록 맞췄습니다.</p>
+      <p data-i18n="random.principle.p2">돌림판의 회전각은 당첨 항목을 먼저 정한 뒤, 그 칸의 중앙 부근에 포인터가 멈추도록 계산해 감속 애니메이션을 보여 줍니다. 회전 속도와 멈추는 위치는 연출일 뿐 당첨 결과를 바꾸지 않습니다.</p>
+      <p data-i18n="random.principle.p3">제비뽑기는 범위 안의 번호 목록을 만든 뒤 무작위로 하나씩 골라 뽑습니다. ‘중복 제외’를 켜면 이미 뽑은 번호를 목록에서 빼고 고르므로 같은 번호가 두 번 나오지 않습니다. 팀 나누기는 이름 목록을 피셔-예이츠 방식으로 섞은 뒤 팀에 차례로 배정합니다.</p>
+      <p data-i18n="random.principle.p4">모든 추첨은 브라우저 안에서만 계산되며, 입력한 항목과 기록은 서버로 보내지 않고 이 브라우저의 localStorage에만 저장합니다.</p>
 
       <h2 data-i18n="random.faq.title">자주 묻는 질문</h2>
       <div class="faq">
         <details>
-          <summary data-i18n="random.faq.q1"></summary>
-          <div class="faq-body"><p data-i18n="random.faq.a1"></p></div>
+          <summary data-i18n="random.faq.q1">뽑기가 정말 무작위인가요?</summary>
+          <div class="faq-body"><p data-i18n="random.faq.a1">브라우저의 crypto.getRandomValues를 사용합니다. Math.random보다 예측이 어려운 방식입니다.</p></div>
         </details>
         <details>
-          <summary data-i18n="random.faq.q2"></summary>
-          <div class="faq-body"><p data-i18n="random.faq.a2"></p></div>
+          <summary data-i18n="random.faq.q2">중복 없이 뽑을 수 있나요?</summary>
+          <div class="faq-body"><p data-i18n="random.faq.a2">제비뽑기의 ‘중복 제외’를 켜면 이미 뽑은 번호는 다시 나오지 않습니다. 범위 안의 번호를 모두 뽑으면 기록을 지우라는 안내가 나옵니다.</p></div>
         </details>
         <details>
-          <summary data-i18n="random.faq.q3"></summary>
-          <div class="faq-body"><p data-i18n="random.faq.a3"></p></div>
+          <summary data-i18n="random.faq.q3">팀이 고르게 나뉘나요?</summary>
+          <div class="faq-body"><p data-i18n="random.faq.a3">인원이 나누어떨어지지 않으면 앞 팀부터 한 명씩 더 받습니다. 예를 들어 7명을 3팀으로 나누면 3·2·2명이 됩니다.</p></div>
         </details>
         <details>
-          <summary data-i18n="random.faq.q4"></summary>
-          <div class="faq-body"><p data-i18n="random.faq.a4"></p></div>
+          <summary data-i18n="random.faq.q4">결과를 저장할 수 있나요?</summary>
+          <div class="faq-body"><p data-i18n="random.faq.a4">항목과 설정은 자동 저장되고, 결과는 ‘결과 복사’로 클립보드에 복사해 메신저에 붙여넣을 수 있습니다.</p></div>
         </details>
         <details>
-          <summary data-i18n="random.faq.q5"></summary>
-          <div class="faq-body"><p data-i18n="random.faq.a5"></p></div>
+          <summary data-i18n="random.faq.q5">항목은 몇 개까지 넣을 수 있나요?</summary>
+          <div class="faq-body"><p data-i18n="random.faq.a5">돌림판은 2개 이상 20개까지, 팀 나누기 팀 수는 2~6팀까지 고를 수 있습니다. 제비뽑기는 최솟값과 최댓값의 차이가 10만 이하인 범위에서 여러 개를 뽑을 수 있습니다.</p></div>
         </details>
         <details>
-          <summary data-i18n="random.faq.q6"></summary>
-          <div class="faq-body"><p data-i18n="random.faq.a6"></p></div>
+          <summary data-i18n="random.faq.q6">번호 뽑기 범위를 크게 잡아도 되나요?</summary>
+          <div class="faq-body"><p data-i18n="random.faq.a6">최솟값과 최댓값의 차이가 100,000 이하이면 됩니다. 범위가 너무 넓으면 안내 문구가 나오고 뽑지 않습니다. 1~45 같은 일반적인 범위는 문제없이 동작합니다.</p></div>
         </details>
         <details>
-          <summary data-i18n="random.faq.q7"></summary>
-          <div class="faq-body"><p data-i18n="random.faq.a7"></p></div>
+          <summary data-i18n="random.faq.q7">돌림판 결과는 어떻게 복사하나요?</summary>
+          <div class="faq-body"><p data-i18n="random.faq.a7">돌림판이 멈춘 뒤 ‘결과 복사’를 누르면 당첨 항목이 클립보드에 복사됩니다. 팀 나누기는 ‘결과 복사’로 팀별 명단이 한 번에 복사됩니다.</p></div>
         </details>
         <details>
-          <summary data-i18n="random.faq.q8"></summary>
-          <div class="faq-body"><p data-i18n="random.faq.a8"></p></div>
+          <summary data-i18n="random.faq.q8">추첨 기록이 사라지지 않게 하려면?</summary>
+          <div class="faq-body"><p data-i18n="random.faq.a8">뽑은 번호와 설정은 브라우저 localStorage에 자동 저장됩니다. 다만 브라우저 데이터를 지우거나 시크릿 모드 창을 닫으면 기록이 사라질 수 있으니, 필요한 결과는 ‘결과 복사’나 화면 캡처로 남겨 두세요.</p></div>
         </details>
       </div>
     </section>
@@ -363,7 +363,7 @@
           </span>
           <span class="brand-text"><span data-i18n="brand.name">픽툴즈</span></span>
         </a>
-        <p data-i18n="footer.desc"></p>
+        <p data-i18n="footer.desc">설치도 로그인도 없이 바로 쓰는 무료 도구 모음. 입력한 내용은 서버로 전송되지 않고 내 브라우저에만 저장됩니다.</p>
       </div>
 <!-- footer-tools:start -->
       <div class="footer-col">
@@ -392,8 +392,8 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span data-i18n="footer.copyright"></span>
-      <span data-i18n="footer.note"></span>
+      <span data-i18n="footer.copyright">© 2026 PickTools. 개인이 운영하는 무료 도구 사이트입니다.</span>
+      <span data-i18n="footer.note">광고 수익으로 운영됩니다 · 문의 dla208563@gmail.com</span>
     </div>
   </div>
 </footer>

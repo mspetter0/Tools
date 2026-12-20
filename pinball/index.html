@@ -136,9 +136,9 @@
         </span>
         <span data-i18n="pinball.h1">핀볼 추첨</span>
       </h1>
-      <p class="lead" data-i18n="pinball.lead"></p>
+      <p class="lead" data-i18n="pinball.lead">구슬을 떨어뜨려 가장 먼저, 가장 마지막, 또는 N번째로 골인한 사람을 뽑습니다. 7개 구간이 이어지는 초대형 롱코스를 카메라가 줌인해 따라가며, 좌측 미니맵과 우측 순위표로 전체 흐름을 함께 볼 수 있습니다. 회전 날개·슈퍼 범퍼·갈림길·좁은 게이트를 지나며 마지막까지 순위가 뒤집힙니다.</p>
       <div class="badges">
-        <span class="badge ok" data-i18n="pinball.badge1">3가지 맵</span>
+        <span class="badge ok" data-i18n="pinball.badge1">3가지 롱코스</span>
         <span class="badge" data-i18n="pinball.badge2">실제 물리 엔진</span>
         <span class="badge" data-i18n="pinball.badge3">실시간 순위</span>
         <span class="badge" data-i18n="pinball.badge4">링크 공유</span>
@@ -176,15 +176,15 @@
               <input type="number" id="pbNthInput" min="2" max="12" step="1" value="2" inputmode="numeric" aria-label="N">
               <span data-i18n="pinball.nth.suffix">번째 골인</span>
             </div>
-            <p class="pb-hint" id="pbNthHint" data-i18n="pinball.mode.nth.hint" hidden>N번째로 골인한 구슬이 당첨</p>
+            <p class="pb-hint" id="pbNthHint" data-i18n="pinball.mode.nth.hint" hidden>N번째로 골인한 구슬이 당첨 — 발표 순서·자리 정하기</p>
           </div>
 
           <div class="pb-opt">
             <span class="field-label" data-i18n="pinball.map.label">맵</span>
             <div class="segmented" role="group" id="pbMap">
-              <button type="button" data-map="classic" class="active" aria-pressed="true" data-i18n="pinball.map.classic">클래식</button>
-              <button type="button" data-map="wheel" aria-pressed="false" data-i18n="pinball.map.wheel">수레바퀴</button>
-              <button type="button" data-map="zigzag" aria-pressed="false" data-i18n="pinball.map.zigzag">지그재그</button>
+              <button type="button" data-map="classic" class="active" aria-pressed="true" data-i18n="pinball.map.classic">운명의 수레바퀴</button>
+              <button type="button" data-map="wheel" aria-pressed="false" data-i18n="pinball.map.wheel">네온 핀볼 팩토리</button>
+              <button type="button" data-map="zigzag" aria-pressed="false" data-i18n="pinball.map.zigzag">지그재그 협곡</button>
             </div>
           </div>
 
@@ -201,7 +201,7 @@
       <div class="pb-stage">
         <div class="pb-board" id="pbBoard">
           <div class="pb-view" id="pbView">
-            <canvas id="pbCanvas" width="840" height="1280" role="img" data-i18n-aria="pinball.board.aria" aria-label="핀볼 보드"></canvas>
+            <canvas id="pbCanvas" width="840" height="1280" role="img" data-i18n-aria="pinball.board.aria" aria-label="핀볼 보드 — 구슬이 중력과 충돌에 따라 내려갑니다"></canvas>
           </div>
           <canvas class="pb-mini" id="pbMini" width="50" height="464" aria-hidden="true"></canvas>
           <div class="pb-hud" id="pbHud" aria-hidden="true">
@@ -209,7 +209,7 @@
             <ol class="pb-hud-list" id="pbHudList"></ol>
             <div class="pb-hud-more" id="pbHudMore"></div>
           </div>
-          <button type="button" class="pb-mini-toggle" id="pbMiniToggle" aria-pressed="true" aria-label="미니맵" data-i18n-aria="pinball.minimap.toggle">
+          <button type="button" class="pb-mini-toggle" id="pbMiniToggle" aria-pressed="true" aria-label="미니맵 접기/펼치기" data-i18n-aria="pinball.minimap.toggle">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M4 9h16M4 15h16"/></svg>
           </button>
           <div class="pb-winner" id="pbWinner" hidden>
@@ -240,7 +240,7 @@
       <div style="margin-top:18px">
         <h2 class="field-label" data-i18n="pinball.result.title">결과</h2>
         <div class="pair-list" id="pbResult"></div>
-        <p class="note" id="pbResultNote" data-i18n="pinball.result.empty" style="margin-top:10px"></p>
+        <p class="note" id="pbResultNote" data-i18n="pinball.result.empty" style="margin-top:10px">‘핀볼 시작’을 누르면 골인한 순서대로 결과가 쌓입니다. 실시간 순위는 보드 위 순위표와 오른쪽 목록에서 함께 볼 수 있어요.</p>
       </div>
     </section>
 
@@ -250,80 +250,80 @@
         <div class="use-case">
           <span class="uc-emoji" aria-hidden="true">🍱</span>
           <h3 data-i18n="pinball.use1.title">점심·커피 내기</h3>
-          <p data-i18n="pinball.use1.desc"></p>
+          <p data-i18n="pinball.use1.desc">회의가 끝난 뒤 누가 계산할지, 누가 커피를 사올지 정할 때. 구슬이 튕기는 동안 순위가 계속 바뀌어서 보는 재미가 있습니다.</p>
         </div>
         <div class="use-case">
           <span class="uc-emoji" aria-hidden="true">🎲</span>
           <h3 data-i18n="pinball.use2.title">벌칙·당번 뽑기</h3>
-          <p data-i18n="pinball.use2.desc"></p>
+          <p data-i18n="pinball.use2.desc">꼴등 당첨으로 걸린 사람이 벌칙을 맡습니다. 청소 당번, 발표 순서, 자리 정하기에 그대로 씁니다.</p>
         </div>
         <div class="use-case">
           <span class="uc-emoji" aria-hidden="true">⚖️</span>
           <h3 data-i18n="pinball.use3.title">확률을 다르게</h3>
-          <p data-i18n="pinball.use3.desc"></p>
+          <p data-i18n="pinball.use3.desc">이름*3처럼 구슬 개수를 적으면 그 사람의 당첨 확률이 올라갑니다. 한 명만 살짝 유리하게 할 때 씁니다.</p>
         </div>
       </div>
 
       <h2 data-i18n="pinball.guide.title">상황별 활용 가이드</h2>
-      <p class="lead-p" data-i18n="pinball.guide.lead"></p>
+      <p class="lead-p" data-i18n="pinball.guide.lead">긴 코스를 굴러 내려가는 만큼 순위가 계속 바뀝니다. 목적에 맞는 승리 조건과 맵을 골라 보세요.</p>
       <h3 data-i18n="pinball.guide1.h">점심·커피 내기 — 꼴등 당첨</h3>
-      <p data-i18n="pinball.guide1.p"></p>
+      <p data-i18n="pinball.guide1.p">여러 명 중 한 명이 계산할 때는 ‘꼴등 당첨’을 고르세요. 가장 늦게 결승선을 통과한 구슬의 주인이 당첨됩니다. 참가자 이름을 쉼표나 줄바꿈으로 나눠 넣고 ‘핀볼 시작’을 누르면 30~45초 동안 구슬들이 7개 구간을 내려갑니다. 결과가 마음에 들지 않으면 ‘다시 섞기’를 누르세요. 새 보드와 새 시드로 바로 다시 시작합니다.</p>
       <h3 data-i18n="pinball.guide2.h">발표 순서·자리 정하기 — N등 당첨</h3>
-      <p data-i18n="pinball.guide2.p"></p>
+      <p data-i18n="pinball.guide2.p">특정 순번을 뽑을 때는 ‘N등 당첨’을 고르고 등수 칸에 숫자를 넣으세요. N번째로 골인한 구슬의 주인이 당첨됩니다. 한 번에 한 명만 뽑을 때는 1등이나 꼴등 모드가 가장 단순하고, 전체 순서를 정할 때는 1등 모드로 달린 뒤 아래 결과 목록에 쌓인 골인 순서를 그대로 쓰면 됩니다.</p>
       <h3 data-i18n="pinball.guide3.h">확률을 다르게 — 가중치 구슬</h3>
-      <p data-i18n="pinball.guide3.p"></p>
+      <p data-i18n="pinball.guide3.p">이름 뒤에 별표와 숫자를 붙이면 그 사람의 구슬 개수가 늘어납니다. ‘민수*3, 지은*2, 도윤’이라고 쓰면 구슬은 모두 6개가 되고, 민수는 3개, 지은은 2개, 도윤은 1개의 구슬로 달립니다. 한 사람당 구슬은 최대 6개, 전체 구슬은 최대 12개까지 만들 수 있습니다. ‘가중치 예시’ 프리셋으로 바로 확인해 보세요.</p>
       <h3 data-i18n="pinball.guide4.h">맵 고르기 — 세 가지 코스</h3>
-      <p data-i18n="pinball.guide4.p"></p>
+      <p data-i18n="pinball.guide4.p">‘운명의 수레바퀴’는 파친코 핀과 갈림길로 시작해 수레바퀴·지그재그 슬라이드·역전 게이트를 지나는 기본 코스입니다. ‘네온 핀볼 팩토리’는 회전 날개와 회전 차단기, 가속 구역이 많은 코스이고, ‘지그재그 협곡’은 긴 슬라이드와 파친코 핀이 번갈아 나온 뒤 물결 바운서가 이어져 흐름이 자주 바뀝니다. 어느 맵이든 마지막에는 좁은 게이트와 피니시가 기다립니다.</p>
       <h3 data-i18n="pinball.guide5.h">미니맵·화면 함께 보기</h3>
-      <p data-i18n="pinball.guide5.p"></p>
+      <p data-i18n="pinball.guide5.p">보드 왼쪽의 미니맵은 3,766px에 이르는 전체 코스에서 지금 카메라가 어디를 보고 있는지와 모든 구슬의 위치를 점으로 보여 줍니다. 미니맵 버튼으로 접을 수 있고, 오른쪽 순위표에는 골인한 순서대로 참가자 이름이 쌓입니다. 큰 화면에서는 옆에 순위표를 띄워 두고 함께 볼 수 있습니다.</p>
 
       <h2 data-i18n="pinball.how.title">사용 방법</h2>
       <ol>
-        <li data-i18n="pinball.how.li1"></li>
-        <li data-i18n="pinball.how.li2"></li>
-        <li data-i18n="pinball.how.li3"></li>
-        <li data-i18n="pinball.how.li4"></li>
+        <li data-i18n="pinball.how.li1">참가자 이름을 쉼표나 줄바꿈으로 구분해 넣습니다. 이름*3은 그 사람 몫의 구슬 3개입니다.</li>
+        <li data-i18n="pinball.how.li2">승리 조건(1등/꼴등/N등), 맵, 속도를 고릅니다.</li>
+        <li data-i18n="pinball.how.li3">‘핀볼 시작’을 누르면 구슬이 떨어지고, 골인할 때마다 순위와 결과가 갱신됩니다.</li>
+        <li data-i18n="pinball.how.li4">‘다시 섞기’로 새 배치를 뽑고, ‘공유 링크’로 같은 설정을 보낼 수 있습니다.</li>
       </ol>
 
       <h2 data-i18n="pinball.principle.title">물리 엔진과 공정성</h2>
-      <p data-i18n="pinball.principle.p1"></p>
-      <p data-i18n="pinball.principle.p2"></p>
-      <p data-i18n="pinball.principle.p3"></p>
-      <p data-i18n="pinball.principle.p4"></p>
+      <p data-i18n="pinball.principle.p1">핀볼 추첨은 미리 정한 순위표를 보여 주는 것이 아니라, 구슬마다 중력·속도·마찰·탄성 충돌을 계산하는 2D 물리 엔진을 실제로 돌립니다. 파친코 핀, 슈퍼 범퍼, 회전 날개, 가속 구역, 갈림길, 좁은 게이트가 구슬의 속도와 방향을 계속 바꾸기 때문에 마지막 구간까지 순위가 뒤집힙니다.</p>
+      <p data-i18n="pinball.principle.p2">한 번의 레이스는 약 3,766px 높이의 7개 구간을 30~45초에 걸쳐 내려갑니다. 카메라는 선두 구슬(꼴등 모드에서는 뒤처진 구슬, N등 모드에서는 N번째 후보)을 줌인해 따라가고, 결승선을 앞두고는 슬로우 모션으로 마지막 순간을 보여 줍니다. 계산이 지나치게 길어지지 않도록 56초가 지나면 남은 구슬을 현재 위치 순서대로 골인 처리하는 안전장치가 있습니다.</p>
+      <p data-i18n="pinball.principle.p3">보드 배치와 구슬의 출발 위치·회전체의 초기 각도는 시드(seed)라는 난수 값으로 만들어집니다. 같은 시드와 같은 설정이면 같은 순서로 골인하므로, ‘핀볼 시작’을 다시 눌러도 결과는 그대로입니다. 결과를 새로 뽑으려면 ‘다시 섞기’를 누르세요. 새 시드가 만들어지고 보드가 다시 배치된 뒤 바로 레이스가 시작됩니다.</p>
+      <p data-i18n="pinball.principle.p4">시드는 브라우저의 crypto.getRandomValues로 새로 뽑고, 링크 공유 시에는 참가자·승리 조건·맵·속도·시드가 함께 담겨 받은 사람도 같은 보드를 볼 수 있습니다. 모든 계산은 기기 안에서 이뤄지고 입력한 이름은 서버로 전송되지 않습니다.</p>
 
       <h2 data-i18n="pinball.faq.title">자주 묻는 질문</h2>
       <div class="faq">
         <details>
-          <summary data-i18n="pinball.faq.q1"></summary>
-          <div class="faq-body"><p data-i18n="pinball.faq.a1"></p></div>
+          <summary data-i18n="pinball.faq.q1">핀볼 추첨은 어떻게 결과가 정해지나요?</summary>
+          <div class="faq-body"><p data-i18n="pinball.faq.a1">구슬마다 중력·마찰·탄성 충돌이 적용된 물리 엔진이 실제로 돌아갑니다. 7개 구간이 이어지는 3,766px 높이의 긴 코스를 30~45초에 내려가고, 1등 모드에서는 가장 먼저 결승선을 통과한 구슬의 주인이, 꼴등 모드에서는 가장 마지막에 통과한 구슬의 주인이, N등 모드에서는 N번째로 통과한 구슬의 주인이 당첨됩니다.</p></div>
         </details>
         <details>
-          <summary data-i18n="pinball.faq.q2"></summary>
-          <div class="faq-body"><p data-i18n="pinball.faq.a2"></p></div>
+          <summary data-i18n="pinball.faq.q2">한 사람에게 구슬을 여러 개 줄 수 있나요?</summary>
+          <div class="faq-body"><p data-i18n="pinball.faq.a2">네. 이름 뒤에 *3을 붙이면 그 사람 몫의 구슬이 3개가 됩니다. 예: 민수*3, 지은*2, 도윤. 구슬은 최대 12개까지 떨어뜨릴 수 있습니다.</p></div>
         </details>
         <details>
-          <summary data-i18n="pinball.faq.q3"></summary>
-          <div class="faq-body"><p data-i18n="pinball.faq.a3"></p></div>
+          <summary data-i18n="pinball.faq.q3">결과가 마음에 안 들면 다시 뽑을 수 있나요?</summary>
+          <div class="faq-body"><p data-i18n="pinball.faq.a3">‘다시 섞기’를 누르면 보드 배치와 구슬 위치가 새로 만들어지고 바로 다시 시작합니다. 참가자와 설정은 그대로입니다.</p></div>
         </details>
         <details>
-          <summary data-i18n="pinball.faq.q4"></summary>
-          <div class="faq-body"><p data-i18n="pinball.faq.a4"></p></div>
+          <summary data-i18n="pinball.faq.q4">공유 링크를 받은 사람도 같은 결과가 나오나요?</summary>
+          <div class="faq-body"><p data-i18n="pinball.faq.a4">링크에는 참가자·승리 조건·맵·속도와 함께 보드 시드가 담겨 있어 같은 보드가 열립니다. 같은 시드에서는 ‘핀볼 시작’을 다시 눌러도 같은 순서로 골인하므로, 결과를 새로 뽑으려면 ‘다시 섞기’를 누르세요.</p></div>
         </details>
         <details>
-          <summary data-i18n="pinball.faq.q5"></summary>
-          <div class="faq-body"><p data-i18n="pinball.faq.a5"></p></div>
+          <summary data-i18n="pinball.faq.q5">맵 세 가지는 어떻게 다른가요?</summary>
+          <div class="faq-body"><p data-i18n="pinball.faq.a5">‘운명의 수레바퀴’는 파친코 핀·갈림길·수레바퀴·지그재그 슬라이드·역전 게이트·물결 바운서·피니시 순서의 기본 코스입니다. ‘네온 핀볼 팩토리’는 수레바퀴와 회전 차단기, 가속 구역이 많은 코스이고, ‘지그재그 협곡’은 긴 슬라이드와 파친코 핀이 번갈아 나온 뒤 물결 바운서가 이어집니다. 맵을 바꾸면 같은 이름으로 새 보드가 만들어지고 결과가 초기화됩니다.</p></div>
         </details>
         <details>
-          <summary data-i18n="pinball.faq.q6"></summary>
-          <div class="faq-body"><p data-i18n="pinball.faq.a6"></p></div>
+          <summary data-i18n="pinball.faq.q6">속도 2x는 결과에 영향을 주나요?</summary>
+          <div class="faq-body"><p data-i18n="pinball.faq.a6">2x는 같은 물리 계산을 두 배 빠르게 진행해 결과를 빨리 보는 옵션입니다. 계산 간격이 달라져 결과가 아주 조금 다를 수 있고, 결승 직전 슬로우 모션은 1x에서만 동작합니다. 연출까지 그대로 보고 싶다면 1x를 쓰세요.</p></div>
         </details>
         <details>
-          <summary data-i18n="pinball.faq.q7"></summary>
-          <div class="faq-body"><p data-i18n="pinball.faq.a7"></p></div>
+          <summary data-i18n="pinball.faq.q7">참가자 이름은 몇 글자까지 표시되나요?</summary>
+          <div class="faq-body"><p data-i18n="pinball.faq.a7">참가자 이름은 18자까지 저장되며, 이름 뒤의 *숫자는 가중치로 해석해 이름 길이에 넣지 않습니다. 아주 긴 이름은 보드 위 구슬 라벨에서 짧게 보일 수 있지만 순위표와 결과 목록에서는 저장된 이름을 확인할 수 있습니다.</p></div>
         </details>
         <details>
-          <summary data-i18n="pinball.faq.q8"></summary>
-          <div class="faq-body"><p data-i18n="pinball.faq.a8"></p></div>
+          <summary data-i18n="pinball.faq.q8">참가자는 몇 명까지 넣을 수 있나요?</summary>
+          <div class="faq-body"><p data-i18n="pinball.faq.a8">참가자 이름은 최대 12명까지이며, 이름*숫자로 만든 전체 구슬이 12개를 넘으면 앞에서부터 12개까지만 사용하고 안내가 표시됩니다. 한 사람당 구슬은 최대 6개까지 줄 수 있습니다.</p></div>
         </details>
       </div>
     </section>
@@ -372,7 +372,7 @@
           </span>
           <span class="brand-text"><span data-i18n="brand.name">픽툴즈</span></span>
         </a>
-        <p data-i18n="footer.desc"></p>
+        <p data-i18n="footer.desc">설치도 로그인도 없이 바로 쓰는 무료 도구 모음. 입력한 내용은 서버로 전송되지 않고 내 브라우저에만 저장됩니다.</p>
       </div>
 <!-- footer-tools:start -->
       <div class="footer-col">
@@ -401,8 +401,8 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span data-i18n="footer.copyright"></span>
-      <span data-i18n="footer.note"></span>
+      <span data-i18n="footer.copyright">© 2026 PickTools. 개인이 운영하는 무료 도구 사이트입니다.</span>
+      <span data-i18n="footer.note">광고 수익으로 운영됩니다 · 문의 dla208563@gmail.com</span>
     </div>
   </div>
 </footer>
