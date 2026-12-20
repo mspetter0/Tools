@@ -67,6 +67,7 @@
    ├─ e2e.py               Playwright E2E (모바일 390×844 / 데스크톱 1280×800)
    ├─ check_i18n.py        문구 키 누락·영문 번역 누락 검사 (실패 시 종료 코드 1)
    ├─ sync_layout.py       푸터 도구 링크·'함께 쓰면 좋은 도구' 카드·hub.js를 전 페이지에 동기화
+   ├─ prerender_ko.py      i18n.js의 한국어 문구를 HTML에 미리 채움 (JS 없이도 본문이 보이게)
    ├─ vendor/jsQR.js       E2E에서 생성한 QR을 실제로 디코딩해 보는 용도 (Apache-2.0, 사이트에서 로드 안 함)
    └─ e2e-report.json      마지막 검증 결과
 ```
@@ -116,6 +117,11 @@ python3 -m http.server 8000
    python3 tools/sync_layout.py   # 푸터 링크·관련 도구 카드·hub.js를 모든 페이지에 맞춤
    ```
 4. `sitemap.xml`에 URL을 추가합니다.
+5. 한국어 문구를 HTML에 채워 넣습니다. i18n.js 문구를 고칠 때마다 다시 실행하세요.
+   ```bash
+   python3 tools/prerender_ko.py          # 빈 data-i18n 요소에 한국어 본문 채움
+   python3 tools/prerender_ko.py --check  # 갱신이 필요한 페이지가 있으면 종료 코드 1
+   ```
 
 ## 검증
 

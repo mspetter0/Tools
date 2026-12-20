@@ -136,7 +136,7 @@
         </span>
         <span data-i18n="cc.h1">글자수 세기</span>
       </h1>
-      <p class="lead" data-i18n="cc.lead"></p>
+      <p class="lead" data-i18n="cc.lead">붙여넣기만 하면 공백 포함·제외, 바이트, 단어, 읽는 시간까지 바로 계산됩니다.</p>
       <div class="badges">
         <span class="badge ok" data-i18n="cc.badge1">실시간 계산</span>
         <span class="badge" data-i18n="cc.badge2">바이트 2종</span>
@@ -150,7 +150,7 @@
         <div class="cc-editor">
           <div class="field">
             <label for="textInput" data-i18n="cc.input.label">내용</label>
-            <textarea id="textInput" class="input" data-i18n-ph="cc.input.ph" placeholder="여기에 붙여넣거나 입력하세요."></textarea>
+            <textarea id="textInput" class="input" data-i18n-ph="cc.input.ph" placeholder="여기에 붙여넣거나 입력하세요. 입력한 내용은 브라우저에만 저장됩니다."></textarea>
           </div>
           <div class="cc-toolbar">
             <button type="button" class="btn btn-sm" id="cleanSpace" data-i18n="cc.clean.space">공백 정리</button>
@@ -209,7 +209,7 @@
               <div class="v" id="speakTime">-</div>
             </div>
           </div>
-          <p class="note" style="margin-top:12px" data-i18n="cc.note"></p>
+          <p class="note" style="margin-top:12px" data-i18n="cc.note">읽기 시간은 분당 500자, 발표 시간은 분당 300자를 기준으로 한 예상치입니다. EUC-KR 바이트는 한글 2바이트 기준 근사값입니다.</p>
         </div>
       </div>
     </section>
@@ -220,77 +220,77 @@
         <div class="use-case">
           <span class="uc-emoji" aria-hidden="true">📝</span>
           <h3 data-i18n="cc.use1.title">자기소개서</h3>
-          <p data-i18n="cc.use1.desc"></p>
+          <p data-i18n="cc.use1.desc">500자·1000자 제한에 맞추어 문장을 다듬을 때.</p>
         </div>
         <div class="use-case">
           <span class="uc-emoji" aria-hidden="true">🖥️</span>
           <h3 data-i18n="cc.use2.title">블로그·SNS</h3>
-          <p data-i18n="cc.use2.desc"></p>
+          <p data-i18n="cc.use2.desc">검색에 유리한 길이인지, 너무 길지 않은지 확인할 때.</p>
         </div>
         <div class="use-case">
           <span class="uc-emoji" aria-hidden="true">🎙️</span>
           <h3 data-i18n="cc.use3.title">발표 대본</h3>
-          <p data-i18n="cc.use3.desc"></p>
+          <p data-i18n="cc.use3.desc">발표 시간에 맞는 분량인지 미리 가늠할 때.</p>
         </div>
       </div>
 
       <h2 data-i18n="cc.guide.title">상황별 활용 가이드</h2>
-      <p class="lead-p" data-i18n="cc.guide.lead"></p>
+      <p class="lead-p" data-i18n="cc.guide.lead">글자수 제한이 있는 곳마다 기준이 다릅니다. 아래 예시로 내 글에 맞는 기준을 골라 보세요.</p>
       <h3 data-i18n="cc.guide1.h">자기소개서·지원서 — 항목별 글자수</h3>
-      <p data-i18n="cc.guide1.p"></p>
+      <p data-i18n="cc.guide1.p">대부분의 온라인 지원서는 ‘공백 포함 500자’처럼 공백을 포함한 글자수를 기준으로 합니다. 목표 글자수에서 500·1,000·1,500을 고르면 진행 바와 남은 글자수가 표시됩니다. 문항마다 분량을 맞출 때는 문장을 늘리기보다 중복된 표현을 덜어내고, ‘공백 정리’로 이중 공백을 정리한 뒤 제출용 시스템에도 한 번 더 붙여넣어 실제 제한을 확인하세요.</p>
       <h3 data-i18n="cc.guide2.h">블로그·SNS·뉴스레터</h3>
-      <p data-i18n="cc.guide2.p"></p>
+      <p data-i18n="cc.guide2.p">블로그 글이나 뉴스레터는 숫자보다 읽는 사람이 끝까지 읽을 분량인지가 중요합니다. ‘읽기 시간’은 성인 기준 분당 500자로 계산하므로, 3분 정도 읽을 글이면 공백 제외 약 1,500자 안팎이 됩니다. SNS 게시물은 플랫폼마다 글자수 계산 방식이 조금씩 다르므로, 여기서 확인한 값은 대략적인 기준으로만 쓰고 실제 입력창에 붙여넣어 최종 확인하세요.</p>
       <h3 data-i18n="cc.guide3.h">발표 대본·영상 스크립트</h3>
-      <p data-i18n="cc.guide3.p"></p>
+      <p data-i18n="cc.guide3.p">발표 시간이 정해져 있다면 ‘발표 시간’ 항목을 보세요. 분당 300자(초당 5자)를 기준으로 계산하므로 3분 발표면 공백 제외 약 900자, 5분 발표면 약 1,500자입니다. 실제 말하는 속도는 사람마다 다르니, 대본을 소리 내어 한 번 읽어 보고 발표 시간이 조금 남으면 여유 있게 줄이는 편이 좋습니다.</p>
       <h3 data-i18n="cc.guide4.h">제출 시스템의 바이트 제한 확인</h3>
-      <p data-i18n="cc.guide4.p"></p>
+      <p data-i18n="cc.guide4.p">학교·기관 제출 시스템이 ‘EUC-KR 기준 3,000바이트’처럼 바이트 제한을 두는 경우가 있습니다. EUC-KR 항목은 한글을 2바이트, 영문·숫자를 1바이트로 계산한 근사값입니다. 요즘 웹 시스템이 쓰는 UTF-8은 한글을 3바이트로 계산해 같은 글이라도 숫자가 더 크게 나옵니다. 제출처가 어떤 인코딩을 쓰는지 안내가 없다면 두 값을 함께 보고 여유 있게 맞추세요.</p>
 
       <h2 data-i18n="cc.how.title">사용 방법</h2>
       <ol>
-        <li data-i18n="cc.how.li1"></li>
-        <li data-i18n="cc.how.li2"></li>
-        <li data-i18n="cc.how.li3"></li>
+        <li data-i18n="cc.how.li1">글을 붙여넣으면 오른쪽(모바일에서는 아래)에 글자수·바이트·시간이 바로 표시됩니다.</li>
+        <li data-i18n="cc.how.li2">목표 글자수(500·1000·1500자)를 누르면 진행 바가 채워집니다.</li>
+        <li data-i18n="cc.how.li3">‘공백 정리’·‘빈 줄 정리’로 제출 형식에 맞게 다듬고 ‘복사’로 옮기세요.</li>
       </ol>
 
       <h2 data-i18n="cc.principle.title">계산 방식과 정확도</h2>
-      <p data-i18n="cc.principle.p1"></p>
-      <p data-i18n="cc.principle.p2"></p>
-      <p data-i18n="cc.principle.p3"></p>
-      <p data-i18n="cc.principle.p4"></p>
+      <p data-i18n="cc.principle.p1">‘공백 포함’은 줄바꿈을 포함한 모든 문자를, ‘공백 제외’는 띄어쓰기·줄바꿈·탭을 뺀 문자를 셉니다. 단어 수는 공백으로 구분한 덩어리 수, 줄 수는 줄바꿈으로 나눈 줄 수입니다. 이모지처럼 여러 코드가 모인 문자는 글자수와 바이트 계산에서 차이가 날 수 있습니다.</p>
+      <p data-i18n="cc.principle.p2">UTF-8 바이트는 브라우저의 TextEncoder로 실제 인코딩 길이를 잽니다. EUC-KR 바이트는 한글 2바이트·영문/숫자 1바이트 원칙으로 계산한 근사치여서 특수문자나 이모지는 실제 인코딩과 조금 다를 수 있습니다.</p>
+      <p data-i18n="cc.principle.p3">읽기 시간은 공백 제외 글자수를 분당 500자로, 발표 시간은 분당 300자로 나눠 계산합니다. 실제 속도는 글의 난이도와 말하는 사람에 따라 달라지는 참고값입니다.</p>
+      <p data-i18n="cc.principle.p4">입력한 글은 서버로 전송되지 않고 브라우저의 localStorage에만 자동 저장됩니다. 공용 컴퓨터에서는 사용 후 ‘지우기’를 눌러 글을 지워 주세요.</p>
 
       <h2 data-i18n="cc.faq.title">자주 묻는 질문</h2>
       <div class="faq">
         <details>
-          <summary data-i18n="cc.faq.q1"></summary>
-          <div class="faq-body"><p data-i18n="cc.faq.a1"></p></div>
+          <summary data-i18n="cc.faq.q1">공백 포함과 제외 중 무엇을 봐야 하나요?</summary>
+          <div class="faq-body"><p data-i18n="cc.faq.a1">자기소개서·과제 제출은 보통 ‘공백 포함’ 기준입니다. 블로그나 보고서 분량은 공백 제외로 보는 경우도 있으니 안내 문구를 확인하세요.</p></div>
         </details>
         <details>
-          <summary data-i18n="cc.faq.q2"></summary>
-          <div class="faq-body"><p data-i18n="cc.faq.a2"></p></div>
+          <summary data-i18n="cc.faq.q2">EUC-KR 바이트는 정확한가요?</summary>
+          <div class="faq-body"><p data-i18n="cc.faq.a2">한글 2바이트, 영문·숫자 1바이트로 계산한 근사값입니다. 특수문자와 이모지는 실제 인코딩과 차이가 날 수 있습니다.</p></div>
         </details>
         <details>
-          <summary data-i18n="cc.faq.q3"></summary>
-          <div class="faq-body"><p data-i18n="cc.faq.a3"></p></div>
+          <summary data-i18n="cc.faq.q3">입력한 글이 저장되나요?</summary>
+          <div class="faq-body"><p data-i18n="cc.faq.a3">브라우저 localStorage에만 저장됩니다. 공용 PC에서는 ‘지우기’를 눌러 내용을 지워 주세요.</p></div>
         </details>
         <details>
-          <summary data-i18n="cc.faq.q4"></summary>
-          <div class="faq-body"><p data-i18n="cc.faq.a4"></p></div>
+          <summary data-i18n="cc.faq.q4">읽기 시간은 어떻게 계산하나요?</summary>
+          <div class="faq-body"><p data-i18n="cc.faq.a4">한국어 성인 기준 분당 500자로 읽는다고 가정합니다. 발표는 분당 300자로 계산합니다.</p></div>
         </details>
         <details>
-          <summary data-i18n="cc.faq.q5"></summary>
-          <div class="faq-body"><p data-i18n="cc.faq.a5"></p></div>
+          <summary data-i18n="cc.faq.q5">줄바꿈도 글자수에 포함되나요?</summary>
+          <div class="faq-body"><p data-i18n="cc.faq.a5">네. ‘공백 포함’ 글자수에는 줄바꿈과 띄어쓰기가 모두 포함됩니다. ‘공백 제외’에서는 띄어쓰기와 줄바꿈, 탭이 빠집니다. 제출 시스템이 줄바꿈을 글자수에서 빼는 경우도 있으니 안내 문구를 확인하세요.</p></div>
         </details>
         <details>
-          <summary data-i18n="cc.faq.q6"></summary>
-          <div class="faq-body"><p data-i18n="cc.faq.a6"></p></div>
+          <summary data-i18n="cc.faq.q6">이모지나 특수문자는 어떻게 계산되나요?</summary>
+          <div class="faq-body"><p data-i18n="cc.faq.a6">‘공백 포함’은 화면에 보이는 문자 단위로 세고, UTF-8은 실제 인코딩 길이(이모지 4바이트 등)로 계산합니다. EUC-KR 값은 근사치이므로 이모지·특수문자가 많은 글은 실제 제출 시스템의 결과와 차이가 날 수 있습니다.</p></div>
         </details>
         <details>
-          <summary data-i18n="cc.faq.q7"></summary>
-          <div class="faq-body"><p data-i18n="cc.faq.a7"></p></div>
+          <summary data-i18n="cc.faq.q7">목표 글자수를 직접 정할 수 있나요?</summary>
+          <div class="faq-body"><p data-i18n="cc.faq.a7">목표 글자수는 500·1,000·1,500자 중에서 고를 수 있습니다. 다른 기준이 필요하면 그 값에 가장 가까운 목표를 고르고, 남은 글자수 표시를 참고해 직접 조절하세요.</p></div>
         </details>
         <details>
-          <summary data-i18n="cc.faq.q8"></summary>
-          <div class="faq-body"><p data-i18n="cc.faq.a8"></p></div>
+          <summary data-i18n="cc.faq.q8">‘공백 정리’와 ‘빈 줄 정리’는 무엇을 하나요?</summary>
+          <div class="faq-body"><p data-i18n="cc.faq.a8">‘공백 정리’는 연속된 공백을 하나로 줄이고 줄 앞뒤 공백과 과도한 빈 줄을 정리합니다. ‘빈 줄 정리’는 내용이 없는 줄을 모두 지우고 각 줄 끝의 공백을 없앱니다. 정리한 뒤에도 글자수가 어떻게 바뀌었는지 바로 확인할 수 있습니다.</p></div>
         </details>
       </div>
     </section>
@@ -339,7 +339,7 @@
           </span>
           <span class="brand-text"><span data-i18n="brand.name">픽툴즈</span></span>
         </a>
-        <p data-i18n="footer.desc"></p>
+        <p data-i18n="footer.desc">설치도 로그인도 없이 바로 쓰는 무료 도구 모음. 입력한 내용은 서버로 전송되지 않고 내 브라우저에만 저장됩니다.</p>
       </div>
 <!-- footer-tools:start -->
       <div class="footer-col">
@@ -368,8 +368,8 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span data-i18n="footer.copyright"></span>
-      <span data-i18n="footer.note"></span>
+      <span data-i18n="footer.copyright">© 2026 PickTools. 개인이 운영하는 무료 도구 사이트입니다.</span>
+      <span data-i18n="footer.note">광고 수익으로 운영됩니다 · 문의 dla208563@gmail.com</span>
     </div>
   </div>
 </footer>

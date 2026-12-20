@@ -136,7 +136,7 @@
         </span>
         <span data-i18n="calc.h1">생활·돈 계산기</span>
       </h1>
-      <p class="lead" data-i18n="calc.lead"></p>
+      <p class="lead" data-i18n="calc.lead">연봉 실수령액부터 주휴수당, 부가세, 평수까지. 숫자를 넣으면 바로 계산됩니다.</p>
       <div class="badges">
         <span class="badge ok" data-i18n="calc.badge1">2026년 요율</span>
         <span class="badge" data-i18n="calc.badge2">즉시 계산</span>
@@ -190,7 +190,7 @@
             </div>
           </div>
         </div>
-        <p class="note" style="margin-top:14px" data-i18n="calc.salary.note"></p>
+        <p class="note" style="margin-top:14px" data-i18n="calc.salary.note">2026년 근로자 부담 요율(국민연금 4.75%, 건강보험 3.595%, 장기요양 13.14%, 고용보험 0.9%)을 적용한 예상치입니다. 실제 원천징수액은 회사와 간이세액표에 따라 달라질 수 있습니다.</p>
       </div>
 
       <div id="panel-weekly" role="tabpanel" aria-labelledby="tab-weekly" hidden>
@@ -217,7 +217,7 @@
                 <span class="suffix" data-i18n="calc.weekly.daysUnit">일</span>
               </div>
             </div>
-            <p class="note" data-i18n="calc.weekly.note"></p>
+            <p class="note" data-i18n="calc.weekly.note">주 15시간 이상 근무해야 주휴수당이 발생합니다. 주휴시간은 (주 근무시간 ÷ 40) × 8로 계산하며 최대 8시간입니다. 2026년 최저임금은 시급 10,320원입니다.</p>
           </div>
           <div>
             <div class="money-out">
@@ -254,7 +254,7 @@
         <div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap">
           <button type="button" class="btn btn-sm" id="vatCopy" data-i18n="calc.vat.copy">결과 복사</button>
         </div>
-        <p class="note" style="margin-top:14px" data-i18n="calc.vat.note"></p>
+        <p class="note" style="margin-top:14px" data-i18n="calc.vat.note">부가세는 공급가액의 10%이며 원 단위로 반올림합니다. 합계에서 역산할 때는 합계 ÷ 1.1로 공급가액을 구합니다.</p>
       </div>
 
       <div id="panel-pyeong" role="tabpanel" aria-labelledby="tab-pyeong" hidden>
@@ -276,7 +276,7 @@
         <div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap">
           <button type="button" class="btn btn-sm" id="pyeongCopy" data-i18n="calc.pyeong.copy">결과 복사</button>
         </div>
-        <p class="note" style="margin-top:14px" data-i18n="calc.pyeong.note"></p>
+        <p class="note" style="margin-top:14px" data-i18n="calc.pyeong.note">1평 = 3.305785㎡ 기준입니다. 부동산 계약서에는 ㎡와 평이 함께 표기되니 계약 시 공급면적·전용면적을 확인하세요.</p>
       </div>
     </section>
 
@@ -286,78 +286,78 @@
         <div class="use-case">
           <span class="uc-emoji" aria-hidden="true">💼</span>
           <h3 data-i18n="calc.use1.title">이직·연봉 협상</h3>
-          <p data-i18n="calc.use1.desc"></p>
+          <p data-i18n="calc.use1.desc">제시받은 연봉의 월 실수령액을 바로 확인할 때.</p>
         </div>
         <div class="use-case">
           <span class="uc-emoji" aria-hidden="true">🧾</span>
           <h3 data-i18n="calc.use2.title">알바 급여 확인</h3>
-          <p data-i18n="calc.use2.desc"></p>
+          <p data-i18n="calc.use2.desc">주휴수당이 포함된 주급·월급을 미리 계산할 때.</p>
         </div>
         <div class="use-case">
           <span class="uc-emoji" aria-hidden="true">🏠</span>
           <h3 data-i18n="calc.use3.title">세금계산서·집 평수</h3>
-          <p data-i18n="calc.use3.desc"></p>
+          <p data-i18n="calc.use3.desc">부가세 포함 금액을 정리하거나 평수를 ㎡로 바꿀 때.</p>
         </div>
       </div>
 
       <h2 data-i18n="calc.guide.title">상황별 활용 가이드</h2>
-      <p class="lead-p" data-i18n="calc.guide.lead"></p>
+      <p class="lead-p" data-i18n="calc.guide.lead">숫자를 어디에 넣어야 할지 헷갈릴 때 참고할 수 있는 실제 예시입니다.</p>
       <h3 data-i18n="calc.guide1.h">이직·연봉 협상 — 연봉 실수령액</h3>
-      <p data-i18n="calc.guide1.p"></p>
+      <p data-i18n="calc.guide1.p">연봉 4,000만원, 비과세 식대 월 20만원, 부양가족 1명(본인)을 넣으면 2026년 요율 기준 월 실수령액을 계산해 줍니다. 회사에서 ‘연봉 4,500만원’처럼 제시하면 연봉 칸만 바꿔 보세요. 결과에는 국민연금·건강보험·장기요양·고용보험과 예상 소득세·지방소득세가 항목별로 나뉘어 표시됩니다.</p>
       <h3 data-i18n="calc.guide2.h">알바 급여·주휴수당 확인</h3>
-      <p data-i18n="calc.guide2.p"></p>
+      <p data-i18n="calc.guide2.p">2026년 최저임금은 시급 10,320원입니다. 주휴수당 탭에 시급 10,320원, 주 소정근로시간 20시간, 주 근무일수 5일을 넣으면 주휴시간 4시간에 해당하는 주휴수당 41,280원과 주급·월급 예상액이 함께 계산됩니다. 주 15시간 미만이면 주휴수당이 발생하지 않는다는 안내가 나오고, 시급이 10,320원보다 낮으면 최저임금 미만 경고가 표시됩니다.</p>
       <h3 data-i18n="calc.guide3.h">세금계산서·부가세 정산</h3>
-      <p data-i18n="calc.guide3.p"></p>
+      <p data-i18n="calc.guide3.p">프리랜서나 소상공인이 세금계산서를 발행할 때는 ‘공급가액에서 계산’을 고르고 공급가액을 넣습니다. 예를 들어 공급가액 1,000,000원이면 부가세 100,000원, 합계 1,100,000원이 됩니다. 반대로 카드 결제나 입금된 금액처럼 부가세가 포함된 합계만 알 때는 ‘합계에서 역산’을 골라 합계를 넣으세요. 1,100,000원을 넣으면 공급가액 1,000,000원과 부가세 100,000원으로 나뉩니다.</p>
       <h3 data-i18n="calc.guide4.h">집 면적 — 평수와 ㎡ 변환</h3>
-      <p data-i18n="calc.guide4.p"></p>
+      <p data-i18n="calc.guide4.p">부동산 광고는 ㎡, 익숙한 말은 평인 경우가 많습니다. 1평은 3.305785㎡이므로 24평은 약 79.34㎡, 84㎡는 약 25.4평입니다. 다만 계약서에 적힌 공급면적과 전용면적은 서로 다른 수치이니, 평형을 바꿀 때는 어떤 면적을 바꾸는 것인지 먼저 확인하세요.</p>
 
       <h2 data-i18n="calc.how.title">계산 기준</h2>
       <ul>
-        <li data-i18n="calc.how.li1"></li>
-        <li data-i18n="calc.how.li2"></li>
-        <li data-i18n="calc.how.li3"></li>
-        <li data-i18n="calc.how.li4"></li>
+        <li data-i18n="calc.how.li1">연봉 실수령액: 2026년 근로자 부담 요율(국민연금 4.75%, 건강보험 3.595%, 장기요양 13.14%, 고용보험 0.9%)과 근로소득공제·기본공제·근로소득세액공제를 반영한 연간 기준 예상치입니다.</li>
+        <li data-i18n="calc.how.li2">주휴수당: 주 15시간 이상 근무 시 (주 근무시간 ÷ 40) × 8시간 × 시급. 2026년 최저임금은 시급 10,320원입니다.</li>
+        <li data-i18n="calc.how.li3">부가세: 공급가액의 10%를 원 단위로 반올림합니다. 합계에서 역산할 때는 합계 ÷ 1.1로 공급가액을 구합니다.</li>
+        <li data-i18n="calc.how.li4">평수: 1평 = 3.305785㎡. 계약서의 공급면적과 전용면적을 함께 확인하세요.</li>
       </ul>
 
       <h2 data-i18n="calc.principle.title">계산 기준과 주의사항</h2>
-      <p data-i18n="calc.principle.p1"></p>
-      <p data-i18n="calc.principle.p2"></p>
-      <p data-i18n="calc.principle.p3"></p>
-      <p data-i18n="calc.principle.p4"></p>
+      <p data-i18n="calc.principle.p1">연봉 실수령액은 2026년 근로자 부담 요율(국민연금 4.75%, 건강보험 3.595%, 장기요양보험은 건강보험료의 13.14%, 고용보험 0.9%)을 적용합니다. 국민연금은 기준소득월액 상한(월 6,590,000원)을 넘는 부분에 대해서는 부과하지 않도록 반영했고, 비과세 식대는 월 20만원까지만 비과세로 처리합니다. 소득세는 근로소득공제·기본공제(부양가족 1명당 150만원)·근로소득세액공제를 반영한 연간 기준 예상치를 12개월로 나눈 값입니다.</p>
+      <p data-i18n="calc.principle.p2">실제 급여명세서의 원천징수액은 회사가 쓰는 국세청 간이세액표, 상여금 지급 시점, 각종 비과세·공제 항목, 입사·퇴사 월의 일할 계산에 따라 달라질 수 있습니다. 이 계산기는 급여 협상이나 대략적인 가계 계획을 위한 참고용이며, 공식 세액을 확정하지 않습니다.</p>
+      <p data-i18n="calc.principle.p3">주휴수당은 주 15시간 이상 근무하고 다음 주에도 근무가 예정된 근로자에게 발생하며, 주휴시간은 (주 소정근로시간 ÷ 40) × 8시간(최대 8시간)으로 계산합니다. 5인 미만 사업장에도 적용됩니다. 월급 예상액은 주급 × 4.345로 계산한 평균값입니다.</p>
+      <p data-i18n="calc.principle.p4">부가세는 공급가액의 10%를 원 단위로 반올림하고, 합계에서 역산할 때는 합계 ÷ 1.1로 공급가액을 구합니다. 평수 변환은 1평 = 3.305785㎡를 그대로 적용합니다. 요율이나 최저임금이 바뀌면 페이지의 기준 연도를 확인하고, 중요한 결정은 국세청·국민건강보험공단·최저임금위원회·계약서 원문을 함께 확인해 주세요.</p>
 
       <h2 data-i18n="calc.faq.title">자주 묻는 질문</h2>
       <div class="faq">
         <details>
-          <summary data-i18n="calc.faq.q1"></summary>
-          <div class="faq-body"><p data-i18n="calc.faq.a1"></p></div>
+          <summary data-i18n="calc.faq.q1">실수령액이 실제 급여명세서와 다른 이유는?</summary>
+          <div class="faq-body"><p data-i18n="calc.faq.a1">회사는 국세청 간이세액표로 원천징수하고, 부양가족·비과세 항목·상여금 지급 시점에 따라 금액이 달라집니다. 이 계산기는 연간 기준으로 계산한 예상치입니다.</p></div>
         </details>
         <details>
-          <summary data-i18n="calc.faq.q2"></summary>
-          <div class="faq-body"><p data-i18n="calc.faq.a2"></p></div>
+          <summary data-i18n="calc.faq.q2">비과세 식대는 얼마까지인가요?</summary>
+          <div class="faq-body"><p data-i18n="calc.faq.a2">월 20만원까지 비과세입니다. 입력값이 20만원을 넘으면 20만원까지만 반영합니다.</p></div>
         </details>
         <details>
-          <summary data-i18n="calc.faq.q3"></summary>
-          <div class="faq-body"><p data-i18n="calc.faq.a3"></p></div>
+          <summary data-i18n="calc.faq.q3">주휴수당은 누구나 받나요?</summary>
+          <div class="faq-body"><p data-i18n="calc.faq.a3">주 15시간 이상, 다음 주에도 근무가 예정된 근로자가 대상입니다. 5인 미만 사업장도 적용됩니다.</p></div>
         </details>
         <details>
-          <summary data-i18n="calc.faq.q4"></summary>
-          <div class="faq-body"><p data-i18n="calc.faq.a4"></p></div>
+          <summary data-i18n="calc.faq.q4">부가세 역산은 언제 쓰나요?</summary>
+          <div class="faq-body"><p data-i18n="calc.faq.a4">카드 결제 금액이나 세금계산서 합계처럼 부가세가 포함된 금액에서 공급가액을 뽑아야 할 때 사용합니다.</p></div>
         </details>
         <details>
-          <summary data-i18n="calc.faq.q5"></summary>
-          <div class="faq-body"><p data-i18n="calc.faq.a5"></p></div>
+          <summary data-i18n="calc.faq.q5">국민연금 상한도 반영되나요?</summary>
+          <div class="faq-body"><p data-i18n="calc.faq.a5">네. 국민연금은 기준소득월액 상한(월 6,590,000원)까지만 부과되도록 계산되어 있어, 연봉이 아주 높을 때 연봉에 비례해 계속 늘지 않습니다.</p></div>
         </details>
         <details>
-          <summary data-i18n="calc.faq.q6"></summary>
-          <div class="faq-body"><p data-i18n="calc.faq.a6"></p></div>
+          <summary data-i18n="calc.faq.q6">주 근무일수는 계산에 어떻게 쓰이나요?</summary>
+          <div class="faq-body"><p data-i18n="calc.faq.a6">주 근무일수는 결과에 함께 기록·복사되는 참고 항목이고, 주휴수당 금액 자체는 시급과 주 소정근로시간(15시간 이상 여부, (주 근무시간 ÷ 40) × 8)으로 결정됩니다.</p></div>
         </details>
         <details>
-          <summary data-i18n="calc.faq.q7"></summary>
-          <div class="faq-body"><p data-i18n="calc.faq.a7"></p></div>
+          <summary data-i18n="calc.faq.q7">연봉에 상여금이 포함되나요?</summary>
+          <div class="faq-body"><p data-i18n="calc.faq.a7">연봉 칸에는 세전 연간 총액을 넣으세요. 상여금이나 인센티브가 매년 비슷하게 지급된다면 합친 금액을 넣으면 됩니다. 지급 시점에 따라 원천징수액이 달라질 수 있어 실제 입금액과는 차이가 날 수 있습니다.</p></div>
         </details>
         <details>
-          <summary data-i18n="calc.faq.q8"></summary>
-          <div class="faq-body"><p data-i18n="calc.faq.a8"></p></div>
+          <summary data-i18n="calc.faq.q8">최저임금과 요율은 언제 바뀌나요?</summary>
+          <div class="faq-body"><p data-i18n="calc.faq.a8">이 페이지는 2026년 요율과 2026년 최저임금(시급 10,320원)을 기준으로 합니다. 다음 연도 요율이 확정되면 페이지를 갱신하며, 계산 전에 배지에 표시된 기준 연도를 먼저 확인해 주세요.</p></div>
         </details>
       </div>
     </section>
@@ -406,7 +406,7 @@
           </span>
           <span class="brand-text"><span data-i18n="brand.name">픽툴즈</span></span>
         </a>
-        <p data-i18n="footer.desc"></p>
+        <p data-i18n="footer.desc">설치도 로그인도 없이 바로 쓰는 무료 도구 모음. 입력한 내용은 서버로 전송되지 않고 내 브라우저에만 저장됩니다.</p>
       </div>
 <!-- footer-tools:start -->
       <div class="footer-col">
@@ -435,8 +435,8 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span data-i18n="footer.copyright"></span>
-      <span data-i18n="footer.note"></span>
+      <span data-i18n="footer.copyright">© 2026 PickTools. 개인이 운영하는 무료 도구 사이트입니다.</span>
+      <span data-i18n="footer.note">광고 수익으로 운영됩니다 · 문의 dla208563@gmail.com</span>
     </div>
   </div>
 </footer>
