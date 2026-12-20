@@ -8,7 +8,7 @@
   var KEY = 'pt.dday.v1';
   var DAY = 86400000;
 
-  // 대한민국 관공서 공휴일·대체공휴일·선거일 (2026~2027, 정부 발표 기준. 이후 연도는 갱신 필요)
+  // 대한민국 관공서 공휴일·대체공휴일·선거일 (2026~2029, 정부 발표·천문연 음력 기준. 2030년 이후는 선거일 확정 뒤 갱신)
   var HOLIDAYS = {
     '2026-01-01': 'h.newyear', '2026-02-16': 'h.seollal', '2026-02-17': 'h.seollal', '2026-02-18': 'h.seollal',
     '2026-03-01': 'h.march1', '2026-03-02': 'h.sub', '2026-05-01': 'h.labor', '2026-05-05': 'h.children',
@@ -22,9 +22,19 @@
     '2027-07-17': 'h.constitution', '2027-07-19': 'h.sub', '2027-08-15': 'h.liberation', '2027-08-16': 'h.sub',
     '2027-09-14': 'h.chuseok', '2027-09-15': 'h.chuseok', '2027-09-16': 'h.chuseok',
     '2027-10-03': 'h.foundation', '2027-10-04': 'h.sub', '2027-10-09': 'h.hangul', '2027-10-11': 'h.sub',
-    '2027-12-25': 'h.christmas', '2027-12-27': 'h.sub'
+    '2027-12-25': 'h.christmas', '2027-12-27': 'h.sub',
+    '2028-01-01': 'h.newyear', '2028-01-26': 'h.seollal', '2028-01-27': 'h.seollal', '2028-01-28': 'h.seollal',
+    '2028-03-01': 'h.march1', '2028-04-12': 'h.election', '2028-05-01': 'h.labor', '2028-05-02': 'h.buddha',
+    '2028-05-05': 'h.children', '2028-06-06': 'h.memorial', '2028-07-17': 'h.constitution', '2028-08-15': 'h.liberation',
+    '2028-10-02': 'h.chuseok', '2028-10-03': 'h.chuseok', '2028-10-04': 'h.chuseok', '2028-10-05': 'h.sub',
+    '2028-10-09': 'h.hangul', '2028-12-25': 'h.christmas',
+    '2029-01-01': 'h.newyear', '2029-02-12': 'h.seollal', '2029-02-13': 'h.seollal', '2029-02-14': 'h.seollal',
+    '2029-03-01': 'h.march1', '2029-05-01': 'h.labor', '2029-05-05': 'h.children', '2029-05-07': 'h.sub',
+    '2029-05-20': 'h.buddha', '2029-05-21': 'h.sub', '2029-06-06': 'h.memorial', '2029-07-17': 'h.constitution',
+    '2029-08-15': 'h.liberation', '2029-09-21': 'h.chuseok', '2029-09-22': 'h.chuseok', '2029-09-23': 'h.chuseok',
+    '2029-09-24': 'h.sub', '2029-10-03': 'h.foundation', '2029-10-09': 'h.hangul', '2029-12-25': 'h.christmas'
   };
-  var HOL_FROM = 2026, HOL_TO = 2027;
+  var HOL_FROM = 2026, HOL_TO = 2029;
   var BRANCH_MONTHS = { army: 18, marine: 18, navy: 20, air: 21, social: 21 };
 
   var el = {};
