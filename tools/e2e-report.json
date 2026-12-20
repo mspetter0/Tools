@@ -1,17 +1,582 @@
 {
-  "total": 263,
-  "passed": 263,
+  "total": 747,
+  "passed": 747,
   "failed": 0,
   "results": [
     {
-      "name": "[mobile] home title",
+      "name": "link 200 /assets/favicon.svg",
       "ok": true,
-      "detail": "픽툴즈 — 사다리타기·룰렛·핀볼·타이머·계산기 무료 도구"
+      "detail": "http://127.0.0.1:52177/assets/favicon.svg"
     },
     {
-      "name": "[mobile] home 6 tool cards",
+      "name": "link 200 /assets/css/style.css",
       "ok": true,
-      "detail": "6"
+      "detail": "http://127.0.0.1:52177/assets/css/style.css"
+    },
+    {
+      "name": "link 200 /",
+      "ok": true,
+      "detail": "http://127.0.0.1:52177/"
+    },
+    {
+      "name": "link 200 /about.html",
+      "ok": true,
+      "detail": "http://127.0.0.1:52177/about.html"
+    },
+    {
+      "name": "link 200 /privacy.html",
+      "ok": true,
+      "detail": "http://127.0.0.1:52177/privacy.html"
+    },
+    {
+      "name": "link 200 /pinball",
+      "ok": true,
+      "detail": "http://127.0.0.1:52177/pinball"
+    },
+    {
+      "name": "link 200 /ladder",
+      "ok": true,
+      "detail": "http://127.0.0.1:52177/ladder"
+    },
+    {
+      "name": "link 200 /roulette",
+      "ok": true,
+      "detail": "http://127.0.0.1:52177/roulette"
+    },
+    {
+      "name": "link 200 /team",
+      "ok": true,
+      "detail": "http://127.0.0.1:52177/team"
+    },
+    {
+      "name": "link 200 /random",
+      "ok": true,
+      "detail": "http://127.0.0.1:52177/random"
+    },
+    {
+      "name": "link 200 /timer",
+      "ok": true,
+      "detail": "http://127.0.0.1:52177/timer"
+    },
+    {
+      "name": "link 200 /dday",
+      "ok": true,
+      "detail": "http://127.0.0.1:52177/dday"
+    },
+    {
+      "name": "link 200 /calc",
+      "ok": true,
+      "detail": "http://127.0.0.1:52177/calc"
+    },
+    {
+      "name": "link 200 /percent",
+      "ok": true,
+      "detail": "http://127.0.0.1:52177/percent"
+    },
+    {
+      "name": "link 200 /charcount",
+      "ok": true,
+      "detail": "http://127.0.0.1:52177/charcount"
+    },
+    {
+      "name": "link 200 /qr",
+      "ok": true,
+      "detail": "http://127.0.0.1:52177/qr"
+    },
+    {
+      "name": "static adsense script in <head> about.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static canonical about.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static hub.js about.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static footer has all 11 tools about.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static adsense script in <head> index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static canonical index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static hub.js index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static footer has all 11 tools index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static FAQ JSON-LD index.html has 8 Qs (6~8)",
+      "ok": true,
+      "detail": "8"
+    },
+    {
+      "name": "static FAQ JSON-LD matches visible FAQ index.html",
+      "ok": true,
+      "detail": "['회원가입이 필요한가요?', '입력한 내용이 서버에 저장되나요?']"
+    },
+    {
+      "name": "static adsense script in <head> privacy.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static canonical privacy.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static hub.js privacy.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static footer has all 11 tools privacy.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static adsense script in <head> calc/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static canonical calc/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static hub.js calc/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static footer has all 11 tools calc/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static FAQ JSON-LD calc/index.html has 8 Qs (6~8)",
+      "ok": true,
+      "detail": "8"
+    },
+    {
+      "name": "static adsense script in <head> charcount/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static canonical charcount/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static hub.js charcount/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static footer has all 11 tools charcount/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static FAQ JSON-LD charcount/index.html has 8 Qs (6~8)",
+      "ok": true,
+      "detail": "8"
+    },
+    {
+      "name": "static adsense script in <head> dday/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static canonical dday/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static hub.js dday/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static footer has all 11 tools dday/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static FAQ JSON-LD dday/index.html has 8 Qs (6~8)",
+      "ok": true,
+      "detail": "8"
+    },
+    {
+      "name": "static FAQ JSON-LD matches visible FAQ dday/index.html",
+      "ok": true,
+      "detail": "['D-Day는 오늘을 포함해서 세나요?', '사귄 지 100일은 어떻게 계산하나요?']"
+    },
+    {
+      "name": "static adsense script in <head> ladder/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static canonical ladder/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static hub.js ladder/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static footer has all 11 tools ladder/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static FAQ JSON-LD ladder/index.html has 8 Qs (6~8)",
+      "ok": true,
+      "detail": "8"
+    },
+    {
+      "name": "static adsense script in <head> percent/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static canonical percent/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static hub.js percent/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static footer has all 11 tools percent/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static FAQ JSON-LD percent/index.html has 8 Qs (6~8)",
+      "ok": true,
+      "detail": "8"
+    },
+    {
+      "name": "static FAQ JSON-LD matches visible FAQ percent/index.html",
+      "ok": true,
+      "detail": "['20% 할인 후 10% 추가 할인은 30% 할인인가요?', '증가율과 증가폭(%p)은 무엇이 다른가요?']"
+    },
+    {
+      "name": "static adsense script in <head> pinball/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static canonical pinball/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static hub.js pinball/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static footer has all 11 tools pinball/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static FAQ JSON-LD pinball/index.html has 8 Qs (6~8)",
+      "ok": true,
+      "detail": "8"
+    },
+    {
+      "name": "static adsense script in <head> qr/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static canonical qr/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static hub.js qr/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static footer has all 11 tools qr/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static FAQ JSON-LD qr/index.html has 8 Qs (6~8)",
+      "ok": true,
+      "detail": "8"
+    },
+    {
+      "name": "static FAQ JSON-LD matches visible FAQ qr/index.html",
+      "ok": true,
+      "detail": "['만든 QR 코드에 유효기간이 있나요?', '상업적으로 사용해도 되나요?']"
+    },
+    {
+      "name": "static adsense script in <head> random/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static canonical random/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static hub.js random/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static footer has all 11 tools random/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static FAQ JSON-LD random/index.html has 8 Qs (6~8)",
+      "ok": true,
+      "detail": "8"
+    },
+    {
+      "name": "static adsense script in <head> roulette/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static canonical roulette/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static hub.js roulette/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static footer has all 11 tools roulette/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static FAQ JSON-LD roulette/index.html has 8 Qs (6~8)",
+      "ok": true,
+      "detail": "8"
+    },
+    {
+      "name": "static FAQ JSON-LD matches visible FAQ roulette/index.html",
+      "ok": true,
+      "detail": "['비율(가중치)은 어떻게 계산되나요?', '결과는 정말 무작위인가요?']"
+    },
+    {
+      "name": "static adsense script in <head> team/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static canonical team/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static hub.js team/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static footer has all 11 tools team/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static FAQ JSON-LD team/index.html has 8 Qs (6~8)",
+      "ok": true,
+      "detail": "8"
+    },
+    {
+      "name": "static FAQ JSON-LD matches visible FAQ team/index.html",
+      "ok": true,
+      "detail": "['실력 점수는 어떻게 입력하나요?', '이름 앞의 *은 무슨 뜻인가요?']"
+    },
+    {
+      "name": "static adsense script in <head> timer/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static canonical timer/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static hub.js timer/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static footer has all 11 tools timer/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static FAQ JSON-LD timer/index.html has 8 Qs (6~8)",
+      "ok": true,
+      "detail": "8"
+    },
+    {
+      "name": "static roulette has guide/tips/FAQ sections",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static roulette related cards 3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static team has guide/tips/FAQ sections",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static team related cards 3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static dday has guide/tips/FAQ sections",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static dday related cards 3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static qr has guide/tips/FAQ sections",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static qr related cards 3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static percent has guide/tips/FAQ sections",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static percent related cards 3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static ads.txt intact",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static robots.txt sitemap + allow",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static sitemap has /pinball/",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static sitemap has /ladder/",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static sitemap has /roulette/",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static sitemap has /team/",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static sitemap has /random/",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static sitemap has /timer/",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static sitemap has /dday/",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static sitemap has /calc/",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static sitemap has /percent/",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static sitemap has /charcount/",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "static sitemap has /qr/",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] home title",
+      "ok": true,
+      "detail": "픽툴즈 — 사다리타기·룰렛·팀 나누기·D-Day·QR·계산기 무료 도구 11가지"
+    },
+    {
+      "name": "[mobile] home 11 tool cards",
+      "ok": true,
+      "detail": "11"
     },
     {
       "name": "[mobile] home search filter",
@@ -21,7 +586,7 @@
     {
       "name": "[mobile] home search reset",
       "ok": true,
-      "detail": ""
+      "detail": "11"
     },
     {
       "name": "[mobile] home search finds pinball",
@@ -56,17 +621,17 @@
     {
       "name": "[mobile] ladder 4 pairs",
       "ok": true,
-      "detail": "['민수\\n→\\n한턱 쏘기', '지은\\n→\\n패스', '도윤\\n→\\n패스', '서연\\n→\\n패스']"
+      "detail": "['민수\\n→\\n패스', '지은\\n→\\n패스', '도윤\\n→\\n패스', '서연\\n→\\n한턱 쏘기']"
     },
     {
       "name": "[mobile] ladder is a permutation",
       "ok": true,
-      "detail": "[0, 1, 2, 3]"
+      "detail": "[2, 3, 1, 0]"
     },
     {
       "name": "[mobile] ladder pairs=all players",
       "ok": true,
-      "detail": "['한턱 쏘기', '패스', '패스', '패스']"
+      "detail": "['패스', '패스', '패스', '한턱 쏘기']"
     },
     {
       "name": "[mobile] ladder state count",
@@ -91,7 +656,7 @@
     {
       "name": "[mobile] ladder share link",
       "ok": true,
-      "detail": "http://127.0.0.1:37089/ladder/?d=eyJjb3VudCI6NiwibmFtZXMiOlsi7YWM7Iqk7YSwIiwi7KeA7J2AIiwi64-E7JykIiwi7ISc7JewIiwi7ZWY64q"
+      "detail": "http://127.0.0.1:52177/ladder/?d=eyJjb3VudCI6NiwibmFtZXMiOlsi7YWM7Iqk7YSwIiwi7KeA7J2AIiwi64-E7JykIiwi7ISc7JewIiwi7ZWY64q"
     },
     {
       "name": "[mobile] ladder share restores names",
@@ -141,12 +706,12 @@
     {
       "name": "[mobile] pinball all finished",
       "ok": true,
-      "detail": "{'running': True, 'done': True, 'finished': 4, 't': 40.83, 'mode': 'first', 'nth': 2, 'winner': '서연', 'slow': 1}"
+      "detail": "{'running': True, 'done': True, 'finished': 4, 't': 35.13, 'mode': 'first', 'nth': 2, 'winner': '민수', 'slow': 1}"
     },
     {
       "name": "[mobile] pinball winner known",
       "ok": true,
-      "detail": "{'running': True, 'done': True, 'finished': 4, 't': 40.83, 'mode': 'first', 'nth': 2, 'winner': '서연', 'slow': 1}"
+      "detail": "{'running': True, 'done': True, 'finished': 4, 't': 35.13, 'mode': 'first', 'nth': 2, 'winner': '민수', 'slow': 1}"
     },
     {
       "name": "[mobile] pinball winner banner",
@@ -156,7 +721,7 @@
     {
       "name": "[mobile] pinball winner name shown",
       "ok": true,
-      "detail": "1등 당첨\n서연\n골인!"
+      "detail": "1등 당첨\n민수\n골인!"
     },
     {
       "name": "[mobile] pinball 4 result chips",
@@ -166,12 +731,12 @@
     {
       "name": "[mobile] pinball rank sorted by finish",
       "ok": true,
-      "detail": "['서연', '지은', '도윤', '민수']"
+      "detail": "['민수', '도윤', '지은', '서연']"
     },
     {
       "name": "[mobile] pinball winner stays in status after EN",
       "ok": true,
-      "detail": "Winner: 서연"
+      "detail": "Winner: 민수"
     },
     {
       "name": "[mobile] pinball map switch to wheel",
@@ -206,7 +771,7 @@
     {
       "name": "[mobile] pinball last-place winner",
       "ok": true,
-      "detail": "[{'running': True, 'done': True, 'finished': 4, 't': 29.97, 'mode': 'last', 'nth': 2, 'winner': '민수', 'slow': 1}, '민수']"
+      "detail": "[{'running': True, 'done': True, 'finished': 4, 't': 33.83, 'mode': 'last', 'nth': 2, 'winner': '도윤', 'slow': 1}, '도윤']"
     },
     {
       "name": "[mobile] pinball last banner text",
@@ -226,17 +791,17 @@
     {
       "name": "[mobile] pinball share link",
       "ok": true,
-      "detail": "http://127.0.0.1:37089/pinball/?d=eyJ0Ijoi66-87IiYLCDsp4DsnYAsIOuPhOycpCwg7ISc7JewIiwibSI6Imxhc3QiLCJwIjoid2hlZWwiLCJ2Ij"
+      "detail": "http://127.0.0.1:52177/pinball/?d=eyJ0Ijoi66-87IiYLCDsp4DsnYAsIOuPhOycpCwg7ISc7JewIiwibSI6Imxhc3QiLCJwIjoid2hlZWwiLCJ2Ij"
     },
     {
       "name": "[mobile] pinball share restores",
       "ok": true,
-      "detail": "{'text': '민수, 지은, 도윤, 서연', 'mode': 'last', 'map': 'wheel', 'speed': 2, 'seed': 708334004, 'nth': 2}"
+      "detail": "{'text': '민수, 지은, 도윤, 서연', 'mode': 'last', 'map': 'wheel', 'speed': 2, 'seed': 767499397, 'nth': 2}"
     },
     {
       "name": "[mobile] pinball autosave restores",
       "ok": true,
-      "detail": "{'text': '민수, 지은, 도윤, 서연', 'mode': 'last', 'map': 'wheel', 'speed': 2, 'seed': 708334004, 'nth': 2}"
+      "detail": "{'text': '민수, 지은, 도윤, 서연', 'mode': 'last', 'map': 'wheel', 'speed': 2, 'seed': 767499397, 'nth': 2}"
     },
     {
       "name": "[mobile] pinball console",
@@ -261,7 +826,7 @@
     {
       "name": "[mobile] draw no duplicates",
       "ok": true,
-      "detail": "[['7', '11', '16', '22', '33', '40'], ['23', '26', '28', '30', '39', '41']]"
+      "detail": "[['5', '16', '25', '26', '35', '45'], ['11', '14', '20', '30', '32', '42']]"
     },
     {
       "name": "[mobile] team cards",
@@ -396,7 +961,7 @@
     {
       "name": "[mobile] EN hero",
       "ok": true,
-      "detail": "Six free tools\nthat open in one tap"
+      "detail": "Eleven free tools\nthat open in one tap"
     },
     {
       "name": "[mobile] EN html lang",
@@ -406,7 +971,7 @@
     {
       "name": "[mobile] EN title",
       "ok": true,
-      "detail": "PickTools — Free Ladder, Roulette, Pinball, Timer & Calculator Tools"
+      "detail": "PickTools — 11 Free Tools: Ladder, Wheel, Teams, D-Day, QR & Calculators"
     },
     {
       "name": "[mobile] EN card label",
@@ -440,6 +1005,31 @@
     },
     {
       "name": "[mobile] EN no raw keys on charcount",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[mobile] EN no raw keys on roulette",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[mobile] EN no raw keys on team",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[mobile] EN no raw keys on dday",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[mobile] EN no raw keys on qr",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[mobile] EN no raw keys on percent",
       "ok": true,
       "detail": "[]"
     },
@@ -516,12 +1106,12 @@
     {
       "name": "[desktop] home title",
       "ok": true,
-      "detail": "픽툴즈 — 사다리타기·룰렛·핀볼·타이머·계산기 무료 도구"
+      "detail": "픽툴즈 — 사다리타기·룰렛·팀 나누기·D-Day·QR·계산기 무료 도구 11가지"
     },
     {
-      "name": "[desktop] home 6 tool cards",
+      "name": "[desktop] home 11 tool cards",
       "ok": true,
-      "detail": "6"
+      "detail": "11"
     },
     {
       "name": "[desktop] home search filter",
@@ -531,7 +1121,7 @@
     {
       "name": "[desktop] home search reset",
       "ok": true,
-      "detail": ""
+      "detail": "11"
     },
     {
       "name": "[desktop] home search finds pinball",
@@ -566,17 +1156,17 @@
     {
       "name": "[desktop] ladder 4 pairs",
       "ok": true,
-      "detail": "['민수\\n→\\n한턱 쏘기', '지은\\n→\\n패스', '도윤\\n→\\n패스', '서연\\n→\\n패스']"
+      "detail": "['민수\\n→\\n패스', '지은\\n→\\n패스', '도윤\\n→\\n한턱 쏘기', '서연\\n→\\n패스']"
     },
     {
       "name": "[desktop] ladder is a permutation",
       "ok": true,
-      "detail": "[0, 1, 3, 2]"
+      "detail": "[3, 1, 0, 2]"
     },
     {
       "name": "[desktop] ladder pairs=all players",
       "ok": true,
-      "detail": "['한턱 쏘기', '패스', '패스', '패스']"
+      "detail": "['패스', '패스', '한턱 쏘기', '패스']"
     },
     {
       "name": "[desktop] ladder state count",
@@ -601,7 +1191,7 @@
     {
       "name": "[desktop] ladder share link",
       "ok": true,
-      "detail": "http://127.0.0.1:37089/ladder/?d=eyJjb3VudCI6NiwibmFtZXMiOlsi7YWM7Iqk7YSwIiwi7KeA7J2AIiwi64-E7JykIiwi7ISc7JewIiwi7ZWY64q"
+      "detail": "http://127.0.0.1:52177/ladder/?d=eyJjb3VudCI6NiwibmFtZXMiOlsi7YWM7Iqk7YSwIiwi7KeA7J2AIiwi64-E7JykIiwi7ISc7JewIiwi7ZWY64q"
     },
     {
       "name": "[desktop] ladder share restores names",
@@ -651,12 +1241,12 @@
     {
       "name": "[desktop] pinball all finished",
       "ok": true,
-      "detail": "{'running': True, 'done': True, 'finished': 4, 't': 35.66, 'mode': 'first', 'nth': 2, 'winner': '지은', 'slow': 1}"
+      "detail": "{'running': True, 'done': True, 'finished': 4, 't': 39.93, 'mode': 'first', 'nth': 2, 'winner': '민수', 'slow': 1}"
     },
     {
       "name": "[desktop] pinball winner known",
       "ok": true,
-      "detail": "{'running': True, 'done': True, 'finished': 4, 't': 35.66, 'mode': 'first', 'nth': 2, 'winner': '지은', 'slow': 1}"
+      "detail": "{'running': True, 'done': True, 'finished': 4, 't': 39.93, 'mode': 'first', 'nth': 2, 'winner': '민수', 'slow': 1}"
     },
     {
       "name": "[desktop] pinball winner banner",
@@ -666,7 +1256,7 @@
     {
       "name": "[desktop] pinball winner name shown",
       "ok": true,
-      "detail": "1등 당첨\n지은\n골인!"
+      "detail": "1등 당첨\n민수\n골인!"
     },
     {
       "name": "[desktop] pinball 4 result chips",
@@ -676,12 +1266,12 @@
     {
       "name": "[desktop] pinball rank sorted by finish",
       "ok": true,
-      "detail": "['지은', '민수', '도윤', '서연']"
+      "detail": "['민수', '서연', '지은', '도윤']"
     },
     {
       "name": "[desktop] pinball winner stays in status after EN",
       "ok": true,
-      "detail": "Winner: 지은"
+      "detail": "Winner: 민수"
     },
     {
       "name": "[desktop] pinball map switch to wheel",
@@ -716,7 +1306,7 @@
     {
       "name": "[desktop] pinball last-place winner",
       "ok": true,
-      "detail": "[{'running': True, 'done': True, 'finished': 4, 't': 30.87, 'mode': 'last', 'nth': 2, 'winner': '민수', 'slow': 1}, '민수']"
+      "detail": "[{'running': True, 'done': True, 'finished': 4, 't': 31.4, 'mode': 'last', 'nth': 2, 'winner': '서연', 'slow': 1}, '서연']"
     },
     {
       "name": "[desktop] pinball last banner text",
@@ -736,17 +1326,17 @@
     {
       "name": "[desktop] pinball share link",
       "ok": true,
-      "detail": "http://127.0.0.1:37089/pinball/?d=eyJ0Ijoi66-87IiYLCDsp4DsnYAsIOuPhOycpCwg7ISc7JewIiwibSI6Imxhc3QiLCJwIjoid2hlZWwiLCJ2Ij"
+      "detail": "http://127.0.0.1:52177/pinball/?d=eyJ0Ijoi66-87IiYLCDsp4DsnYAsIOuPhOycpCwg7ISc7JewIiwibSI6Imxhc3QiLCJwIjoid2hlZWwiLCJ2Ij"
     },
     {
       "name": "[desktop] pinball share restores",
       "ok": true,
-      "detail": "{'text': '민수, 지은, 도윤, 서연', 'mode': 'last', 'map': 'wheel', 'speed': 2, 'seed': 663183635, 'nth': 2}"
+      "detail": "{'text': '민수, 지은, 도윤, 서연', 'mode': 'last', 'map': 'wheel', 'speed': 2, 'seed': 1826356892, 'nth': 2}"
     },
     {
       "name": "[desktop] pinball autosave restores",
       "ok": true,
-      "detail": "{'text': '민수, 지은, 도윤, 서연', 'mode': 'last', 'map': 'wheel', 'speed': 2, 'seed': 663183635, 'nth': 2}"
+      "detail": "{'text': '민수, 지은, 도윤, 서연', 'mode': 'last', 'map': 'wheel', 'speed': 2, 'seed': 1826356892, 'nth': 2}"
     },
     {
       "name": "[desktop] pinball console",
@@ -761,7 +1351,7 @@
     {
       "name": "[desktop] roulette spin winner",
       "ok": true,
-      "detail": "당첨! 짜장면"
+      "detail": "당첨! 김치찌개"
     },
     {
       "name": "[desktop] draw 6 balls",
@@ -771,7 +1361,7 @@
     {
       "name": "[desktop] draw no duplicates",
       "ok": true,
-      "detail": "[['1', '7', '9', '12', '34', '38'], ['2', '11', '17', '23', '31', '45']]"
+      "detail": "[['12', '19', '32', '38', '39', '42'], ['5', '14', '21', '23', '27', '28']]"
     },
     {
       "name": "[desktop] team cards",
@@ -906,7 +1496,7 @@
     {
       "name": "[desktop] EN hero",
       "ok": true,
-      "detail": "Six free tools\nthat open in one tap"
+      "detail": "Eleven free tools\nthat open in one tap"
     },
     {
       "name": "[desktop] EN html lang",
@@ -916,7 +1506,7 @@
     {
       "name": "[desktop] EN title",
       "ok": true,
-      "detail": "PickTools — Free Ladder, Roulette, Pinball, Timer & Calculator Tools"
+      "detail": "PickTools — 11 Free Tools: Ladder, Wheel, Teams, D-Day, QR & Calculators"
     },
     {
       "name": "[desktop] EN card label",
@@ -950,6 +1540,31 @@
     },
     {
       "name": "[desktop] EN no raw keys on charcount",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[desktop] EN no raw keys on roulette",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[desktop] EN no raw keys on team",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[desktop] EN no raw keys on dday",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[desktop] EN no raw keys on qr",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[desktop] EN no raw keys on percent",
       "ok": true,
       "detail": "[]"
     },
@@ -994,59 +1609,1864 @@
       "detail": ""
     },
     {
-      "name": "link 200 /assets/favicon.svg",
+      "name": "[mobile] pinball share bar",
       "ok": true,
-      "detail": "http://127.0.0.1:51325/assets/favicon.svg"
+      "detail": ""
     },
     {
-      "name": "link 200 /assets/css/style.css",
+      "name": "[mobile] pinball fav toggle",
       "ok": true,
-      "detail": "http://127.0.0.1:51325/assets/css/style.css"
+      "detail": ""
     },
     {
-      "name": "link 200 /",
+      "name": "[mobile] pinball related 3 cards",
       "ok": true,
-      "detail": "http://127.0.0.1:51325/"
+      "detail": ""
     },
     {
-      "name": "link 200 /about.html",
+      "name": "[mobile] pinball related links valid",
       "ok": true,
-      "detail": "http://127.0.0.1:51325/about.html"
+      "detail": ""
     },
     {
-      "name": "link 200 /privacy.html",
+      "name": "[mobile] pinball no horizontal overflow",
       "ok": true,
-      "detail": "http://127.0.0.1:51325/privacy.html"
+      "detail": "[390, 390]"
     },
     {
-      "name": "link 200 /pinball",
+      "name": "[mobile] pinball console clean",
       "ok": true,
-      "detail": "http://127.0.0.1:51325/pinball"
+      "detail": ""
     },
     {
-      "name": "link 200 /ladder",
+      "name": "[mobile] ladder share bar",
       "ok": true,
-      "detail": "http://127.0.0.1:51325/ladder"
+      "detail": ""
     },
     {
-      "name": "link 200 /random",
+      "name": "[mobile] ladder fav toggle",
       "ok": true,
-      "detail": "http://127.0.0.1:51325/random"
+      "detail": ""
     },
     {
-      "name": "link 200 /timer",
+      "name": "[mobile] ladder related 3 cards",
       "ok": true,
-      "detail": "http://127.0.0.1:51325/timer"
+      "detail": ""
     },
     {
-      "name": "link 200 /calc",
+      "name": "[mobile] ladder related links valid",
       "ok": true,
-      "detail": "http://127.0.0.1:51325/calc"
+      "detail": ""
     },
     {
-      "name": "link 200 /charcount",
+      "name": "[mobile] ladder no horizontal overflow",
       "ok": true,
-      "detail": "http://127.0.0.1:51325/charcount"
+      "detail": "[390, 390]"
+    },
+    {
+      "name": "[mobile] ladder console clean",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] roulette share bar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] roulette fav toggle",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] roulette related 3 cards",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] roulette related links valid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] roulette no horizontal overflow",
+      "ok": true,
+      "detail": "[390, 390]"
+    },
+    {
+      "name": "[mobile] roulette console clean",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] team share bar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] team fav toggle",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] team related 3 cards",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] team related links valid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] team no horizontal overflow",
+      "ok": true,
+      "detail": "[390, 390]"
+    },
+    {
+      "name": "[mobile] team console clean",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] random share bar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] random fav toggle",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] random related 3 cards",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] random related links valid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] random no horizontal overflow",
+      "ok": true,
+      "detail": "[390, 390]"
+    },
+    {
+      "name": "[mobile] random console clean",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] timer share bar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] timer fav toggle",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] timer related 3 cards",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] timer related links valid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] timer no horizontal overflow",
+      "ok": true,
+      "detail": "[390, 390]"
+    },
+    {
+      "name": "[mobile] timer console clean",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] dday share bar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] dday fav toggle",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] dday related 3 cards",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] dday related links valid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] dday no horizontal overflow",
+      "ok": true,
+      "detail": "[390, 390]"
+    },
+    {
+      "name": "[mobile] dday console clean",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] calc share bar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] calc fav toggle",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] calc related 3 cards",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] calc related links valid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] calc no horizontal overflow",
+      "ok": true,
+      "detail": "[390, 390]"
+    },
+    {
+      "name": "[mobile] calc console clean",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] percent share bar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] percent fav toggle",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] percent related 3 cards",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] percent related links valid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] percent no horizontal overflow",
+      "ok": true,
+      "detail": "[390, 390]"
+    },
+    {
+      "name": "[mobile] percent console clean",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] charcount share bar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] charcount fav toggle",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] charcount related 3 cards",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] charcount related links valid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] charcount no horizontal overflow",
+      "ok": true,
+      "detail": "[390, 390]"
+    },
+    {
+      "name": "[mobile] charcount console clean",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] qr share bar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] qr fav toggle",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] qr related 3 cards",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] qr related links valid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] qr no horizontal overflow",
+      "ok": true,
+      "detail": "[390, 390]"
+    },
+    {
+      "name": "[mobile] qr console clean",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] home recent shows visited tools",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "name": "[mobile] home recent newest first (qr)",
+      "ok": true,
+      "detail": "qr"
+    },
+    {
+      "name": "[mobile] home category time -> timer, dday",
+      "ok": true,
+      "detail": "['dday', 'timer']"
+    },
+    {
+      "name": "[mobile] home tool count label",
+      "ok": true,
+      "detail": "2개 도구"
+    },
+    {
+      "name": "[mobile] home category draw -> 5",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] home search+category combine",
+      "ok": true,
+      "detail": "['ladder', 'team', 'random']"
+    },
+    {
+      "name": "[mobile] home search QR",
+      "ok": true,
+      "detail": "['qr']"
+    },
+    {
+      "name": "[mobile] home search 디데이",
+      "ok": true,
+      "detail": "['dday']"
+    },
+    {
+      "name": "[mobile] home fav shelf after star",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] home fav persists after reload",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] home shelves EN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] tool page shows favourited",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] fav removed from tool page",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] recent clear",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] home console",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] roulette title",
+      "ok": true,
+      "detail": "원판 룰렛 돌리기 — 비율(가중치)·결과 기록·효과음 | 픽툴즈"
+    },
+    {
+      "name": "[mobile] roulette default 8 items",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] roulette preset yes/no",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] roulette weight 3:1 -> 75%",
+      "ok": true,
+      "detail": "0.75"
+    },
+    {
+      "name": "[mobile] roulette odds text",
+      "ok": true,
+      "detail": "확률: 예 75% · 아니오 25%"
+    },
+    {
+      "name": "[mobile] roulette pointer matches winner (12 spins)",
+      "ok": true,
+      "detail": "{'예': 10, '아니오': 2}"
+    },
+    {
+      "name": "[mobile] roulette result banner",
+      "ok": true,
+      "detail": "🎉 예 당첨!"
+    },
+    {
+      "name": "[mobile] roulette history 12",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] roulette history chips",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] roulette weighted sampling ~75%",
+      "ok": true,
+      "detail": "0.718"
+    },
+    {
+      "name": "[mobile] roulette remove-winner shrinks list",
+      "ok": true,
+      "detail": "[6, 5]"
+    },
+    {
+      "name": "[mobile] roulette autosave (items, sound off, remove on)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] roulette share link",
+      "ok": true,
+      "detail": "http://127.0.0.1:52177/roulette/?d=eyJpIjpbWyLrhbjrnpgg7ZWcIOqzoSIsMV0sWyLsu6TtlLwg7I-Y6riwIiwxXSxbI"
+    },
+    {
+      "name": "[mobile] roulette share restores items",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] roulette copy result",
+      "ok": true,
+      "detail": "🎯 원판 룰렛 돌리기 — 🎉 노래 한 곡 당첨!\nhttp://127.0.0.1:52177/roulette/?d=eyJpIjpbWyLrhbjrnpgg7ZWcIOqzoSIsMV0sWyLsu6TtlLwg7I-Y6riwIi"
+    },
+    {
+      "name": "[mobile] roulette console",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] team title",
+      "ok": true,
+      "detail": "팀 나누기 · 조 짜기 — 실력 밸런스·조장 분산·카톡 복사 | 픽툴즈"
+    },
+    {
+      "name": "[mobile] team count label",
+      "ok": true,
+      "detail": "10명 → 3팀"
+    },
+    {
+      "name": "[mobile] team 3 teams, 10 people",
+      "ok": true,
+      "detail": "[3, 4, 3]"
+    },
+    {
+      "name": "[mobile] team sizes differ <=1",
+      "ok": true,
+      "detail": "[3, 4, 3]"
+    },
+    {
+      "name": "[mobile] team captains spread (<=1 per team)",
+      "ok": true,
+      "detail": "[1, 1, 0]"
+    },
+    {
+      "name": "[mobile] team skill balance (max total gap over 30 runs <= 4)",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "[mobile] team cards rendered",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] team chat copy format",
+      "ok": true,
+      "detail": "[팀 나누기 결과] 10명 · 3팀\n1팀 (3명): 👑서연, 지은, 도윤\n2팀 (4명): 👑민수, 시우, 하늘, 유나\n3팀 (3명): 예린, 준호, 태오\n\nhttp://127.0.0.1:52177/team/?d=ey"
+    },
+    {
+      "name": "[mobile] team size mode label",
+      "ok": true,
+      "detail": "10명 → 3팀"
+    },
+    {
+      "name": "[mobile] team colour names",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] team autosave restores result + mode",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] team share link restores teams",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] team console",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] dday title",
+      "ok": true,
+      "detail": "D-Day 계산기 — 디데이·100일·전역일·만 나이·영업일 | 픽툴즈"
+    },
+    {
+      "name": "[mobile] dday D-10",
+      "ok": true,
+      "detail": "D-10"
+    },
+    {
+      "name": "[mobile] dday D-Day",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] dday D+5",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] dday add 100 days",
+      "ok": true,
+      "detail": "100일 뒤 → 2027년 3월 25일 (목)"
+    },
+    {
+      "name": "[mobile] anniv 100th day = 2026-04-10",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] anniv 1st year = 2027-01-01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] army discharge 2027-07-04",
+      "ok": true,
+      "detail": "2027년 7월 4일 (일)"
+    },
+    {
+      "name": "[mobile] air force discharge 2027-10-04",
+      "ok": true,
+      "detail": "2027년 10월 4일 (월)"
+    },
+    {
+      "name": "[mobile] age leapling before Mar 1 = 25",
+      "ok": true,
+      "detail": "25세"
+    },
+    {
+      "name": "[mobile] age leapling on Mar 1 = 26",
+      "ok": true,
+      "detail": "26세"
+    },
+    {
+      "name": "[mobile] business days Sep22~Oct9 2026 = 10 (Chuseok, sub, Hangul)",
+      "ok": true,
+      "detail": "{'work': 10, 'weekend': 4, 'hol': 4, 'list': [20720, 20721, 20731, 20735], 'partial': False}"
+    },
+    {
+      "name": "[mobile] between total 18 days",
+      "ok": true,
+      "detail": "18일"
+    },
+    {
+      "name": "[mobile] between shows holidays",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] dday share link",
+      "ok": true,
+      "detail": "http://127.0.0.1:52177/dday/?s=eyJkZFRhcmdldCI6IjIwMjYtMTItMTAiLCJkZEJhc2UiOiIyMDI2LTEyLTE1IiwiZGRUaXRsZSI6IiIsImFkZE4iO"
+    },
+    {
+      "name": "[mobile] dday share restores tab + dates",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] dday autosave",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] dday copy result",
+      "ok": true,
+      "detail": "2026-09-21 ~ 2026-10-09: 18일 · 영업일 10일\nhttp://127.0.0.1:52177/dday/?s=eyJkZFRhcmdldCI6IjIwMjYtMTItMT"
+    },
+    {
+      "name": "[mobile] dday console",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] qr title",
+      "ok": true,
+      "detail": "QR 코드 생성기 — URL·텍스트·와이파이 QR 무료 만들기, PNG/SVG 저장 | 픽툴즈"
+    },
+    {
+      "name": "[mobile] qr url gets https://",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] qr url decodes (jsQR)",
+      "ok": true,
+      "detail": "https://onepicktools.com/dday/"
+    },
+    {
+      "name": "[mobile] qr korean text decodes",
+      "ok": true,
+      "detail": "픽툴즈 QR 테스트 ✅ 123"
+    },
+    {
+      "name": "[mobile] qr wifi payload escaped",
+      "ok": true,
+      "detail": "WIFI:T:WPA;S:Cafe\\;5G;P:pa\\:ss\\\\word;;"
+    },
+    {
+      "name": "[mobile] qr wifi decodes",
+      "ok": true,
+      "detail": "WIFI:T:WPA;S:Cafe\\;5G;P:pa\\:ss\\\\word;;"
+    },
+    {
+      "name": "[mobile] qr wifi password NOT stored",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] qr share link excludes password",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] qr EC H meta",
+      "ok": true,
+      "detail": "버전 5 · 37×37칸 · 38바이트 · 오류 복원 H"
+    },
+    {
+      "name": "[mobile] qr low-contrast warning",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] qr contrast warning clears",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] qr PNG download",
+      "ok": true,
+      "detail": "qr-wifi-20261220.png"
+    },
+    {
+      "name": "[mobile] qr PNG is a PNG",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] qr SVG download",
+      "ok": true,
+      "detail": "qr-wifi-20261220.svg"
+    },
+    {
+      "name": "[mobile] qr too-long message",
+      "ok": true,
+      "detail": "내용이 너무 길어 QR 코드 하나에 담을 수 없어요. 오류 복원을 L로 낮추거나 내용을 줄여 주세요."
+    },
+    {
+      "name": "[mobile] qr console",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] percent title",
+      "ok": true,
+      "detail": "퍼센트 계산기 — 할인율·증감률·가성비(100g당)·부가세 단가 | 픽툴즈"
+    },
+    {
+      "name": "[mobile] 15% of 200 = 30",
+      "ok": true,
+      "detail": "= 30\n200 × 15 ÷ 100"
+    },
+    {
+      "name": "[mobile] 30 is 25% of 120",
+      "ok": true,
+      "detail": "= 25%\n30 ÷ 120 × 100"
+    },
+    {
+      "name": "[mobile] 150 -> 100 = -33.33%",
+      "ok": true,
+      "detail": "-33.33% 감소\n차이 -50 · 0.6667배"
+    },
+    {
+      "name": "[mobile] stacked discount 72,000원",
+      "ok": true,
+      "detail": "72,000원"
+    },
+    {
+      "name": "[mobile] stacked discount 28%",
+      "ok": true,
+      "detail": "28,000원 절약 · 총 28% 할인"
+    },
+    {
+      "name": "[mobile] reverse discount 30%",
+      "ok": true,
+      "detail": "30% 할인\n차액 15,000원"
+    },
+    {
+      "name": "[mobile] unit price per 100ml (550원)",
+      "ok": true,
+      "detail": "550원"
+    },
+    {
+      "name": "[mobile] unit best highlighted",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] unit mixed units warning",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] vat incl total 99,000원",
+      "ok": true,
+      "detail": "99,000원"
+    },
+    {
+      "name": "[mobile] vat incl split 90,000 + 9,000",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] vat excl total 108,900원",
+      "ok": true,
+      "detail": "108,900원"
+    },
+    {
+      "name": "[mobile] percent copy result",
+      "ok": true,
+      "detail": "공급가액 99,000원 + 부가세 9,900원 = 합계 108,900원\nhttp://127.0.0.1:52177/percent/?s=eyJwY0ExIjoiMjAwIiwicGNCMS"
+    },
+    {
+      "name": "[mobile] percent share restores discount",
+      "ok": true,
+      "detail": "72,000원"
+    },
+    {
+      "name": "[mobile] percent autosave",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] percent console",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] random hub share ?s=",
+      "ok": true,
+      "detail": "http://127.0.0.1:52177/random/?s=eyJ3aGVlbEl0ZW1zIjoi7IKs6rO8XG7rsJTrgpjrgphcbuyytOumrCIsImRyYXdNaW4"
+    },
+    {
+      "name": "[mobile] random share restores wheel",
+      "ok": true,
+      "detail": "사과\n바나나\n체리"
+    },
+    {
+      "name": "[mobile] calc share restores salary",
+      "ok": true,
+      "detail": "5,500"
+    },
+    {
+      "name": "[mobile] calc hub copy",
+      "ok": true,
+      "detail": "월 실수령액 (예상): 3,815,928원\n월 세전 급여: 4,583,333원\n국민연금 (4.75%): -208,200원\n건강보험 (3.595%"
+    },
+    {
+      "name": "[mobile] charcount hub copy summary",
+      "ok": true,
+      "detail": "글자수 9자 (공백 제외 8자) · UTF-8 25바이트\nhttp://127.0.0.1:52177/charcount/"
+    },
+    {
+      "name": "[mobile] timer remembers last duration",
+      "ok": true,
+      "detail": "05:00"
+    },
+    {
+      "name": "[mobile] timer hub copy",
+      "ok": true,
+      "detail": "⏱ 타이머 · 뽀모도로 · 스톱워치 05:00\nhttp://127.0.0.1:52177/timer/"
+    },
+    {
+      "name": "[mobile] existing tools console",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] roulette EN h1",
+      "ok": true,
+      "detail": "Spin the wheel"
+    },
+    {
+      "name": "[mobile] roulette EN no Korean left",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[mobile] roulette EN share bar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] team EN h1",
+      "ok": true,
+      "detail": "Team generator"
+    },
+    {
+      "name": "[mobile] team EN no Korean left",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[mobile] team EN share bar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] dday EN h1",
+      "ok": true,
+      "detail": "D-Day & date calculator"
+    },
+    {
+      "name": "[mobile] dday EN no Korean left",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[mobile] dday EN share bar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] qr EN h1",
+      "ok": true,
+      "detail": "QR code generator"
+    },
+    {
+      "name": "[mobile] qr EN no Korean left",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[mobile] qr EN share bar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] percent EN h1",
+      "ok": true,
+      "detail": "Percentage & discount calculator"
+    },
+    {
+      "name": "[mobile] percent EN no Korean left",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[mobile] percent EN share bar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[mobile] EN new tools console",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] pinball share bar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] pinball fav toggle",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] pinball related 3 cards",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] pinball related links valid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] pinball no horizontal overflow",
+      "ok": true,
+      "detail": "[1280, 1280]"
+    },
+    {
+      "name": "[desktop] pinball console clean",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] ladder share bar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] ladder fav toggle",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] ladder related 3 cards",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] ladder related links valid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] ladder no horizontal overflow",
+      "ok": true,
+      "detail": "[1280, 1280]"
+    },
+    {
+      "name": "[desktop] ladder console clean",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] roulette share bar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] roulette fav toggle",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] roulette related 3 cards",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] roulette related links valid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] roulette no horizontal overflow",
+      "ok": true,
+      "detail": "[1280, 1280]"
+    },
+    {
+      "name": "[desktop] roulette console clean",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] team share bar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] team fav toggle",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] team related 3 cards",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] team related links valid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] team no horizontal overflow",
+      "ok": true,
+      "detail": "[1280, 1280]"
+    },
+    {
+      "name": "[desktop] team console clean",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] random share bar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] random fav toggle",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] random related 3 cards",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] random related links valid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] random no horizontal overflow",
+      "ok": true,
+      "detail": "[1280, 1280]"
+    },
+    {
+      "name": "[desktop] random console clean",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] timer share bar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] timer fav toggle",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] timer related 3 cards",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] timer related links valid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] timer no horizontal overflow",
+      "ok": true,
+      "detail": "[1280, 1280]"
+    },
+    {
+      "name": "[desktop] timer console clean",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] dday share bar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] dday fav toggle",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] dday related 3 cards",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] dday related links valid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] dday no horizontal overflow",
+      "ok": true,
+      "detail": "[1280, 1280]"
+    },
+    {
+      "name": "[desktop] dday console clean",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] calc share bar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] calc fav toggle",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] calc related 3 cards",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] calc related links valid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] calc no horizontal overflow",
+      "ok": true,
+      "detail": "[1280, 1280]"
+    },
+    {
+      "name": "[desktop] calc console clean",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] percent share bar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] percent fav toggle",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] percent related 3 cards",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] percent related links valid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] percent no horizontal overflow",
+      "ok": true,
+      "detail": "[1280, 1280]"
+    },
+    {
+      "name": "[desktop] percent console clean",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] charcount share bar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] charcount fav toggle",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] charcount related 3 cards",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] charcount related links valid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] charcount no horizontal overflow",
+      "ok": true,
+      "detail": "[1280, 1280]"
+    },
+    {
+      "name": "[desktop] charcount console clean",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] qr share bar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] qr fav toggle",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] qr related 3 cards",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] qr related links valid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] qr no horizontal overflow",
+      "ok": true,
+      "detail": "[1280, 1280]"
+    },
+    {
+      "name": "[desktop] qr console clean",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] home recent shows visited tools",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "name": "[desktop] home recent newest first (qr)",
+      "ok": true,
+      "detail": "qr"
+    },
+    {
+      "name": "[desktop] home category time -> timer, dday",
+      "ok": true,
+      "detail": "['dday', 'timer']"
+    },
+    {
+      "name": "[desktop] home tool count label",
+      "ok": true,
+      "detail": "2개 도구"
+    },
+    {
+      "name": "[desktop] home category draw -> 5",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] home search+category combine",
+      "ok": true,
+      "detail": "['ladder', 'team', 'random']"
+    },
+    {
+      "name": "[desktop] home search QR",
+      "ok": true,
+      "detail": "['qr']"
+    },
+    {
+      "name": "[desktop] home search 디데이",
+      "ok": true,
+      "detail": "['dday']"
+    },
+    {
+      "name": "[desktop] home fav shelf after star",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] home fav persists after reload",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] home shelves EN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] tool page shows favourited",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] fav removed from tool page",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] recent clear",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] home console",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] roulette title",
+      "ok": true,
+      "detail": "원판 룰렛 돌리기 — 비율(가중치)·결과 기록·효과음 | 픽툴즈"
+    },
+    {
+      "name": "[desktop] roulette default 8 items",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] roulette preset yes/no",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] roulette weight 3:1 -> 75%",
+      "ok": true,
+      "detail": "0.75"
+    },
+    {
+      "name": "[desktop] roulette odds text",
+      "ok": true,
+      "detail": "확률: 예 75% · 아니오 25%"
+    },
+    {
+      "name": "[desktop] roulette pointer matches winner (12 spins)",
+      "ok": true,
+      "detail": "{'예': 9, '아니오': 3}"
+    },
+    {
+      "name": "[desktop] roulette result banner",
+      "ok": true,
+      "detail": "🎉 예 당첨!"
+    },
+    {
+      "name": "[desktop] roulette history 12",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] roulette history chips",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] roulette weighted sampling ~75%",
+      "ok": true,
+      "detail": "0.7745"
+    },
+    {
+      "name": "[desktop] roulette remove-winner shrinks list",
+      "ok": true,
+      "detail": "[6, 5]"
+    },
+    {
+      "name": "[desktop] roulette autosave (items, sound off, remove on)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] roulette share link",
+      "ok": true,
+      "detail": "http://127.0.0.1:52177/roulette/?d=eyJpIjpbWyLrhbjrnpgg7ZWcIOqzoSIsMV0sWyLsu6TtlLwg7I-Y6riwIiwxXSxbI"
+    },
+    {
+      "name": "[desktop] roulette share restores items",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] roulette copy result",
+      "ok": true,
+      "detail": "🎯 원판 룰렛 돌리기 — 🎉 통과! 당첨!\nhttp://127.0.0.1:52177/roulette/?d=eyJpIjpbWyLrhbjrnpgg7ZWcIOqzoSIsMV0sWyLsu6TtlLwg7I-Y6riwIiwxX"
+    },
+    {
+      "name": "[desktop] roulette console",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] team title",
+      "ok": true,
+      "detail": "팀 나누기 · 조 짜기 — 실력 밸런스·조장 분산·카톡 복사 | 픽툴즈"
+    },
+    {
+      "name": "[desktop] team count label",
+      "ok": true,
+      "detail": "10명 → 3팀"
+    },
+    {
+      "name": "[desktop] team 3 teams, 10 people",
+      "ok": true,
+      "detail": "[3, 4, 3]"
+    },
+    {
+      "name": "[desktop] team sizes differ <=1",
+      "ok": true,
+      "detail": "[3, 4, 3]"
+    },
+    {
+      "name": "[desktop] team captains spread (<=1 per team)",
+      "ok": true,
+      "detail": "[1, 0, 1]"
+    },
+    {
+      "name": "[desktop] team skill balance (max total gap over 30 runs <= 4)",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "name": "[desktop] team cards rendered",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] team chat copy format",
+      "ok": true,
+      "detail": "[팀 나누기 결과] 10명 · 3팀\n1팀 (3명): 👑민수, 도윤, 시우\n2팀 (4명): 👑서연, 지은, 하늘, 유나\n3팀 (3명): 예린, 준호, 태오\n\nhttp://127.0.0.1:52177/team/?d=ey"
+    },
+    {
+      "name": "[desktop] team size mode label",
+      "ok": true,
+      "detail": "10명 → 3팀"
+    },
+    {
+      "name": "[desktop] team colour names",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] team autosave restores result + mode",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] team share link restores teams",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] team console",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] dday title",
+      "ok": true,
+      "detail": "D-Day 계산기 — 디데이·100일·전역일·만 나이·영업일 | 픽툴즈"
+    },
+    {
+      "name": "[desktop] dday D-10",
+      "ok": true,
+      "detail": "D-10"
+    },
+    {
+      "name": "[desktop] dday D-Day",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] dday D+5",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] dday add 100 days",
+      "ok": true,
+      "detail": "100일 뒤 → 2027년 3월 25일 (목)"
+    },
+    {
+      "name": "[desktop] anniv 100th day = 2026-04-10",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] anniv 1st year = 2027-01-01",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] army discharge 2027-07-04",
+      "ok": true,
+      "detail": "2027년 7월 4일 (일)"
+    },
+    {
+      "name": "[desktop] air force discharge 2027-10-04",
+      "ok": true,
+      "detail": "2027년 10월 4일 (월)"
+    },
+    {
+      "name": "[desktop] age leapling before Mar 1 = 25",
+      "ok": true,
+      "detail": "25세"
+    },
+    {
+      "name": "[desktop] age leapling on Mar 1 = 26",
+      "ok": true,
+      "detail": "26세"
+    },
+    {
+      "name": "[desktop] business days Sep22~Oct9 2026 = 10 (Chuseok, sub, Hangul)",
+      "ok": true,
+      "detail": "{'work': 10, 'weekend': 4, 'hol': 4, 'list': [20720, 20721, 20731, 20735], 'partial': False}"
+    },
+    {
+      "name": "[desktop] between total 18 days",
+      "ok": true,
+      "detail": "18일"
+    },
+    {
+      "name": "[desktop] between shows holidays",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] dday share link",
+      "ok": true,
+      "detail": "http://127.0.0.1:52177/dday/?s=eyJkZFRhcmdldCI6IjIwMjYtMTItMTAiLCJkZEJhc2UiOiIyMDI2LTEyLTE1IiwiZGRUaXRsZSI6IiIsImFkZE4iO"
+    },
+    {
+      "name": "[desktop] dday share restores tab + dates",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] dday autosave",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] dday copy result",
+      "ok": true,
+      "detail": "2026-09-21 ~ 2026-10-09: 18일 · 영업일 10일\nhttp://127.0.0.1:52177/dday/?s=eyJkZFRhcmdldCI6IjIwMjYtMTItMT"
+    },
+    {
+      "name": "[desktop] dday console",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] qr title",
+      "ok": true,
+      "detail": "QR 코드 생성기 — URL·텍스트·와이파이 QR 무료 만들기, PNG/SVG 저장 | 픽툴즈"
+    },
+    {
+      "name": "[desktop] qr url gets https://",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] qr url decodes (jsQR)",
+      "ok": true,
+      "detail": "https://onepicktools.com/dday/"
+    },
+    {
+      "name": "[desktop] qr korean text decodes",
+      "ok": true,
+      "detail": "픽툴즈 QR 테스트 ✅ 123"
+    },
+    {
+      "name": "[desktop] qr wifi payload escaped",
+      "ok": true,
+      "detail": "WIFI:T:WPA;S:Cafe\\;5G;P:pa\\:ss\\\\word;;"
+    },
+    {
+      "name": "[desktop] qr wifi decodes",
+      "ok": true,
+      "detail": "WIFI:T:WPA;S:Cafe\\;5G;P:pa\\:ss\\\\word;;"
+    },
+    {
+      "name": "[desktop] qr wifi password NOT stored",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] qr share link excludes password",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] qr EC H meta",
+      "ok": true,
+      "detail": "버전 5 · 37×37칸 · 38바이트 · 오류 복원 H"
+    },
+    {
+      "name": "[desktop] qr low-contrast warning",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] qr contrast warning clears",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] qr PNG download",
+      "ok": true,
+      "detail": "qr-wifi-20261220.png"
+    },
+    {
+      "name": "[desktop] qr PNG is a PNG",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] qr SVG download",
+      "ok": true,
+      "detail": "qr-wifi-20261220.svg"
+    },
+    {
+      "name": "[desktop] qr too-long message",
+      "ok": true,
+      "detail": "내용이 너무 길어 QR 코드 하나에 담을 수 없어요. 오류 복원을 L로 낮추거나 내용을 줄여 주세요."
+    },
+    {
+      "name": "[desktop] qr console",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] percent title",
+      "ok": true,
+      "detail": "퍼센트 계산기 — 할인율·증감률·가성비(100g당)·부가세 단가 | 픽툴즈"
+    },
+    {
+      "name": "[desktop] 15% of 200 = 30",
+      "ok": true,
+      "detail": "= 30\n200 × 15 ÷ 100"
+    },
+    {
+      "name": "[desktop] 30 is 25% of 120",
+      "ok": true,
+      "detail": "= 25%\n30 ÷ 120 × 100"
+    },
+    {
+      "name": "[desktop] 150 -> 100 = -33.33%",
+      "ok": true,
+      "detail": "-33.33% 감소\n차이 -50 · 0.6667배"
+    },
+    {
+      "name": "[desktop] stacked discount 72,000원",
+      "ok": true,
+      "detail": "72,000원"
+    },
+    {
+      "name": "[desktop] stacked discount 28%",
+      "ok": true,
+      "detail": "28,000원 절약 · 총 28% 할인"
+    },
+    {
+      "name": "[desktop] reverse discount 30%",
+      "ok": true,
+      "detail": "30% 할인\n차액 15,000원"
+    },
+    {
+      "name": "[desktop] unit price per 100ml (550원)",
+      "ok": true,
+      "detail": "550원"
+    },
+    {
+      "name": "[desktop] unit best highlighted",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] unit mixed units warning",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] vat incl total 99,000원",
+      "ok": true,
+      "detail": "99,000원"
+    },
+    {
+      "name": "[desktop] vat incl split 90,000 + 9,000",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] vat excl total 108,900원",
+      "ok": true,
+      "detail": "108,900원"
+    },
+    {
+      "name": "[desktop] percent copy result",
+      "ok": true,
+      "detail": "공급가액 99,000원 + 부가세 9,900원 = 합계 108,900원\nhttp://127.0.0.1:52177/percent/?s=eyJwY0ExIjoiMjAwIiwicGNCMS"
+    },
+    {
+      "name": "[desktop] percent share restores discount",
+      "ok": true,
+      "detail": "72,000원"
+    },
+    {
+      "name": "[desktop] percent autosave",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] percent console",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] random hub share ?s=",
+      "ok": true,
+      "detail": "http://127.0.0.1:52177/random/?s=eyJ3aGVlbEl0ZW1zIjoi7IKs6rO8XG7rsJTrgpjrgphcbuyytOumrCIsImRyYXdNaW4"
+    },
+    {
+      "name": "[desktop] random share restores wheel",
+      "ok": true,
+      "detail": "사과\n바나나\n체리"
+    },
+    {
+      "name": "[desktop] calc share restores salary",
+      "ok": true,
+      "detail": "5,500"
+    },
+    {
+      "name": "[desktop] calc hub copy",
+      "ok": true,
+      "detail": "월 실수령액 (예상): 3,815,928원\n월 세전 급여: 4,583,333원\n국민연금 (4.75%): -208,200원\n건강보험 (3.595%"
+    },
+    {
+      "name": "[desktop] charcount hub copy summary",
+      "ok": true,
+      "detail": "글자수 9자 (공백 제외 8자) · UTF-8 25바이트\nhttp://127.0.0.1:52177/charcount/"
+    },
+    {
+      "name": "[desktop] timer remembers last duration",
+      "ok": true,
+      "detail": "05:00"
+    },
+    {
+      "name": "[desktop] timer hub copy",
+      "ok": true,
+      "detail": "⏱ 타이머 · 뽀모도로 · 스톱워치 05:00\nhttp://127.0.0.1:52177/timer/"
+    },
+    {
+      "name": "[desktop] existing tools console",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] roulette EN h1",
+      "ok": true,
+      "detail": "Spin the wheel"
+    },
+    {
+      "name": "[desktop] roulette EN no Korean left",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[desktop] roulette EN share bar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] team EN h1",
+      "ok": true,
+      "detail": "Team generator"
+    },
+    {
+      "name": "[desktop] team EN no Korean left",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[desktop] team EN share bar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] dday EN h1",
+      "ok": true,
+      "detail": "D-Day & date calculator"
+    },
+    {
+      "name": "[desktop] dday EN no Korean left",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[desktop] dday EN share bar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] qr EN h1",
+      "ok": true,
+      "detail": "QR code generator"
+    },
+    {
+      "name": "[desktop] qr EN no Korean left",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[desktop] qr EN share bar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] percent EN h1",
+      "ok": true,
+      "detail": "Percentage & discount calculator"
+    },
+    {
+      "name": "[desktop] percent EN no Korean left",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "[desktop] percent EN share bar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[desktop] EN new tools console",
+      "ok": true,
+      "detail": ""
     },
     {
       "name": "[mobile] long world height 3766>=3200",
@@ -1081,7 +3501,7 @@
     {
       "name": "[mobile] camera zoomed (visW<world)",
       "ok": true,
-      "detail": "{'x': 220, 'y': 190.9, 'scale': 0.635, 'vw': 330, 'vh': 502, 'visW': 520, 'visH': 791}"
+      "detail": "{'x': 219.9, 'y': 190.9, 'scale': 0.635, 'vw': 330, 'vh': 502, 'visW': 520, 'visH': 791}"
     },
     {
       "name": "[mobile] camera follows leading marble",
@@ -1096,27 +3516,27 @@
     {
       "name": "[mobile] long race all finished",
       "ok": true,
-      "detail": "{'running': True, 'done': True, 'finished': 4, 't': 38.23, 'mode': 'first', 'nth': 2, 'winner': '민수', 'slow': 1}"
+      "detail": "{'running': True, 'done': True, 'finished': 4, 't': 38.06, 'mode': 'first', 'nth': 2, 'winner': '민수', 'slow': 1}"
     },
     {
-      "name": "[mobile] long race 38.23s in 25..55",
+      "name": "[mobile] long race 38.06s in 25..55",
       "ok": true,
-      "detail": "38.23"
+      "detail": "38.06"
     },
     {
       "name": "[mobile] first-place winner is fastest",
       "ok": true,
-      "detail": "{'id': 0, 'name': '민수', 'x': 64.2, 'y': 3727.5, 'done': True, 'order': 1, 'finishT': 29.37}"
+      "detail": "{'id': 0, 'name': '민수', 'x': 57, 'y': 3727.5, 'done': True, 'order': 1, 'finishT': 31.1}"
     },
     {
       "name": "[mobile] HUD counts finished/total",
       "ok": true,
-      "detail": "{'count': '4 / 4', 'rows': ['#1민수', '#3지은', '#4도윤', '#2서연']}"
+      "detail": "{'count': '4 / 4', 'rows': ['#1민수', '#4지은', '#2도윤', '#3서연']}"
     },
     {
       "name": "[mobile] HUD lists ranks",
       "ok": true,
-      "detail": "{'count': '4 / 4', 'rows': ['#1민수', '#3지은', '#4도윤', '#2서연']}"
+      "detail": "{'count': '4 / 4', 'rows': ['#1민수', '#4지은', '#2도윤', '#3서연']}"
     },
     {
       "name": "[mobile] winner banner",
@@ -1136,12 +3556,12 @@
     {
       "name": "[mobile] last-place winner is slowest",
       "ok": true,
-      "detail": "[{'running': True, 'done': True, 'finished': 4, 't': 37.37, 'mode': 'last', 'nth': 2, 'winner': '도윤', 'slow': 1}, {'id': 2, 'name': '도윤', 'x': 472.7, 'y': 3709.6, 'done': True, 'order': 4, 'finishT': 37.37}]"
+      "detail": "[{'running': True, 'done': True, 'finished': 4, 't': 37.6, 'mode': 'last', 'nth': 2, 'winner': '지은', 'slow': 1}, {'id': 1, 'name': '지은', 'x': 481.2, 'y': 3710.7, 'done': True, 'order': 4, 'finishT': 37.6}]"
     },
     {
-      "name": "[mobile] last-place race 37.37s in 25..55",
+      "name": "[mobile] last-place race 37.6s in 25..55",
       "ok": true,
-      "detail": "37.37"
+      "detail": "37.6"
     },
     {
       "name": "[mobile] nth input shown",
@@ -1156,7 +3576,7 @@
     {
       "name": "[mobile] nth winner is 3rd finisher",
       "ok": true,
-      "detail": "[{'running': True, 'done': True, 'finished': 4, 't': 37.37, 'mode': 'nth', 'nth': 3, 'winner': '지은', 'slow': 1}, [{'id': 1, 'name': '지은', 'x': 386.7, 'y': 3727.5, 'done': True, 'order': 3, 'finishT': 36.5}]]"
+      "detail": "[{'running': True, 'done': True, 'finished': 4, 't': 37.53, 'mode': 'nth', 'nth': 3, 'winner': '서연', 'slow': 1}, [{'id': 3, 'name': '서연', 'x': 324.6, 'y': 3727.5, 'done': True, 'order': 3, 'finishT': 35.77}]]"
     },
     {
       "name": "[mobile] nth banner text",
@@ -1201,7 +3621,7 @@
     {
       "name": "[desktop] camera zoomed (visW<world)",
       "ok": true,
-      "detail": "{'x': 220, 'y': 185.9, 'scale': 0.9, 'vw': 468, 'vh': 674, 'visW': 520, 'visH': 748.9}"
+      "detail": "{'x': 219.9, 'y': 185.9, 'scale': 0.9, 'vw': 468, 'vh': 674, 'visW': 520, 'visH': 748.9}"
     },
     {
       "name": "[desktop] camera follows leading marble",
@@ -1216,27 +3636,27 @@
     {
       "name": "[desktop] long race all finished",
       "ok": true,
-      "detail": "{'running': True, 'done': True, 'finished': 4, 't': 35.93, 'mode': 'first', 'nth': 2, 'winner': '민수', 'slow': 1}"
+      "detail": "{'running': True, 'done': True, 'finished': 4, 't': 37.03, 'mode': 'first', 'nth': 2, 'winner': '서연', 'slow': 1}"
     },
     {
-      "name": "[desktop] long race 35.93s in 25..55",
+      "name": "[desktop] long race 37.03s in 25..55",
       "ok": true,
-      "detail": "35.93"
+      "detail": "37.03"
     },
     {
       "name": "[desktop] first-place winner is fastest",
       "ok": true,
-      "detail": "{'id': 0, 'name': '민수', 'x': 130.8, 'y': 3727.5, 'done': True, 'order': 1, 'finishT': 33.33}"
+      "detail": "{'id': 3, 'name': '서연', 'x': 93.3, 'y': 3727.5, 'done': True, 'order': 1, 'finishT': 30.63}"
     },
     {
       "name": "[desktop] HUD counts finished/total",
       "ok": true,
-      "detail": "{'count': '4 / 4', 'rows': ['#1민수', '#4지은', '#3도윤', '#2서연']}"
+      "detail": "{'count': '4 / 4', 'rows': ['#4민수', '#2지은', '#3도윤', '#1서연']}"
     },
     {
       "name": "[desktop] HUD lists ranks",
       "ok": true,
-      "detail": "{'count': '4 / 4', 'rows': ['#1민수', '#4지은', '#3도윤', '#2서연']}"
+      "detail": "{'count': '4 / 4', 'rows': ['#4민수', '#2지은', '#3도윤', '#1서연']}"
     },
     {
       "name": "[desktop] winner banner",
@@ -1256,12 +3676,12 @@
     {
       "name": "[desktop] last-place winner is slowest",
       "ok": true,
-      "detail": "[{'running': True, 'done': True, 'finished': 4, 't': 37.5, 'mode': 'last', 'nth': 2, 'winner': '지은', 'slow': 1}, {'id': 1, 'name': '지은', 'x': 485.9, 'y': 3709.4, 'done': True, 'order': 4, 'finishT': 37.5}]"
+      "detail": "[{'running': True, 'done': True, 'finished': 4, 't': 36.6, 'mode': 'last', 'nth': 2, 'winner': '민수', 'slow': 1}, {'id': 0, 'name': '민수', 'x': 468.6, 'y': 3707.8, 'done': True, 'order': 4, 'finishT': 36.6}]"
     },
     {
-      "name": "[desktop] last-place race 37.5s in 25..55",
+      "name": "[desktop] last-place race 36.6s in 25..55",
       "ok": true,
-      "detail": "37.5"
+      "detail": "36.6"
     },
     {
       "name": "[desktop] nth input shown",
@@ -1276,7 +3696,7 @@
     {
       "name": "[desktop] nth winner is 3rd finisher",
       "ok": true,
-      "detail": "[{'running': True, 'done': True, 'finished': 4, 't': 39.8, 'mode': 'nth', 'nth': 3, 'winner': '도윤', 'slow': 1}, [{'id': 2, 'name': '도윤', 'x': 113.4, 'y': 3727.5, 'done': True, 'order': 3, 'finishT': 34}]]"
+      "detail": "[{'running': True, 'done': True, 'finished': 4, 't': 36.6, 'mode': 'nth', 'nth': 3, 'winner': '도윤', 'slow': 1}, [{'id': 2, 'name': '도윤', 'x': 429.2, 'y': 3727.5, 'done': True, 'order': 3, 'finishT': 36.17}]]"
     },
     {
       "name": "[desktop] nth banner text",

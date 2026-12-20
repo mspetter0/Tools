@@ -6,6 +6,7 @@
 
   var CIRC = 2 * Math.PI * 96;
   var SKEY = 'pt.timer.sound';
+  var LKEY = 'pt.timer.last';   // 마지막으로 고른 타이머 시간(ms) — 새로고침해도 유지
 
   var T = { total: 600000, remain: 600000, running: false, endAt: 0 };
   var P = { phase: 'focus', total: 1500000, remain: 1500000, running: false, endAt: 0, sessions: 0 };
@@ -286,6 +287,7 @@
     T.running = false;
     T.total = ms;
     T.remain = ms;
+    window.PT.save(LKEY, ms);
     stopTicker();
     lockTitle(false);
     if (!keepPreset) {
@@ -408,7 +410,8 @@
       setDuration(initial);
       window.PT.toast(t('timer.shared', { n: durLabel(initial) }));
     } else {
-      setDuration(600000);
+      var last = Number(window.PT.load(LKEY, 600000));
+      setDuration(isFinite(last) && last >= 1000 && last <= 24 * 3600000 ? Math.round(last / 1000) * 1000 : 600000);
     }
 
     el.presetRow.querySelectorAll('.chip').forEach(function (c) {

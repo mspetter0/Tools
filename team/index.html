@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>팀 나누기 · 조 짜기 — 실력 밸런스·조장 분산·카톡 복사 | 픽툴즈</title>
+<meta name="description" content="이름 목록만 붙여넣으면 N개 팀으로 무작위 분배합니다. 팀 수 또는 팀당 인원 기준, 실력 점수 밸런스, 조장 한 명씩 배치, 결과를 카톡에 붙여넣기 좋은 텍스트로 한 번에 복사까지. 무료·로그인 없음.">
+<meta name="theme-color" content="#0e7490">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://onepicktools.com/team/">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PickTools">
+<meta property="og:title" content="팀 나누기 · 조 짜기 — 실력 밸런스까지">
+<meta property="og:description" content="이름만 붙여넣으면 팀 자동 분배. 실력 점수 밸런스, 조장 분산, 카톡 복사용 결과 텍스트.">
+<meta property="og:url" content="https://onepicktools.com/team/">
+<meta property="og:image" content="https://onepicktools.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="픽툴즈 — 팀 나누기 · 조 짜기">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "실력 점수는 어떻게 입력하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "이름 뒤에 띄어쓰기나 콜론(:)을 두고 숫자를 적으면 됩니다. 예: ‘민수 8’, ‘지은:5’. 점수가 있는 사람이 한 명이라도 있고 ‘실력 밸런스’가 켜져 있으면 팀별 점수 합계가 비슷해지도록 나눕니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "이름 앞의 *은 무슨 뜻인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "조장(리더) 표시입니다. *이 붙은 사람은 팀마다 한 명씩 먼저 배치되어 한 팀에 몰리지 않습니다. 조장 수가 팀 수보다 많으면 남는 사람은 일반 참가자와 함께 섞입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "팀 인원이 똑같이 안 나뉘면 어떻게 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "항상 인원이 가장 적은 팀부터 채우므로 팀 크기 차이는 최대 1명입니다. 예를 들어 10명을 3팀으로 나누면 4·3·3명이 됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "결과를 카톡으로 보내려면요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "‘카톡용 결과 복사’를 누르면 팀별 명단과 결과 링크가 한 번에 복사됩니다. 카카오톡·슬랙·문자 입력창에 붙여넣으면 됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "같은 명단으로 다시 섞을 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. ‘다시 섞기’를 누를 때마다 새로운 조합이 나옵니다. 밸런스를 켜 둔 경우에는 조합이 바뀌어도 팀별 점수 합계는 비슷하게 유지됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "몇 명까지 나눌 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "한 번에 최대 200명, 최대 50팀까지 나눌 수 있습니다. 학교 전체 행사처럼 인원이 많다면 반·부서별로 나눠 여러 번 실행하는 것도 방법입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "랜덤 뽑기의 팀 나누기와 무엇이 다른가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "랜덤 뽑기 페이지의 팀 나누기는 이름만 균등하게 섞는 간단한 기능입니다. 이 도구는 팀당 인원 기준, 실력 점수 밸런스, 조장 분산, 팀 이름 스타일, 카톡용 복사와 결과 링크를 지원합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "입력한 이름이 서버에 저장되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요. 명단과 결과는 이 기기의 브라우저(localStorage)에만 저장됩니다. 공용 PC에서는 사용 후 ‘지우기’를 눌러 주세요."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "팀 나누기 · 조 짜기",
+  "url": "https://onepicktools.com/team/",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Web",
+  "inLanguage": [
+    "ko",
+    "en"
+  ],
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  }
+}
+</script>
+<!-- Google AdSense: 사이트 소유권 확인 및 광고 스크립트 -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8776075848913276" crossorigin="anonymous"></script>
+</head>
+<body data-title-key="team.meta.title" data-desc-key="team.meta.desc" data-tool="team">
+<a class="skip" href="#main" data-i18n="skip.link">본문으로 건너뛰기</a>
+
+<header class="site-header">
+  <div class="container inner">
+    <a class="brand" href="../" data-i18n-aria="brand.home" aria-label="픽툴즈 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff"/><rect x="13.4" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="3" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="13.4" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".45"/></svg>
+      </span>
+      <span class="brand-text"><span data-i18n="brand.name">픽툴즈</span></span>
+    </a>
+    <nav class="site-nav" aria-label="메인 메뉴">
+      <a href="../" data-i18n="nav.tools">도구</a>
+      <a href="../about.html" data-i18n="nav.about">소개</a>
+      <a href="../privacy.html" data-i18n="nav.privacy">개인정보처리방침</a>
+    </nav>
+    <div class="header-right">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang-btn="ko" class="active" aria-pressed="true">KO</button>
+        <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="tool-page">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="breadcrumb">
+      <a href="../" data-i18n="nav.home">홈</a><span class="sep">/</span>
+      <span data-i18n="team.h1">팀 나누기 · 조 짜기</span>
+    </nav>
+
+    <div class="tool-head">
+      <h1>
+        <span class="t-icon" style="background:#e8f7ff;color:#0e7490" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="3"/><circle cx="16.5" cy="9" r="2.5"/><path d="M2.5 19c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5M13.6 14.5c.9-.3 1.9-.5 2.9-.5 2.4 0 4.3 1.6 4.9 4.5"/></svg>
+        </span>
+        <span data-i18n="team.h1">팀 나누기 · 조 짜기</span>
+      </h1>
+      <p class="lead" data-i18n="team.lead">참가자 이름을 한 줄에 한 명씩 붙여넣고 팀 수(또는 팀당 인원)를 고르면 끝. 이름 뒤에 실력 점수를 적으면 팀별 합계가 비슷하도록 나누고, 이름 앞에 *을 붙이면 조장으로 팀마다 한 명씩 배치합니다.</p>
+      <div class="badges">
+        <span class="badge ok" data-i18n="team.badge1">실력 밸런스</span>
+        <span class="badge" data-i18n="team.badge2">조장 분산</span>
+        <span class="badge" data-i18n="team.badge3">카톡 복사</span>
+        <span class="badge" data-i18n="team.badge4">최대 200명</span>
+      </div>
+    </div>
+
+    <section class="app-card" aria-label="팀 나누기 도구">
+      <div class="two-col">
+        <div class="row-gap">
+          <div class="field">
+            <div class="pb-field-head">
+              <label for="tmNames" data-i18n="team.names.label">참가자 명단</label>
+              <span class="hint" id="tmCount"></span>
+            </div>
+            <textarea id="tmNames" class="input" rows="10" data-i18n-ph="team.names.ph" placeholder="한 줄에 한 명씩
+예) 민수 8
+*지은 (조장)"></textarea>
+            <span class="hint" data-i18n="team.names.hint">이름 뒤 숫자 = 실력 점수, 이름 앞 * = 조장</span>
+          </div>
+          <div class="app-bar" style="gap:6px">
+            <button type="button" class="btn btn-sm btn-soft" id="tmSample" data-i18n="team.sample.btn">예시 넣기</button>
+            <button type="button" class="btn btn-sm btn-ghost" id="tmClear" data-i18n="team.clear.btn">지우기</button>
+          </div>
+        </div>
+        <div class="row-gap">
+          <div class="segmented" role="group" data-i18n-aria="team.mode.count" aria-label="팀 수">
+            <button type="button" data-tmode="count" class="active" aria-pressed="true" data-i18n="team.mode.count">팀 수</button>
+            <button type="button" data-tmode="size" aria-pressed="false" data-i18n="team.mode.size">팀당 인원</button>
+          </div>
+          <div class="inline-fields">
+            <div class="field">
+              <label for="tmN" id="tmNLabel" data-i18n="team.n.count">몇 팀으로?</label>
+              <input id="tmN" class="input num" type="number" inputmode="numeric" min="1" max="50" value="2">
+            </div>
+            <div class="field">
+              <label for="tmNaming" data-i18n="team.naming.label">팀 이름</label>
+              <select id="tmNaming" class="select">
+                <option value="num" data-i18n="team.naming.num">1팀, 2팀…</option>
+                <option value="alpha" data-i18n="team.naming.alpha">A팀, B팀…</option>
+                <option value="color" data-i18n="team.naming.color">색깔 팀</option>
+              </select>
+            </div>
+          </div>
+          <label class="check-row"><input type="checkbox" id="tmBalance" checked> <span data-i18n="team.opt.balance">실력 밸런스 맞추기</span></label>
+          <label class="check-row"><input type="checkbox" id="tmLeaders" checked> <span data-i18n="team.opt.leaders">조장(*) 팀마다 한 명씩</span></label>
+          <button type="button" class="btn btn-primary btn-block" id="tmRun" data-i18n="team.run">팀 나누기</button>
+          <div class="app-bar" style="gap:6px">
+            <button type="button" class="btn btn-sm" id="tmAgain" data-i18n="team.again">다시 섞기</button>
+            <button type="button" class="btn btn-sm btn-soft" id="tmCopy" data-i18n="team.copy">카톡용 결과 복사</button>
+          </div>
+        </div>
+      </div>
+      <p class="rl-stats" id="tmSummary" aria-live="polite"></p>
+      <div class="tm-result" id="tmResult"></div>
+      <p class="note" id="tmEmpty" data-i18n="team.empty">‘팀 나누기’를 누르면 결과가 여기에 표시됩니다.</p>
+    </section>
+
+    <section class="prose">
+      <h2 data-i18n="team.use.title">이런 때 써요</h2>
+      <div class="use-cases">
+        <div class="use-case">
+          <span class="uc-emoji" aria-hidden="true">⚽</span>
+          <h3 data-i18n="team.use1.title">풋살·농구 편 가르기</h3>
+          <p data-i18n="team.use1.desc">잘하는 사람이 한 팀에 몰리면 경기가 재미없죠. 이름 뒤에 1~10점 실력 점수를 적으면 팀 합계가 비슷해지도록 자동으로 섞어 줍니다.</p>
+        </div>
+        <div class="use-case">
+          <span class="uc-emoji" aria-hidden="true">🏫</span>
+          <h3 data-i18n="team.use2.title">수업 모둠·조별 과제</h3>
+          <p data-i18n="team.use2.desc">‘팀당 인원’ 기준으로 4명씩 묶으면 인원이 나누어떨어지지 않아도 팀 크기 차이가 최대 1명이 되도록 맞춰 줍니다.</p>
+        </div>
+        <div class="use-case">
+          <span class="uc-emoji" aria-hidden="true">🍻</span>
+          <h3 data-i18n="team.use3.title">워크숍·MT 조 편성</h3>
+          <p data-i18n="team.use3.desc">팀장·선배 이름 앞에 *을 붙이면 조마다 한 명씩 들어갑니다. 결과는 카톡에 붙여넣기 좋은 형식으로 한 번에 복사돼요.</p>
+        </div>
+      </div>
+
+      <h2 data-i18n="team.how.title">사용 방법</h2>
+      <ol>
+        <li data-i18n="team.how.li1">참가자 이름을 한 줄에 한 명씩(또는 쉼표로 구분해) 입력합니다. 엑셀·구글 시트의 이름 열을 그대로 복사해 붙여넣어도 됩니다.</li>
+        <li data-i18n="team.how.li2">실력을 맞추고 싶다면 이름 뒤에 점수를 적습니다(예: 민수 8). 조장으로 나눌 사람은 이름 앞에 *을 붙입니다(예: *지은).</li>
+        <li data-i18n="team.how.li3">‘팀 수’ 또는 ‘팀당 인원’을 고르고 숫자를 정한 뒤 ‘팀 나누기’를 누릅니다. 마음에 들지 않으면 ‘다시 섞기’를 누르세요.</li>
+        <li data-i18n="team.how.li4">‘카톡용 결과 복사’를 누르면 팀별 명단과 다시 볼 수 있는 링크가 함께 복사됩니다.</li>
+      </ol>
+
+      <h2 data-i18n="team.guide.title">공정하게 나누는 요령</h2>
+      <p class="lead-p" data-i18n="team.guide.lead">팀 나누기에서 불만이 나오는 이유는 대부분 ‘실력 쏠림’과 ‘아는 사람끼리 뭉치기’입니다. 아래 방법을 쓰면 무작위의 공정함은 지키면서 균형도 함께 맞출 수 있습니다.</p>
+      <h3 data-i18n="team.guide1.h">실력 점수는 간단하게, 1~5점이면 충분</h3>
+      <p data-i18n="team.guide1.p">점수를 세밀하게 매길수록 다툼이 생깁니다. ‘상 3 · 중 2 · 하 1’처럼 세 단계만 써도 밸런스 효과는 거의 같습니다. 점수가 있는 사람을 높은 순서대로, 인원이 가장 적고 합계가 가장 낮은 팀에 차례로 넣기 때문에 팀별 합계 차이가 작게 유지됩니다. 점수를 안 적은 사람은 전체 평균 점수로 계산합니다.</p>
+      <h3 data-i18n="team.guide2.h">조장·운전자·장비 담당은 * 표시로 분산</h3>
+      <p data-i18n="team.guide2.p">MT에서 차량이 있는 사람, 조별 과제에서 발표를 잘하는 사람, 풋살에서 골키퍼처럼 팀마다 꼭 한 명씩 있어야 하는 역할은 이름 앞에 *을 붙이세요. 팀 수만큼은 반드시 서로 다른 팀으로 먼저 배치되고, 남는 사람은 일반 참가자와 함께 섞입니다.</p>
+      <h3 data-i18n="team.guide3.h">인원이 나누어떨어지지 않을 때</h3>
+      <p data-i18n="team.guide3.p">13명을 3팀으로 나누면 5·4·4명이 됩니다. 이 도구는 항상 ‘인원이 가장 적은 팀’에 먼저 사람을 넣으므로 팀 크기 차이는 최대 1명입니다. 팀당 인원을 기준으로 정했다면 필요한 팀 수(올림)를 자동으로 계산해 보여 줍니다.</p>
+      <h3 data-i18n="team.guide4.h">결과를 단톡방에 공유하고 기록 남기기</h3>
+      <p data-i18n="team.guide4.p">‘카톡용 결과 복사’는 “1팀 (4명): 민수, 지은…” 형식의 텍스트와 결과 링크를 함께 복사합니다. 링크를 연 사람은 같은 팀 구성을 그대로 볼 수 있어 “다시 짠 거 아니야?” 하는 의심을 막을 수 있습니다. 입력한 명단은 이 기기에 자동 저장되어 다음 모임에서 그대로 다시 쓸 수 있어요.</p>
+
+      <h2 data-i18n="team.principle.title">분배 방식</h2>
+      <p data-i18n="team.principle.p1">먼저 전체 명단을 암호학적 난수(crypto.getRandomValues)로 섞은 뒤, 조장(*)을 팀마다 한 명씩 배치합니다. 이어서 나머지 참가자를 ‘인원이 가장 적은 팀’ 가운데 하나에 넣는데, 밸런스를 켜면 그중 점수 합계가 가장 낮은 팀을, 끄면 무작위 팀을 고릅니다.</p>
+      <p data-i18n="team.principle.p2">밸런스 모드에서는 점수가 높은 사람부터 배치합니다. 같은 점수끼리는 섞인 순서를 유지하므로, 실력이 같은 사람들 사이에서는 여전히 무작위로 팀이 정해집니다. 그래서 같은 명단으로 다시 섞어도 매번 다른 조합이 나오지만 팀 합계 차이는 작게 유지됩니다.</p>
+      <p data-i18n="team.principle.p3">명단과 결과는 이 기기의 브라우저에만 저장됩니다. ‘링크 공유’나 ‘결과 복사’를 눌렀을 때만 명단이 주소에 담기므로, 실명을 공유하기 꺼려진다면 별명이나 이니셜을 쓰세요.</p>
+
+      <h2 data-i18n="team.faq.title">자주 묻는 질문</h2>
+      <div class="faq">
+        <details>
+          <summary data-i18n="team.faq.q1">실력 점수는 어떻게 입력하나요?</summary>
+          <div class="faq-body"><p data-i18n="team.faq.a1">이름 뒤에 띄어쓰기나 콜론(:)을 두고 숫자를 적으면 됩니다. 예: ‘민수 8’, ‘지은:5’. 점수가 있는 사람이 한 명이라도 있고 ‘실력 밸런스’가 켜져 있으면 팀별 점수 합계가 비슷해지도록 나눕니다.</p></div>
+        </details>
+        <details>
+          <summary data-i18n="team.faq.q2">이름 앞의 *은 무슨 뜻인가요?</summary>
+          <div class="faq-body"><p data-i18n="team.faq.a2">조장(리더) 표시입니다. *이 붙은 사람은 팀마다 한 명씩 먼저 배치되어 한 팀에 몰리지 않습니다. 조장 수가 팀 수보다 많으면 남는 사람은 일반 참가자와 함께 섞입니다.</p></div>
+        </details>
+        <details>
+          <summary data-i18n="team.faq.q3">팀 인원이 똑같이 안 나뉘면 어떻게 되나요?</summary>
+          <div class="faq-body"><p data-i18n="team.faq.a3">항상 인원이 가장 적은 팀부터 채우므로 팀 크기 차이는 최대 1명입니다. 예를 들어 10명을 3팀으로 나누면 4·3·3명이 됩니다.</p></div>
+        </details>
+        <details>
+          <summary data-i18n="team.faq.q4">결과를 카톡으로 보내려면요?</summary>
+          <div class="faq-body"><p data-i18n="team.faq.a4">‘카톡용 결과 복사’를 누르면 팀별 명단과 결과 링크가 한 번에 복사됩니다. 카카오톡·슬랙·문자 입력창에 붙여넣으면 됩니다.</p></div>
+        </details>
+        <details>
+          <summary data-i18n="team.faq.q5">같은 명단으로 다시 섞을 수 있나요?</summary>
+          <div class="faq-body"><p data-i18n="team.faq.a5">네. ‘다시 섞기’를 누를 때마다 새로운 조합이 나옵니다. 밸런스를 켜 둔 경우에는 조합이 바뀌어도 팀별 점수 합계는 비슷하게 유지됩니다.</p></div>
+        </details>
+        <details>
+          <summary data-i18n="team.faq.q6">몇 명까지 나눌 수 있나요?</summary>
+          <div class="faq-body"><p data-i18n="team.faq.a6">한 번에 최대 200명, 최대 50팀까지 나눌 수 있습니다. 학교 전체 행사처럼 인원이 많다면 반·부서별로 나눠 여러 번 실행하는 것도 방법입니다.</p></div>
+        </details>
+        <details>
+          <summary data-i18n="team.faq.q7">랜덤 뽑기의 팀 나누기와 무엇이 다른가요?</summary>
+          <div class="faq-body"><p data-i18n="team.faq.a7">랜덤 뽑기 페이지의 팀 나누기는 이름만 균등하게 섞는 간단한 기능입니다. 이 도구는 팀당 인원 기준, 실력 점수 밸런스, 조장 분산, 팀 이름 스타일, 카톡용 복사와 결과 링크를 지원합니다.</p></div>
+        </details>
+        <details>
+          <summary data-i18n="team.faq.q8">입력한 이름이 서버에 저장되나요?</summary>
+          <div class="faq-body"><p data-i18n="team.faq.a8">아니요. 명단과 결과는 이 기기의 브라우저(localStorage)에만 저장됩니다. 공용 PC에서는 사용 후 ‘지우기’를 눌러 주세요.</p></div>
+        </details>
+      </div>
+    </section>
+
+<!-- related:start -->
+    <section class="related" aria-labelledby="relTitle">
+      <h2 id="relTitle" data-i18n="rel.title">함께 쓰면 좋은 도구</h2>
+      <p data-i18n="rel.sub">이 도구를 쓴 사람들이 함께 많이 여는 도구예요</p>
+      <div class="rel-grid">
+      <a class="rel-card" href="../ladder/" data-tool="ladder">
+        <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v18M17 3v18M7 7h10M7 12h10M7 17h10"/></svg></span>
+        <div>
+          <h3 data-i18n="home.card.ladder.name">사다리타기</h3>
+          <p data-i18n="home.card.ladder.desc">참가자 2~12명, 이름과 결과를 넣고 경로를 따라가며 확인</p>
+          <span class="rel-why" data-i18n="rel.team.ladder">팀별 역할·순서 정하기</span>
+        </div>
+      </a>
+      <a class="rel-card" href="../random/" data-tool="random">
+        <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v9l6.4 6.4"/><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/></svg></span>
+        <div>
+          <h3 data-i18n="home.card.random.name">랜덤 뽑기 · 룰렛</h3>
+          <p data-i18n="home.card.random.desc">돌림판, 제비뽑기, 팀 나누기를 한 화면에서</p>
+          <span class="rel-why" data-i18n="rel.team.random">간단히 섞기만 하면 될 때</span>
+        </div>
+      </a>
+      <a class="rel-card" href="../roulette/" data-tool="roulette">
+        <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 5v8l5.7 5.7M12 13l-7.7 2"/><path d="M10 2h4l-2 3z" fill="currentColor"/></svg></span>
+        <div>
+          <h3 data-i18n="home.card.roulette.name">원판 룰렛 돌리기</h3>
+          <p data-i18n="home.card.roulette.desc">항목별 비율 설정, 결과 히스토리, 효과음까지</p>
+          <span class="rel-why" data-i18n="rel.team.roulette">팀별 벌칙·미션 돌리기</span>
+        </div>
+      </a>
+      </div>
+    </section>
+<!-- related:end -->
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../" data-i18n-aria="brand.home" aria-label="픽툴즈 홈">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff"/><rect x="13.4" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="3" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="13.4" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".45"/></svg>
+          </span>
+          <span class="brand-text"><span data-i18n="brand.name">픽툴즈</span></span>
+        </a>
+        <p data-i18n="footer.desc"></p>
+      </div>
+<!-- footer-tools:start -->
+      <div class="footer-col">
+        <h4 data-i18n="footer.col.draw">추첨·모임</h4>
+        <a href="../pinball/" data-i18n="home.card.pinball.name">핀볼 추첨 · 마블 룰렛</a>
+        <a href="../ladder/" data-i18n="home.card.ladder.name">사다리타기</a>
+        <a href="../roulette/" data-i18n="home.card.roulette.name">원판 룰렛 돌리기</a>
+        <a href="../team/" data-i18n="home.card.team.name">팀 나누기 · 조 짜기</a>
+        <a href="../random/" data-i18n="home.card.random.name">랜덤 뽑기 · 룰렛</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.col.life">시간·계산·유틸</h4>
+        <a href="../timer/" data-i18n="home.card.timer.name">타이머 · 뽀모도로</a>
+        <a href="../dday/" data-i18n="home.card.dday.name">D-Day · 날짜 계산기</a>
+        <a href="../calc/" data-i18n="home.card.calc.name">생활 계산기</a>
+        <a href="../percent/" data-i18n="home.card.percent.name">퍼센트 · 할인율 계산기</a>
+        <a href="../charcount/" data-i18n="home.card.cc.name">글자수 세기</a>
+        <a href="../qr/" data-i18n="home.card.qr.name">QR 코드 생성기</a>
+      </div>
+<!-- footer-tools:end -->
+      <div class="footer-col">
+        <h4 data-i18n="footer.col.site">사이트</h4>
+        <a href="../about.html" data-i18n="footer.about">사이트 소개</a>
+        <a href="../privacy.html" data-i18n="footer.privacy">개인정보처리방침</a>
+        <a href="mailto:dla208563@gmail.com" data-i18n="footer.contact">문의하기</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="footer.copyright"></span>
+      <span data-i18n="footer.note"></span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/i18n.js"></script>
+<script src="../assets/js/common.js"></script>
+<script src="../assets/js/team.js"></script>
+<script src="../assets/js/hub.js"></script>
+</body>
+</html>

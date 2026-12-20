@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>퍼센트 계산기 — 할인율·증감률·가성비(100g당)·부가세 단가 | 픽툴즈</title>
+<meta name="description" content="A의 B%, 몇 퍼센트인지, 증감률, 정가에서 N% 할인·중복 할인·할인율 역산, 100g·100ml당 가격으로 가성비 비교, 부가세 포함/별도 단가까지 한 번에 계산하는 무료 퍼센트 계산기.">
+<meta name="theme-color" content="#15803d">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://onepicktools.com/percent/">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PickTools">
+<meta property="og:title" content="퍼센트 계산기 — 할인율·증감률·가성비·부가세">
+<meta property="og:description" content="N% 할인, 중복 할인, 증감률, 100g당 가성비 비교, 부가세 포함·별도 단가를 한 화면에서.">
+<meta property="og:url" content="https://onepicktools.com/percent/">
+<meta property="og:image" content="https://onepicktools.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="픽툴즈 — 퍼센트 · 할인율 계산기">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "20% 할인 후 10% 추가 할인은 30% 할인인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요, 28% 할인입니다. 추가 할인은 이미 할인된 가격에 적용되므로 0.8 × 0.9 = 0.72, 정가의 72%를 내게 됩니다. 할인 탭에서 두 할인율을 넣으면 실제 총 할인율을 바로 확인할 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "증가율과 증가폭(%p)은 무엇이 다른가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "금리가 2%에서 3%로 오르면 증가폭은 1%p(퍼센트포인트)이고 증가율은 50%입니다. 이 계산기의 증감률은 ‘처음 값 대비 몇 % 변했는가’를 계산하며, 차이 값을 함께 보여 주므로 %p가 필요할 때는 차이를 보면 됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "판매가로 할인율을 거꾸로 구할 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. 할인 탭 아래의 ‘할인율 역산’에 정가와 실제 판매가를 넣으면 몇 % 할인인지 계산합니다. 판매가가 정가보다 비싸면 몇 % 인상인지 알려 줍니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "100g당 가격은 어떻게 비교하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "각 상품의 가격, 용량, 단위(g·kg·ml·L·개)를 넣으면 100g(100ml) 또는 1개당 가격으로 바꿔 가장 싼 상품을 초록색으로 표시합니다. kg과 L는 자동으로 g·ml로 환산됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "무게 상품과 부피 상품을 함께 비교할 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "물이 아닌 이상 g과 ml는 같은 양이 아니라서 함께 비교하지 않습니다. 섞어서 입력하면 안내가 표시되니 같은 단위 종류끼리 비교해 주세요. 상품 뒷면의 ‘100g당 단위가격’ 표시도 같은 원리입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "부가세 포함 금액에서 공급가는 어떻게 구하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "합계 ÷ 1.1로 구합니다(부가세 10% 기준). 예를 들어 11,000원이면 공급가액 10,000원, 부가세 1,000원입니다. 부가세 단가 탭에서 ‘부가세 포함’을 고르면 자동으로 계산되고, 세율도 바꿀 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "결과가 소수점으로 나와요. 반올림 기준은요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "일반 숫자는 소수점 넷째 자리, 퍼센트는 둘째 자리까지 반올림합니다. 금액(원)은 원 단위로 반올림합니다. 실제 결제·세금 계산에서는 판매처나 회계 기준의 절사 방식에 따라 1원 단위 차이가 날 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "입력한 숫자가 저장되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네, 이 기기의 브라우저에만 자동 저장되어 다시 들어와도 그대로 남아 있습니다. 서버로는 전송되지 않으며, ‘링크 공유’를 누를 때만 입력값이 주소에 담깁니다."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "퍼센트 · 할인율 계산기",
+  "url": "https://onepicktools.com/percent/",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Web",
+  "inLanguage": [
+    "ko",
+    "en"
+  ],
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  }
+}
+</script>
+<!-- Google AdSense: 사이트 소유권 확인 및 광고 스크립트 -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8776075848913276" crossorigin="anonymous"></script>
+</head>
+<body data-title-key="pc.meta.title" data-desc-key="pc.meta.desc" data-tool="percent">
+<a class="skip" href="#main" data-i18n="skip.link">본문으로 건너뛰기</a>
+
+<header class="site-header">
+  <div class="container inner">
+    <a class="brand" href="../" data-i18n-aria="brand.home" aria-label="픽툴즈 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff"/><rect x="13.4" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="3" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="13.4" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".45"/></svg>
+      </span>
+      <span class="brand-text"><span data-i18n="brand.name">픽툴즈</span></span>
+    </a>
+    <nav class="site-nav" aria-label="메인 메뉴">
+      <a href="../" data-i18n="nav.tools">도구</a>
+      <a href="../about.html" data-i18n="nav.about">소개</a>
+      <a href="../privacy.html" data-i18n="nav.privacy">개인정보처리방침</a>
+    </nav>
+    <div class="header-right">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang-btn="ko" class="active" aria-pressed="true">KO</button>
+        <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="tool-page">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="breadcrumb">
+      <a href="../" data-i18n="nav.home">홈</a><span class="sep">/</span>
+      <span data-i18n="pc.h1">퍼센트 · 할인율 계산기</span>
+    </nav>
+
+    <div class="tool-head">
+      <h1>
+        <span class="t-icon" style="background:#ecfdf3;color:#15803d" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19 5 5 19"/><circle cx="7" cy="7" r="2.6"/><circle cx="17" cy="17" r="2.6"/></svg>
+        </span>
+        <span data-i18n="pc.h1">퍼센트 · 할인율 계산기</span>
+      </h1>
+      <p class="lead" data-i18n="pc.lead">“30% 할인하면 얼마지?”, “작년보다 몇 % 올랐지?”, “어느 쪽이 더 싸지?” 같은 일상 계산을 네 개의 탭으로 정리했습니다. 숫자를 넣는 즉시 결과와 계산 과정이 함께 표시됩니다.</p>
+      <div class="badges">
+        <span class="badge ok" data-i18n="pc.badge1">즉시 계산</span>
+        <span class="badge" data-i18n="pc.badge2">중복 할인</span>
+        <span class="badge" data-i18n="pc.badge3">100g당 가성비</span>
+        <span class="badge" data-i18n="pc.badge4">부가세 단가</span>
+      </div>
+    </div>
+
+    <section class="app-card" aria-label="퍼센트 계산 도구">
+      <div class="tabs" role="tablist" data-i18n-aria="pc.tabs.aria" aria-label="계산 종류">
+        <button type="button" class="tab active" role="tab" id="tab-basic" data-tab="basic" aria-selected="true" aria-controls="panel-basic" data-i18n="pc.tab.basic">기본 퍼센트</button>
+        <button type="button" class="tab" role="tab" id="tab-discount" data-tab="discount" aria-selected="false" aria-controls="panel-discount" data-i18n="pc.tab.discount">할인</button>
+        <button type="button" class="tab" role="tab" id="tab-unit" data-tab="unit" aria-selected="false" aria-controls="panel-unit" data-i18n="pc.tab.unit">가성비 비교</button>
+        <button type="button" class="tab" role="tab" id="tab-vat" data-tab="vat" aria-selected="false" aria-controls="panel-vat" data-i18n="pc.tab.vat">부가세 단가</button>
+      </div>
+
+      <div id="panel-basic" role="tabpanel" aria-labelledby="tab-basic">
+        <div class="two-col">
+          <div>
+            <div class="pc-block">
+              <h3 data-i18n="pc.basic1.h">A의 B%는?</h3>
+              <div class="pc-sentence">
+                <input id="pcA1" class="input num" type="text" inputmode="decimal" value="50000" aria-label="A">
+                <span data-i18n="pc.of">의</span>
+                <input id="pcB1" class="input num" type="text" inputmode="decimal" value="15" aria-label="B">
+                <span>%</span>
+              </div>
+              <p class="pc-out" id="pcOut1"></p>
+            </div>
+            <div class="pc-block">
+              <h3 data-i18n="pc.basic2.h">A는 B의 몇 %?</h3>
+              <div class="pc-sentence">
+                <input id="pcA2" class="input num" type="text" inputmode="decimal" value="36" aria-label="A">
+                <span data-i18n="pc.is">는</span>
+                <input id="pcB2" class="input num" type="text" inputmode="decimal" value="48" aria-label="B">
+              </div>
+              <p class="pc-out" id="pcOut2"></p>
+            </div>
+          </div>
+          <div>
+            <div class="pc-block">
+              <h3 data-i18n="pc.basic3.h">A → B 증감률</h3>
+              <div class="pc-sentence">
+                <input id="pcA3" class="input num" type="text" inputmode="decimal" value="1200" aria-label="A">
+                <span data-i18n="pc.to">에서</span>
+                <input id="pcB3" class="input num" type="text" inputmode="decimal" value="1500" aria-label="B">
+              </div>
+              <p class="pc-out" id="pcOut3"></p>
+            </div>
+            <div class="pc-block">
+              <h3 data-i18n="pc.basic4.h">A를 B% 올리면 / 내리면</h3>
+              <div class="pc-sentence">
+                <input id="pcA4" class="input num" type="text" inputmode="decimal" value="3000000" aria-label="A">
+                <span>±</span>
+                <input id="pcB4" class="input num" type="text" inputmode="decimal" value="5" aria-label="B">
+                <span>%</span>
+              </div>
+              <p class="pc-out" id="pcOut4"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="panel-discount" role="tabpanel" aria-labelledby="tab-discount" hidden>
+        <div class="two-col">
+          <div class="row-gap">
+            <div class="field">
+              <label for="dcPrice" data-i18n="pc.dc.price">정가</label>
+              <div class="input-unit"><input id="dcPrice" class="input num" type="text" inputmode="numeric" value="89,000"><span class="suffix">₩</span></div>
+            </div>
+            <div class="field">
+              <label for="dcRate" data-i18n="pc.dc.rate">할인율 (%)</label>
+              <input id="dcRate" class="input num" type="text" inputmode="decimal" value="20">
+              <div class="preset-row">
+                <button type="button" class="chip" data-dcrate="10">10%</button>
+                <button type="button" class="chip" data-dcrate="15">15%</button>
+                <button type="button" class="chip" data-dcrate="20">20%</button>
+                <button type="button" class="chip" data-dcrate="30">30%</button>
+                <button type="button" class="chip" data-dcrate="40">40%</button>
+                <button type="button" class="chip" data-dcrate="50">50%</button>
+                <button type="button" class="chip" data-dcrate="70">70%</button>
+              </div>
+            </div>
+            <div class="field">
+              <label for="dcRate2" data-i18n="pc.dc.rate2">추가 할인율 (%) — 쿠폰·카드</label>
+              <input id="dcRate2" class="input num" type="text" inputmode="decimal" value="10">
+            </div>
+          </div>
+          <div>
+            <div class="big-result"><div class="k" data-i18n="pc.dc.big">결제 금액</div><div class="v" id="dcBigV"></div><div class="s" id="dcBigS"></div></div>
+            <div class="kv-list" id="dcList"></div>
+            <div class="pc-block" style="margin-top:14px">
+              <h3 data-i18n="pc.dc.rev.title">할인율 역산</h3>
+              <div class="inline-fields">
+                <div class="field"><label for="dcOrig" data-i18n="pc.dc.orig">정가</label><input id="dcOrig" class="input num" type="text" inputmode="numeric" value="59,000"></div>
+                <div class="field"><label for="dcSale" data-i18n="pc.dc.sale">판매가</label><input id="dcSale" class="input num" type="text" inputmode="numeric" value="41,300"></div>
+              </div>
+              <p class="pc-out" id="dcOutRev"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="panel-unit" role="tabpanel" aria-labelledby="tab-unit" hidden>
+        <div class="row-gap">
+          <div class="cmp-row cmp-head" aria-hidden="true">
+            <span data-i18n="pc.up.col.name">상품</span><span data-i18n="pc.up.col.price">가격(원)</span><span data-i18n="pc.up.col.qty">용량</span><span data-i18n="pc.up.col.unit">단위</span>
+          </div>
+          <div class="cmp-row">
+            <input id="upN1" class="input cmp-name" type="text" maxlength="20" value="" data-i18n-ph="pc.up.item.ph1" placeholder="상품 1" aria-label="1">
+            <input id="upP1" class="input num" type="text" inputmode="numeric" value="5,980" data-i18n-aria="pc.up.col.price" aria-label="가격(원)">
+            <input id="upQ1" class="input num" type="text" inputmode="decimal" value="2.3" data-i18n-aria="pc.up.col.qty" aria-label="용량">
+            <select id="upU1" class="select" data-i18n-aria="pc.up.col.unit" aria-label="단위"><option value="g" data-i18n="pc.up.u.g">g</option><option value="kg" data-i18n="pc.up.u.kg">kg</option><option value="ml" data-i18n="pc.up.u.ml">ml</option><option value="l" selected data-i18n="pc.up.u.l">L</option><option value="ea" data-i18n="pc.up.u.ea">개</option></select>
+          </div>
+          <div class="cmp-row">
+            <input id="upN2" class="input cmp-name" type="text" maxlength="20" value="" data-i18n-ph="pc.up.item.ph2" placeholder="상품 2" aria-label="2">
+            <input id="upP2" class="input num" type="text" inputmode="numeric" value="2,780" data-i18n-aria="pc.up.col.price" aria-label="가격(원)">
+            <input id="upQ2" class="input num" type="text" inputmode="decimal" value="900" data-i18n-aria="pc.up.col.qty" aria-label="용량">
+            <select id="upU2" class="select" data-i18n-aria="pc.up.col.unit" aria-label="단위"><option value="g" data-i18n="pc.up.u.g">g</option><option value="kg" data-i18n="pc.up.u.kg">kg</option><option value="ml" selected data-i18n="pc.up.u.ml">ml</option><option value="l" data-i18n="pc.up.u.l">L</option><option value="ea" data-i18n="pc.up.u.ea">개</option></select>
+          </div>
+          <div class="cmp-row">
+            <input id="upN3" class="input cmp-name" type="text" maxlength="20" value="" data-i18n-ph="pc.up.item.ph3" placeholder="상품 3" aria-label="3">
+            <input id="upP3" class="input num" type="text" inputmode="numeric" value="" data-i18n-aria="pc.up.col.price" aria-label="가격(원)">
+            <input id="upQ3" class="input num" type="text" inputmode="decimal" value="" data-i18n-aria="pc.up.col.qty" aria-label="용량">
+            <select id="upU3" class="select" data-i18n-aria="pc.up.col.unit" aria-label="단위"><option value="g" data-i18n="pc.up.u.g">g</option><option value="kg" data-i18n="pc.up.u.kg">kg</option><option value="ml" selected data-i18n="pc.up.u.ml">ml</option><option value="l" data-i18n="pc.up.u.l">L</option><option value="ea" data-i18n="pc.up.u.ea">개</option></select>
+          </div>
+          <div class="cmp-row">
+            <input id="upN4" class="input cmp-name" type="text" maxlength="20" value="" data-i18n-ph="pc.up.item.ph4" placeholder="상품 4" aria-label="4">
+            <input id="upP4" class="input num" type="text" inputmode="numeric" value="" data-i18n-aria="pc.up.col.price" aria-label="가격(원)">
+            <input id="upQ4" class="input num" type="text" inputmode="decimal" value="" data-i18n-aria="pc.up.col.qty" aria-label="용량">
+            <select id="upU4" class="select" data-i18n-aria="pc.up.col.unit" aria-label="단위"><option value="g" data-i18n="pc.up.u.g">g</option><option value="kg" data-i18n="pc.up.u.kg">kg</option><option value="ml" selected data-i18n="pc.up.u.ml">ml</option><option value="l" data-i18n="pc.up.u.l">L</option><option value="ea" data-i18n="pc.up.u.ea">개</option></select>
+          </div>
+          <p class="warn-note" id="upMixed" hidden data-i18n="pc.up.mixedNote">단위 종류(무게·부피·개수)를 맞춰 주세요.</p>
+          <table class="mini-table">
+            <thead><tr><th data-i18n="pc.up.col.name">상품</th><th class="num" data-i18n="pc.up.col.per">단위가격</th></tr></thead>
+            <tbody>
+              <tr id="upRow1"><td>1</td><td class="num" id="upR1">—</td></tr>
+              <tr id="upRow2"><td>2</td><td class="num" id="upR2">—</td></tr>
+              <tr id="upRow3"><td>3</td><td class="num" id="upR3">—</td></tr>
+              <tr id="upRow4"><td>4</td><td class="num" id="upR4">—</td></tr>
+            </tbody>
+          </table>
+          <p class="pc-out" id="upOut"></p>
+        </div>
+      </div>
+
+      <div id="panel-vat" role="tabpanel" aria-labelledby="tab-vat" hidden>
+        <div class="two-col">
+          <div class="row-gap">
+            <div class="inline-fields">
+              <div class="field"><label for="vtPrice" data-i18n="pc.vt.price">단가</label><input id="vtPrice" class="input num" type="text" inputmode="numeric" value="33,000"></div>
+              <div class="field"><label for="vtQty" data-i18n="pc.vt.qty">수량</label><input id="vtQty" class="input num" type="text" inputmode="decimal" value="3"></div>
+            </div>
+            <div class="inline-fields">
+              <div class="field">
+                <label for="vtMode" data-i18n="pc.vt.mode">단가 기준</label>
+                <select id="vtMode" class="select">
+                  <option value="incl" data-i18n="pc.vt.incl">부가세 포함</option>
+                  <option value="excl" data-i18n="pc.vt.excl">부가세 별도</option>
+                </select>
+              </div>
+              <div class="field"><label for="vtRate" data-i18n="pc.vt.rate">세율 (%)</label><input id="vtRate" class="input num" type="text" inputmode="decimal" value="10"></div>
+            </div>
+            <p class="note" data-i18n="pc.vt.note">사업자 부가세 정산은 생활 계산기의 부가세 탭도 함께 쓰세요.</p>
+          </div>
+          <div>
+            <div class="big-result"><div class="k" data-i18n="pc.vt.big.k">합계 (부가세 포함)</div><div class="v" id="vtBigV"></div><div class="s" id="vtBigS"></div></div>
+            <div class="kv-list" id="vtList"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose">
+      <h2 data-i18n="pc.use.title">이런 때 써요</h2>
+      <div class="use-cases">
+        <div class="use-case">
+          <span class="uc-emoji" aria-hidden="true">🛍️</span>
+          <h3 data-i18n="pc.use1.title">쇼핑 할인가 확인</h3>
+          <p data-i18n="pc.use1.desc">정가와 할인율만 넣으면 결제 금액이 나옵니다. 쿠폰을 한 번 더 쓰는 중복 할인이 실제로 몇 %인지도 바로 보여 줘요.</p>
+        </div>
+        <div class="use-case">
+          <span class="uc-emoji" aria-hidden="true">🥛</span>
+          <h3 data-i18n="pc.use2.title">마트 가성비 비교</h3>
+          <p data-i18n="pc.use2.desc">용량이 다른 상품 최대 4개를 100g·100ml·1개당 가격으로 바꿔 어떤 상품이 가장 싼지 초록색으로 표시합니다.</p>
+        </div>
+        <div class="use-case">
+          <span class="uc-emoji" aria-hidden="true">📈</span>
+          <h3 data-i18n="pc.use3.title">매출·성적·주가 증감률</h3>
+          <p data-i18n="pc.use3.desc">지난달 매출과 이번 달 매출을 넣으면 증가율과 차이, 몇 배인지까지 한 번에 계산합니다.</p>
+        </div>
+      </div>
+
+      <h2 data-i18n="pc.how.title">사용 방법</h2>
+      <ol>
+        <li data-i18n="pc.how.li1">위쪽 탭에서 계산 종류(기본 퍼센트·할인·가성비 비교·부가세 단가)를 고릅니다.</li>
+        <li data-i18n="pc.how.li2">빈칸에 숫자를 입력하면 결과가 바로 바뀝니다. 금액 칸은 천 단위 쉼표가 자동으로 붙어요.</li>
+        <li data-i18n="pc.how.li3">할인 탭의 10%·20%·30%… 버튼으로 자주 쓰는 할인율을 한 번에 넣을 수 있습니다.</li>
+        <li data-i18n="pc.how.li4">아래 ‘결과 복사’를 누르면 지금 탭의 결과 문장이, ‘링크 공유’를 누르면 같은 계산 화면이 복사됩니다.</li>
+      </ol>
+
+      <h2 data-i18n="pc.guide.title">헷갈리기 쉬운 퍼센트 계산 정리</h2>
+      <p class="lead-p" data-i18n="pc.guide.lead">퍼센트는 ‘무엇을 기준으로 삼느냐’에 따라 결과가 크게 달라집니다. 아래 네 가지 상황만 기억하면 대부분의 계산 실수를 피할 수 있어요.</p>
+      <h3 data-i18n="pc.guide1.h">중복 할인은 더하지 않고 곱합니다</h3>
+      <p data-i18n="pc.guide1.p">20% 할인 후 10% 쿠폰을 쓰면 30% 할인이 아니라 28% 할인입니다. 첫 할인 뒤 남은 80%에서 다시 10%를 빼기 때문에 0.8 × 0.9 = 0.72, 즉 72%를 내게 됩니다. 할인 탭에서 ‘추가 할인율’을 넣으면 실제 총 할인율과 ‘단순 합계와의 차이’를 함께 보여 줍니다.</p>
+      <h3 data-i18n="pc.guide2.h">증감률은 ‘처음 값’이 기준</h3>
+      <p data-i18n="pc.guide2.p">100에서 150이 되면 50% 증가지만, 150에서 100이 되면 33.3% 감소입니다. 기준이 바뀌기 때문이죠. 그래서 50% 떨어진 주가가 원래대로 돌아오려면 100%가 올라야 합니다. 기본 퍼센트 탭의 세 번째 계산은 증감률과 함께 차이와 배율(몇 배)도 보여 주니, 보고서에 숫자를 쓸 때 함께 확인하세요.</p>
+      <h3 data-i18n="pc.guide3.h">가성비는 같은 단위로 바꿔서 비교</h3>
+      <p data-i18n="pc.guide3.p">1.8L 9,900원과 900ml 5,200원 중 무엇이 쌀까요? 100ml당으로 바꾸면 550원과 약 578원이라 큰 병이 약 5% 더 쌉니다. 가성비 탭은 g·kg, ml·L를 자동으로 환산해 100g 또는 100ml당 가격으로, 개수 상품은 1개당 가격으로 비교합니다. 무게와 부피를 섞으면 비교할 수 없다는 안내가 표시됩니다.</p>
+      <h3 data-i18n="pc.guide4.h">부가세 포함 가격에서 공급가 구하기</h3>
+      <p data-i18n="pc.guide4.p">부가세 포함 11,000원의 공급가액은 11,000 × 0.9 = 9,900원이 아니라 11,000 ÷ 1.1 = 10,000원입니다. 견적서나 세금계산서를 쓸 때 자주 틀리는 부분이에요. 부가세 단가 탭에서 단가와 수량, 포함/별도를 고르면 공급가액·부가세·합계와 개당 단가가 원 단위로 정리됩니다. 사업자용 정산은 생활 계산기의 부가세 탭도 함께 참고하세요.</p>
+
+      <h2 data-i18n="pc.principle.title">계산 공식</h2>
+      <p data-i18n="pc.principle.p1">A의 B% = A × B ÷ 100, A는 B의 몇 % = A ÷ B × 100, 증감률 = (나중 값 − 처음 값) ÷ |처음 값| × 100으로 계산합니다. 할인가는 정가 × (1 − 할인율), 중복 할인은 정가 × (1 − 첫 할인율) × (1 − 추가 할인율)이며 총 할인율은 1 − 최종가 ÷ 정가입니다.</p>
+      <p data-i18n="pc.principle.p2">가성비는 무게(g)·부피(ml)로 환산한 뒤 가격 ÷ 용량 × 100으로 100g(100ml)당 가격을, 개수 상품은 가격 ÷ 개수로 1개당 가격을 구합니다. 부가세는 별도 가격이면 공급가 × 세율(기본 10%), 포함 가격이면 합계 ÷ (1 + 세율)로 공급가를 구한 뒤 차액을 부가세로 봅니다. 금액은 원 단위로 반올림합니다.</p>
+      <p data-i18n="pc.principle.p3">일반 숫자 결과는 소수점 넷째 자리, 퍼센트는 둘째 자리까지 반올림해 보여 줍니다. 계산은 모두 브라우저 안에서 이루어지고 입력값은 이 기기에만 자동 저장됩니다.</p>
+
+      <h2 data-i18n="pc.faq.title">자주 묻는 질문</h2>
+      <div class="faq">
+        <details>
+          <summary data-i18n="pc.faq.q1">20% 할인 후 10% 추가 할인은 30% 할인인가요?</summary>
+          <div class="faq-body"><p data-i18n="pc.faq.a1">아니요, 28% 할인입니다. 추가 할인은 이미 할인된 가격에 적용되므로 0.8 × 0.9 = 0.72, 정가의 72%를 내게 됩니다. 할인 탭에서 두 할인율을 넣으면 실제 총 할인율을 바로 확인할 수 있습니다.</p></div>
+        </details>
+        <details>
+          <summary data-i18n="pc.faq.q2">증가율과 증가폭(%p)은 무엇이 다른가요?</summary>
+          <div class="faq-body"><p data-i18n="pc.faq.a2">금리가 2%에서 3%로 오르면 증가폭은 1%p(퍼센트포인트)이고 증가율은 50%입니다. 이 계산기의 증감률은 ‘처음 값 대비 몇 % 변했는가’를 계산하며, 차이 값을 함께 보여 주므로 %p가 필요할 때는 차이를 보면 됩니다.</p></div>
+        </details>
+        <details>
+          <summary data-i18n="pc.faq.q3">판매가로 할인율을 거꾸로 구할 수 있나요?</summary>
+          <div class="faq-body"><p data-i18n="pc.faq.a3">네. 할인 탭 아래의 ‘할인율 역산’에 정가와 실제 판매가를 넣으면 몇 % 할인인지 계산합니다. 판매가가 정가보다 비싸면 몇 % 인상인지 알려 줍니다.</p></div>
+        </details>
+        <details>
+          <summary data-i18n="pc.faq.q4">100g당 가격은 어떻게 비교하나요?</summary>
+          <div class="faq-body"><p data-i18n="pc.faq.a4">각 상품의 가격, 용량, 단위(g·kg·ml·L·개)를 넣으면 100g(100ml) 또는 1개당 가격으로 바꿔 가장 싼 상품을 초록색으로 표시합니다. kg과 L는 자동으로 g·ml로 환산됩니다.</p></div>
+        </details>
+        <details>
+          <summary data-i18n="pc.faq.q5">무게 상품과 부피 상품을 함께 비교할 수 있나요?</summary>
+          <div class="faq-body"><p data-i18n="pc.faq.a5">물이 아닌 이상 g과 ml는 같은 양이 아니라서 함께 비교하지 않습니다. 섞어서 입력하면 안내가 표시되니 같은 단위 종류끼리 비교해 주세요. 상품 뒷면의 ‘100g당 단위가격’ 표시도 같은 원리입니다.</p></div>
+        </details>
+        <details>
+          <summary data-i18n="pc.faq.q6">부가세 포함 금액에서 공급가는 어떻게 구하나요?</summary>
+          <div class="faq-body"><p data-i18n="pc.faq.a6">합계 ÷ 1.1로 구합니다(부가세 10% 기준). 예를 들어 11,000원이면 공급가액 10,000원, 부가세 1,000원입니다. 부가세 단가 탭에서 ‘부가세 포함’을 고르면 자동으로 계산되고, 세율도 바꿀 수 있습니다.</p></div>
+        </details>
+        <details>
+          <summary data-i18n="pc.faq.q7">결과가 소수점으로 나와요. 반올림 기준은요?</summary>
+          <div class="faq-body"><p data-i18n="pc.faq.a7">일반 숫자는 소수점 넷째 자리, 퍼센트는 둘째 자리까지 반올림합니다. 금액(원)은 원 단위로 반올림합니다. 실제 결제·세금 계산에서는 판매처나 회계 기준의 절사 방식에 따라 1원 단위 차이가 날 수 있습니다.</p></div>
+        </details>
+        <details>
+          <summary data-i18n="pc.faq.q8">입력한 숫자가 저장되나요?</summary>
+          <div class="faq-body"><p data-i18n="pc.faq.a8">네, 이 기기의 브라우저에만 자동 저장되어 다시 들어와도 그대로 남아 있습니다. 서버로는 전송되지 않으며, ‘링크 공유’를 누를 때만 입력값이 주소에 담깁니다.</p></div>
+        </details>
+      </div>
+    </section>
+
+<!-- related:start -->
+    <section class="related" aria-labelledby="relTitle">
+      <h2 id="relTitle" data-i18n="rel.title">함께 쓰면 좋은 도구</h2>
+      <p data-i18n="rel.sub">이 도구를 쓴 사람들이 함께 많이 여는 도구예요</p>
+      <div class="rel-grid">
+      <a class="rel-card" href="../calc/" data-tool="calc">
+        <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/></svg></span>
+        <div>
+          <h3 data-i18n="home.card.calc.name">생활 계산기</h3>
+          <p data-i18n="home.card.calc.desc">연봉 실수령액·주휴수당·부가세·평수 변환</p>
+          <span class="rel-why" data-i18n="rel.percent.calc">연봉·부가세 정산까지</span>
+        </div>
+      </a>
+      <a class="rel-card" href="../qr/" data-tool="qr">
+        <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="6.5" height="6.5" rx="1.2"/><rect x="14" y="3.5" width="6.5" height="6.5" rx="1.2"/><rect x="3.5" y="14" width="6.5" height="6.5" rx="1.2"/><path d="M14 14h2.5v2.5H14zM18 18h2.5v2.5H18zM14 19.5h1.5M19.5 14v1.5"/></svg></span>
+        <div>
+          <h3 data-i18n="home.card.qr.name">QR 코드 생성기</h3>
+          <p data-i18n="home.card.qr.desc">URL·텍스트·와이파이 QR, PNG/SVG 저장</p>
+          <span class="rel-why" data-i18n="rel.percent.qr">할인 이벤트 링크를 QR로</span>
+        </div>
+      </a>
+      <a class="rel-card" href="../dday/" data-tool="dday">
+        <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/><path d="M8.5 13.5h3v3h-3z" fill="currentColor" stroke="none"/></svg></span>
+        <div>
+          <h3 data-i18n="home.card.dday.name">D-Day · 날짜 계산기</h3>
+          <p data-i18n="home.card.dday.desc">디데이·100일·전역일·만 나이·영업일</p>
+          <span class="rel-why" data-i18n="rel.percent.dday">이벤트 종료까지 남은 날</span>
+        </div>
+      </a>
+      </div>
+    </section>
+<!-- related:end -->
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../" data-i18n-aria="brand.home" aria-label="픽툴즈 홈">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff"/><rect x="13.4" y="3" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="3" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".72"/><rect x="13.4" y="13.4" width="7.6" height="7.6" rx="2.2" fill="#fff" opacity=".45"/></svg>
+          </span>
+          <span class="brand-text"><span data-i18n="brand.name">픽툴즈</span></span>
+        </a>
+        <p data-i18n="footer.desc"></p>
+      </div>
+<!-- footer-tools:start -->
+      <div class="footer-col">
+        <h4 data-i18n="footer.col.draw">추첨·모임</h4>
+        <a href="../pinball/" data-i18n="home.card.pinball.name">핀볼 추첨 · 마블 룰렛</a>
+        <a href="../ladder/" data-i18n="home.card.ladder.name">사다리타기</a>
+        <a href="../roulette/" data-i18n="home.card.roulette.name">원판 룰렛 돌리기</a>
+        <a href="../team/" data-i18n="home.card.team.name">팀 나누기 · 조 짜기</a>
+        <a href="../random/" data-i18n="home.card.random.name">랜덤 뽑기 · 룰렛</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.col.life">시간·계산·유틸</h4>
+        <a href="../timer/" data-i18n="home.card.timer.name">타이머 · 뽀모도로</a>
+        <a href="../dday/" data-i18n="home.card.dday.name">D-Day · 날짜 계산기</a>
+        <a href="../calc/" data-i18n="home.card.calc.name">생활 계산기</a>
+        <a href="../percent/" data-i18n="home.card.percent.name">퍼센트 · 할인율 계산기</a>
+        <a href="../charcount/" data-i18n="home.card.cc.name">글자수 세기</a>
+        <a href="../qr/" data-i18n="home.card.qr.name">QR 코드 생성기</a>
+      </div>
+<!-- footer-tools:end -->
+      <div class="footer-col">
+        <h4 data-i18n="footer.col.site">사이트</h4>
+        <a href="../about.html" data-i18n="footer.about">사이트 소개</a>
+        <a href="../privacy.html" data-i18n="footer.privacy">개인정보처리방침</a>
+        <a href="mailto:dla208563@gmail.com" data-i18n="footer.contact">문의하기</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="footer.copyright"></span>
+      <span data-i18n="footer.note"></span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/i18n.js"></script>
+<script src="../assets/js/common.js"></script>
+<script src="../assets/js/percent.js"></script>
+<script src="../assets/js/hub.js"></script>
+</body>
+</html>
