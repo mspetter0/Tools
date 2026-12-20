@@ -25,25 +25,72 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebApplication",
-  "name": "사다리타기 (Ladder Game)",
-  "url": "https://onepicktools.com/ladder/",
-  "applicationCategory": "UtilitiesApplication",
-  "operatingSystem": "Any",
-  "browserRequirements": "Requires JavaScript",
-  "inLanguage": ["ko", "en"],
-  "isAccessibleForFree": true,
-  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"},
-  "description": "참가자 2~12명의 이름과 결과를 넣고 경로 애니메이션으로 결과를 확인하는 무료 온라인 사다리타기."
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {"@type": "ListItem", "position": 1, "name": "픽툴즈", "item": "https://onepicktools.com/"},
-    {"@type": "ListItem", "position": 2, "name": "사다리타기", "item": "https://onepicktools.com/ladder/"}
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "참가자는 몇 명까지 가능한가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "2명부터 12명까지입니다. 모바일에서는 이름이 길면 줄임표로 표시되지만, 결과 목록에서는 전체 이름을 볼 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "결과가 마음에 안 들면 다시 뽑을 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "‘사다리 다시 만들기’를 누르면 새로운 사다리가 만들어집니다. 이름과 결과는 그대로 두고 사다리 모양만 바뀝니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "공유 링크를 받은 사람도 같은 결과가 나오나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. 사다리의 모양(시드)과 이름·결과가 링크에 함께 담겨 있어, 받은 사람도 같은 결과를 봅니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "결과를 미리 볼 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "사다리 아래쪽 이름을 누르면 그 사람의 경로만 애니메이션으로 보여 줍니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "이름이나 결과는 몇 글자까지 입력할 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "이름과 결과 모두 24자까지 입력할 수 있습니다. 휴대폰처럼 좁은 화면에서는 사다리 위·아래 라벨이 줄임표로 보일 수 있지만, 입력 칸과 아래 결과 목록에서는 전체 내용을 확인할 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "이름 순서를 바꾸면 결과가 달라지나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. 사다리는 위쪽 칸 번호와 아래쪽 칸 번호를 연결하므로, 참가자 순서를 바꾸면 각 사람이 도착하는 결과 칸도 바뀝니다. 이름 글자만 고쳐 쓰는 경우에는 순서가 그대로라 연결이 유지됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "결과를 미리 정해 둔 것처럼 보이지 않게 하려면 어떻게 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "참가자 이름과 결과를 먼저 입력하고, 참가자들이 위쪽 칸을 고른 뒤에 사다리를 보여 주세요. ‘전체 결과 보기’ 대신 각자 이름을 눌러 경로를 따라가는 방식도 좋습니다. ‘사다리 다시 만들기’는 사다리 모양에만 영향을 주고 이름·결과는 건드리지 않습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "입력한 내용은 어디에 저장되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "이름·결과·사다리 시드는 브라우저의 localStorage에 자동 저장되어, 같은 브라우저로 다시 열면 이어서 쓸 수 있습니다. 서버로는 전송되지 않으며, 브라우저 데이터를 지우면 함께 삭제됩니다."
+      }
+    }
   ]
 }
 </script>
@@ -172,6 +219,17 @@
         </div>
       </div>
 
+      <h2 data-i18n="ladder.guide.title">상황별 활용 가이드</h2>
+      <p class="lead-p" data-i18n="ladder.guide.lead"></p>
+      <h3 data-i18n="ladder.guide1.h">점심·커피 내기</h3>
+      <p data-i18n="ladder.guide1.p"></p>
+      <h3 data-i18n="ladder.guide2.h">역할 분담과 당번 정하기</h3>
+      <p data-i18n="ladder.guide2.p"></p>
+      <h3 data-i18n="ladder.guide3.h">팀 나누기와 자리·순서 정하기</h3>
+      <p data-i18n="ladder.guide3.p"></p>
+      <h3 data-i18n="ladder.guide4.h">여러 명이 화면을 함께 볼 때</h3>
+      <p data-i18n="ladder.guide4.p"></p>
+
       <h2 data-i18n="ladder.how.title">사용 방법</h2>
       <ol>
         <li data-i18n="ladder.how.li1"></li>
@@ -179,6 +237,18 @@
         <li data-i18n="ladder.how.li3"></li>
         <li data-i18n="ladder.how.li4"></li>
       </ol>
+      <h3 data-i18n="ladder.tips.title">더 공정하게 쓰는 팁</h3>
+      <ul>
+        <li data-i18n="ladder.tips.li1"></li>
+        <li data-i18n="ladder.tips.li2"></li>
+        <li data-i18n="ladder.tips.li3"></li>
+        <li data-i18n="ladder.tips.li4"></li>
+      </ul>
+
+      <h2 data-i18n="ladder.principle.title">원리와 공정성</h2>
+      <p data-i18n="ladder.principle.p1"></p>
+      <p data-i18n="ladder.principle.p2"></p>
+      <p data-i18n="ladder.principle.p3"></p>
 
       <h2 data-i18n="ladder.faq.title">자주 묻는 질문</h2>
       <div class="faq">
@@ -197,6 +267,22 @@
         <details>
           <summary data-i18n="ladder.faq.q4"></summary>
           <div class="faq-body"><p data-i18n="ladder.faq.a4"></p></div>
+        </details>
+        <details>
+          <summary data-i18n="ladder.faq.q5"></summary>
+          <div class="faq-body"><p data-i18n="ladder.faq.a5"></p></div>
+        </details>
+        <details>
+          <summary data-i18n="ladder.faq.q6"></summary>
+          <div class="faq-body"><p data-i18n="ladder.faq.a6"></p></div>
+        </details>
+        <details>
+          <summary data-i18n="ladder.faq.q7"></summary>
+          <div class="faq-body"><p data-i18n="ladder.faq.a7"></p></div>
+        </details>
+        <details>
+          <summary data-i18n="ladder.faq.q8"></summary>
+          <div class="faq-body"><p data-i18n="ladder.faq.a8"></p></div>
         </details>
       </div>
     </section>

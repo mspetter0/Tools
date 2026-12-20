@@ -25,25 +25,72 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebApplication",
-  "name": "온라인 타이머·뽀모도로·스톱워치 (Online Timer)",
-  "url": "https://onepicktools.com/timer/",
-  "applicationCategory": "UtilitiesApplication",
-  "operatingSystem": "Any",
-  "browserRequirements": "Requires JavaScript",
-  "inLanguage": ["ko", "en"],
-  "isAccessibleForFree": true,
-  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"},
-  "description": "프리셋과 직접 설정을 지원하는 온라인 타이머, 뽀모도로, 스톱워치. 탭 제목에 남은 시간을 표시합니다."
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {"@type": "ListItem", "position": 1, "name": "픽툴즈", "item": "https://onepicktools.com/"},
-    {"@type": "ListItem", "position": 2, "name": "타이머", "item": "https://onepicktools.com/timer/"}
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "탭을 닫으면 타이머가 계속 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요. 타이머는 브라우저 안에서 동작하므로 탭을 닫으면 멈춥니다. 다른 탭으로 옮겨도 남은 시간은 정확하게 계산됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "소리가 나지 않아요.",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "기기의 무음 모드와 볼륨을 확인해 주세요. 알림음은 ‘시작’을 누른 뒤에만 재생할 수 있도록 브라우저가 제한합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "백그라운드에서도 정확한가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "남은 시간을 시계 기준으로 다시 계산하기 때문에 표시가 밀려도 정확합니다. 다만 일부 모바일 브라우저는 알림음이 몇 초 늦게 날 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "뽀모도로는 어떻게 동작하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "25분 집중이 끝나면 5분 휴식으로 넘어가고, 4회를 마치면 15분 긴 휴식이 준비됩니다. 단계가 바뀔 때 자동으로 시작하지 않고 버튼을 눌러 시작합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "스톱워치 랩 기록은 저장되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요. 랩 기록은 새로고침하거나 탭을 닫으면 사라집니다. 기기에 남겨야 하는 기록은 화면을 캡처하거나 따로 적어 두세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "뽀모도로 완료 횟수는 유지되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "완료 횟수와 현재 단계는 페이지를 새로고침하면 초기화됩니다. 탭을 옮기는 동안에는 유지되고, 단계가 바뀔 때 자동으로 시작하지 않습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "다른 사람에게 같은 시간의 타이머를 보내려면?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "타이머 탭에서 시간을 고른 뒤 ‘이 시간으로 공유 링크 복사’를 누르세요. 주소에 시간이 담겨 있어 링크를 받은 사람은 같은 시간을 불러오고 ‘시작’을 누르면 됩니다. 링크만으로 자동 시작되지는 않습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "여러 탭에서 타이머를 동시에 쓸 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "브라우저 탭을 하나 더 열면 각각 다른 시간을 따로 돌릴 수 있습니다. 알림음 설정은 같은 브라우저에서 기억되지만, 이미 열려 있는 다른 탭의 소리가 바로 바뀌지는 않습니다."
+      }
+    }
   ]
 }
 </script>
@@ -213,6 +260,17 @@
         </div>
       </div>
 
+      <h2 data-i18n="timer.guide.title">상황별 활용 가이드</h2>
+      <p class="lead-p" data-i18n="timer.guide.lead"></p>
+      <h3 data-i18n="timer.guide1.h">공부·업무 집중 — 뽀모도로</h3>
+      <p data-i18n="timer.guide1.p"></p>
+      <h3 data-i18n="timer.guide2.h">요리·운동처럼 짧은 시간 잴 때</h3>
+      <p data-i18n="timer.guide2.p"></p>
+      <h3 data-i18n="timer.guide3.h">발표·회의·스터디 진행</h3>
+      <p data-i18n="timer.guide3.p"></p>
+      <h3 data-i18n="timer.guide4.h">스톱워치와 랩 기록</h3>
+      <p data-i18n="timer.guide4.p"></p>
+
       <h2 data-i18n="timer.how.title">사용 방법</h2>
       <ol>
         <li data-i18n="timer.how.li1"></li>
@@ -220,6 +278,12 @@
         <li data-i18n="timer.how.li3"></li>
         <li data-i18n="timer.how.li4"></li>
       </ol>
+
+      <h2 data-i18n="timer.principle.title">정확도와 동작 원리</h2>
+      <p data-i18n="timer.principle.p1"></p>
+      <p data-i18n="timer.principle.p2"></p>
+      <p data-i18n="timer.principle.p3"></p>
+      <p data-i18n="timer.principle.p4"></p>
 
       <h2 data-i18n="timer.faq.title">자주 묻는 질문</h2>
       <div class="faq">
@@ -238,6 +302,22 @@
         <details>
           <summary data-i18n="timer.faq.q4"></summary>
           <div class="faq-body"><p data-i18n="timer.faq.a4"></p></div>
+        </details>
+        <details>
+          <summary data-i18n="timer.faq.q5"></summary>
+          <div class="faq-body"><p data-i18n="timer.faq.a5"></p></div>
+        </details>
+        <details>
+          <summary data-i18n="timer.faq.q6"></summary>
+          <div class="faq-body"><p data-i18n="timer.faq.a6"></p></div>
+        </details>
+        <details>
+          <summary data-i18n="timer.faq.q7"></summary>
+          <div class="faq-body"><p data-i18n="timer.faq.a7"></p></div>
+        </details>
+        <details>
+          <summary data-i18n="timer.faq.q8"></summary>
+          <div class="faq-body"><p data-i18n="timer.faq.a8"></p></div>
         </details>
       </div>
     </section>
